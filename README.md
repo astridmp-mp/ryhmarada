@@ -38,6 +38,6 @@ Eesmärk: saame kasutajaga katsetada, kas õpetaja oskab prototüübis luua rüh
 - [Persoona](Materjalid/Rühmatöö%20õpikeskkonna%20persoonad.pdf)
 - [Katsetamine ja tagasiside](docs/testimine.md)
 - [Lõiming ja hindamine](docs/loiming.md)
-- Figma prototüüp: [lisage link]
+- Figma prototüüp: (https://www.figma.com/proto/UjCPmCXbnEMoPj093iq2dM/R%C3%BChmarada-%E2%80%93-%C3%B5pikeskkonna-protot%C3%BC%C3%BCp?node-id=30-15&m=dev&scaling=min-zoom&content-scaling=fixed&page-id=1%3A2&t=cJDpRqZHhh4DWA7n-1)
 - GitHub Projects-tahvel: [lisage link]
-- Varasema taustauuringu materjalid: [lisage link]
+- Varasema taustauuringu materjalid: (https://docs.google.com/document/d/1IoiKWktgMMy7eXHB6hvWFRqy2VXsMG4epPYa77U02DQ/edit?usp=sharing )
