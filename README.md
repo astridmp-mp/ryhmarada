@@ -9,9 +9,9 @@ Tere tulemast projekti! Selles rühmatöös harjutame meeskonnatööd, rollide j
 
 ## Õpitulemused ja hindamine (3 ainet)
 informaatika hindamise kriteerium:
-1. **Informaatika:** [Kirjuta siia 1 lause, mida informaatikas hinnatakse]
-2. **Matemaatika:** [Kirjuta siia 1 lause, mida selles aines hinnatakse]
-3. **Eesti keel:** [Kirjuta siia 1 lause, mida selles aines hinnatakse]
+1. **Informaatika:** Oskad kasutada digitaalset töökeskkonda rühmatöö planeerimiseks, ülesannete jagamiseks ja ühise digitaalse tulemuse vormistamiseks.
+2. **Matemaatika:** Oskad planeerida projekti ajakava, hinnata ülesannetele kuluvat aega ning koostada töö käigus lihtsaid arvutusi, tabeleid või diagramme.
+3. **Eesti keel:** Oskad leida ja valida teemakohast infot, vormistada korrektse ja arusaadava teksti ning esitleda oma rühma tööd suuliselt klassile.
 
 *Täpsemad hindamiskriteeriumid ja õpitulemused leiad siit: [Lõiming ja hindamine](docs/loiming.md)*
 
@@ -21,10 +21,10 @@ informaatika hindamise kriteerium:
 - **3. tund:** Töö kokkupanek ja esitlemine klassile.
 
 ## Sinu ülesanded (tee järgemööda)
-1. **Loo oma rühma tööleht:** Klõpsa [SIIA (lisa Google Docsi või töölehe link)](https://...) ja vali menüüst *Fail -> Tee koopia*, et saaksid oma rühmaga sinna kirjutama hakata.
+1. **Loo oma rühma tööleht:** Tutvu keskkonnaga: Ava allpool olev Figma prototüüp ja vaata üle rühma ülesanded.
 2. **Jaga rollid:** Leppige rühmas kokku, kes on projektijuht, kes otsib infot ja kes vormistab töö.
 3. **Katseta keskkonda:** Ava [Figma prototüüp](https://www.figma.com/proto/UjCPmCXbnEMoPj093iq2dM/R%C3%BChmarada-%E2%80%93-%C3%B5pikeskkonna-protot%C3%BC%C3%BCp?node-id=30-15&m=dev&scaling=min-zoom&content-scaling=fixed&page-id=1%3A2&t=cJDpRqZHhh4DWA7n-1) ja proovi läbi teha ülesanne: ava õpilase vaade, vali oma roll ja märgi esimene ülesanne tehtuks.
-4. **Esita valmis töö:** Laadi oma rühma valmis töö link üles [siia (nt Padlet või Moodle)](https://...).
+4. **Esita valmis töö:** Laadi oma rühma valmis töö link üles Moodle’isse.
 
 ---
 
