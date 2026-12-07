@@ -1,28 +1,7 @@
-# Ajakava
+# Projekti üldine ajakava
 
-Pane siia kirja oma projekti peamised etapid ja nende hinnanguline kestus.  
-Vajadusel muuda tabelit töö käigus.
+Õpilaste töö koosneb neljast sprindist: kasutaja vajadus, prototüüp, katseandmed ning parandus ja kaitsmine. Kokku on kavandatud 12 × 40 minutit kontaktõpet ja kuni kaks tundi iseseisvat tööd õpilase kohta kogu projekti jooksul.
 
-| Etapp | Mida selles etapis tehakse? | Kestvus |
-|---|---|---|
-| Etapp 1 |  |  |
-| Etapp 2 |  |  |
-| Etapp 3 |  |  |
-| Etapp 4 |  |  |
-| Etapp 5 |  |  |
-| Kokku |  |  |
+Täpne sisu ja vahekontrollid on [sprintide ajakavas](ajakava-sprindid.md). Kuupäevad määratakse projekti alustamisel koos õpetajaga.
 
-## Näited võimalikest etappidest
-
-- idee ja planeerimine
-- rollide jagamine
-- analüüs
-- loomine või arendus
-- testimine ja parandused
-- kokkuvõte ja refleksioon
-
-## Märkused
-
-- Etappide nimed võite ise valida vastavalt oma projektile.
-- Kestvuse võib märkida päevades, nädalates või tundides.
-- Kui plaan töö käigus muutub, uuendage tabelit.
+Enne alustamist tehke õpetajaga kokkulepe: milliste ainetundide ajal töötate, kus hoiate oma faile, millist Kanban-tahvlit kasutate, kuidas saate vahenditele ligipääsu ning millal toimub kaitsmine. Vajadusel jaotatakse sama maht pikema aja peale.
