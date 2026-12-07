@@ -1,14 +1,17 @@
-# Vahekokkuvõtted
+# Rühma vahekokkuvõtted
 
-Selles failis saate võtta kokku oma sprintide järgsed retrospektiivid ja toimunud tegevused. Vahekokkuvõtted aitavad teil kirja panna olulised tegevused ja märkamised, mis toetavad kaitsmiseks ettevalmistumist.
+Selle osa täidavad õpilased pärast iga sprinti. Tulemusi ei ole ette kirjutatud.
 
-## Milleks see fail on?
+Kopeerige iga sprindi jaoks järgmine põhi:
 
+## Sprint ja kuupäev
 
-## Vahekokkuvõte 1
+- Meie eesmärk oli: …
+- Valmis sai: …
+- Tõendite lingid (prototüüp, arvutus või tekst): …
+- Pooleli jäi ja põhjus: …
+- Iga liikme sisuline panus: …
+- Õpetaja või kaaslase tagasiside: …
+- Järgmine tegevus, vastutaja ja tähtaeg: …
 
-## Vahekokkuvõte 2
-
-## Vajadusel lisa uusi vahekokkuvõtteid
-
-Kopeeri üks plokk juurde ja täida see ära.
+Kirjeldage tehtud tööd, mitte ainult seda, mitut tundi keegi kulutas. Igal õpilasel peab olema võimalus näidata oskusi kõigis kolmes aines.
