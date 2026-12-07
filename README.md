@@ -1,55 +1,59 @@
-# Rühmarada – rühmatöö projekt
+# Rühmarada – teeme rühmatöö arusaadavamaks
 
-Tere tulemast projekti! Selles rühmatöös harjutame meeskonnatööd, rollide jagamist ja ülesannete planeerimist, kasutades digikeskkonda Rühmarada.
+**Digiloovtöö 8. klassile. Informaatika, matemaatika ja eesti keel.**
 
-## Projekti eesmärgid (õpilasele)
-- Õpid töötama 2–3-liikmelises meeskonnas ja täitma oma rolli.
-- Oskad planeerida oma aega ja jälgida ülesannete täitmist.
-- Lood rühmaga ühise digitaalse tulemuse.
+Rühmatöös ei ole alati selge, mis on järgmine samm või kellelt abi küsida. Teie ülesanne on valida üks selline olukord ning luua sellele oma digitaalne lahendus. Lähtuge Rühmaraja ideest, aga tehke ise oma väikese prototüübi kujundus, tekstid ja kasutusloogika. Kogu Rühmaraja rakendust ei pea uuesti ehitama.
 
-## Õpitulemused ja hindamine (3 ainet)
-informaatika hindamise kriteerium:
-1. **Informaatika:** Oskad kasutada digitaalset töökeskkonda rühmatöö planeerimiseks, ülesannete jagamiseks ja ühise digitaalse tulemuse vormistamiseks.
-2. **Matemaatika:** Oskad planeerida projekti ajakava, hinnata ülesannetele kuluvat aega ning koostada töö käigus lihtsaid arvutusi, tabeleid või diagramme.
-3. **Eesti keel:** Oskad leida ja valida teemakohast infot, vormistada korrektse ja arusaadava teksti ning esitleda oma rühma tööd suuliselt klassile.
+## Mis lõpuks valmib?
 
-*Täpsemad hindamiskriteeriumid ja õpitulemused leiad siit: [Lõiming ja hindamine](docs/loiming.md)*
+2–4-liikmeline rühm loob ühe valitud töövoo 3–5 seotud vaatega prototüübi, katsetab seda vähemalt kolme sihtrühma esindajaga ning teeb tulemuste põhjal vähemalt ühe põhjendatud paranduse. Valmivad ka katseandmete tabel ja diagramm, lühike kasutusjuhend ning kaitsmisesitlus. Iga õpilane näitab eraldi, mida ta kolmes aines oskab.
 
-## Õpilase ajakava
-- **1. tund:** Rühmade moodustamine (2–3 liiget), teema valik ja rollide jagamine.
-- **2. tund:** Iseseisvate ülesannete täitmine ja materjali kogumine.
-- **3. tund:** Töö kokkupanek ja esitlemine klassile.
+Teema võite valida näiteks oma järgmise ülesande leidmise, abi küsimise või rühma koostöö mõtestamise kohta. Võite pakkuda ka muu põhjendatud probleemi. Valiku, lahenduse ja järeldused teete teie.
 
-## Sinu ülesanded (tee järgemööda)
-1. **Loo oma rühma tööleht:** Tutvu keskkonnaga: Ava allpool olev Figma prototüüp ja vaata üle rühma ülesanded.
-2. **Jaga rollid:** Leppige rühmas kokku, kes on projektijuht, kes otsib infot ja kes vormistab töö.
-3. **Katseta keskkonda:** Ava [Figma prototüüp](https://www.figma.com/proto/UjCPmCXbnEMoPj093iq2dM/R%C3%BChmarada-%E2%80%93-%C3%B5pikeskkonna-protot%C3%BC%C3%BCp?node-id=30-15&m=dev&scaling=min-zoom&content-scaling=fixed&page-id=1%3A2&t=cJDpRqZHhh4DWA7n-1) ja proovi läbi teha ülesanne: ava õpilase vaade, vali oma roll ja märgi esimene ülesanne tehtuks.
-4. **Esita valmis töö:** Laadi oma rühma valmis töö link üles Moodle’isse.
+## Alusta siit
 
----
+1. Loe [projekti lähteülesannet](WIKI/projekti-kirjeldus.md) ja [hindamise korda](docs/hindamine.md).
+2. Moodustage rühm, valige probleem ning leppige kokku esialgne tööjaotus.
+3. Vaadake [näidispersoonasid](WIKI/persoonad.md) ja [stsenaariume](WIKI/stsenaariumid.md). Kohandage üks neist või looge oma näide.
+4. Alustage [esimest sprinti](juhendid/sprint-1.md). Õpilaste tööülesannete tekstid on [stardikomplektis](WIKI/planeeritavad-issued.md); õpetaja lisab need Kanban-tahvlile.
+5. Hoidke oma tööfailid ja tõendid oma rühma projektipesas. Õpetaja näitab esimese tunni alguses, kus teie rühma failid ning tahvel asuvad.
 
-# Info õppejõule ja projekti arendajatele
+## Mida õpid?
 
-*Alumises osas on kirjas projekti taust, arendusprotsess ja kursusetöö materjalid.*
+- **Informaatika:** kavandad kasutajale vajaliku töövoo, lood ja katsetad prototüüpi ning põhjendad parandust.
+- **Matemaatika:** kogud katseandmeid, arvutad tulemusi ning esitad need tabeli ja diagrammina.
+- **Eesti keel:** kirjutad arusaadava juhendi, toimetad oma teksti ning kaitsed lahendust põhjendatult.
 
-## Projekti taust ja eesmärk
-Rühmarada on rühmatööd toetava digitaalse õpikeskkonna prototüüp. Arendame seda kursuse „Õpikeskkonnad ja võrgustatud õpe“ rühmaprojektina ning kasutame informaatika didaktika töötoas projektõppe kavandamise ja dokumenteerimise harjutamiseks.
+[Õpitulemuste seosed RÕKiga ja tõendid](docs/loiming.md) selgitavad iga aine panust. Projekti lõpus on igal õpilasel eraldi hinne kõigis kolmes aines.
 
-- **Lähteprobleem:** Rühmatöö juhised, ülesanded ja kokkulepped võivad jääda eri kohtadesse. Õpilasel on siis raske jälgida enda vastutust ning õpetajal saada ülevaadet rühmade edenemisest ja iga liikme panusest.
-- **Esialgne väljund:** Figmas katsetatav prototüüp. Esimeses etapis keskendume õpetaja kasutusteekonnale (rühmatöö loomine, rollide määramine ja ülesannete seisu vaatamine). Selles etapis ei arenda päris kasutajakontosid ega andmete salvestamist.
+## Ajakava ja töövahendid
 
-## Arendusmeeskond ja rollid
-- Astrid – meeskonnaliige
-- Jaanus – meeskonnaliige
-- Helerys – projektijuht
+Näidiskava on **12 × 40 minutit nelja sprindina**, lisaks kuni 30 minutit iseseisvat tööd õpilase kohta igas sprindis. Täpsed kuupäevad lepitakse õpetajaga kokku. [Vaata ajakava](WIKI/ajakava-sprindid.md).
 
-## Projekti arendusetapp (1. sprint)
-- **Periood:** 29.10.2026 – 5.12.2026
-- **Eesmärk:** Katsetada kasutajaga, kas õpetaja oskab prototüübis luua rühmatöö, määrata rollid ja leida ülesannete seisu.
-- **Tulem:** Katsetatav kasutusteekond, testimismärkmed ja parandusotsus.
+- GitHub: juhendid, dokumentatsioon ja ülesannete tahvel.
+- Rühmarada: koostöö korraldamise vahend ja uuritav näide. Õpetaja määrab, millist vaadet kasutate.
+- Figma, esitlusprogramm või muu koolis lubatud vahend: teie prototüüp.
+- Tabelarvutusprogramm: teie katseandmed ja analüüs.
 
-## Arendus- ja taustamaterjalid
-- [Taustauuring](Materjalid/taustauuring.md)
-- [Persoona](Materjalid/Rühmatöö%20õpikeskkonna%20persoonad.pdf)
+Ligipääsu või seadme puudumisel aitab õpetaja leida koolis kasutatava alternatiivi. Avalikus projektipesas kasutage väljamõeldud nimesid ning jagage testitulemusi osalejakoodidega.
+
+## Juhendid ja materjalid
+
+- [Dokumentatsiooni sisukord](WIKI/README.md)
+- [Sprint 1](juhendid/sprint-1.md), [sprint 2](juhendid/sprint-2.md), [sprint 3](juhendid/sprint-3.md), [sprint 4](juhendid/sprint-4.md)
 - [Katsetamine ja tagasiside](docs/testimine.md)
-- [Varasema taustauuringu materjalid](https://docs.google.com/document/d/1loiKWktgMMy7eXHB6hvWFRqy2VXsMG4epPYa77U02DQ/edit?usp=sharing)
+- [AI kasutamise kokkulepped](docs/ai-reeglid.md)
+- [GitHubi Wiki](https://github.com/astridmp-mp/ryhmarada/wiki)
+- [Hoidla ülesanded](https://github.com/astridmp-mp/ryhmarada/issues)
+
+Ülesanded asuvad [olemasolevas RühmaRada projektis](https://github.com/users/astridmp-mp/projects/1). Õpilaste tööde vaatamiseks vali seal vaade „Õpilaste stardikomplekt“. Selle vaate filter on `label:opilasprojekt`. Samas projektis säilivad ka koostajate ettevalmistustööd.
+
+## Õpetajale: millest see projekt lähtub?
+
+Õpilaste töö lähtekohaks on varasem Rühmaraja arendusprojekt. Selle materjalide autorid on Astrid Maasen-Pärnala, Diana Logvinenko, Jaanus Paasoja ja Helery Sagaja. Varasem töötav rakendus on näide, mitte õpilase valmis vastus. Õpilaste tulemusi ei esitata varasema meeskonna tööna ega varasemat tööd õpilaste omana.
+
+Varasema projekti seisu kirjeldab [5. detsembri kokkuvõte](https://helerys.wordpress.com/2026/12/05/ruhmarada-kuidas-sundis-ruhmatoode-haldamise-prototuup/). [Taustamaterjalide ülevaade](Materjalid/varasemad-materjalid.md) eristab varasema arenduse tõendeid õpilaste tulevastest töödest. Selle GitHubi projektipesa koostavad Astrid, Jaanus ja Helery.
+```
+
+
+**Kontroll pärast salvestamist:** ava fail uuesti. Pealkiri peab olema vormindatud ja tekstis ei tohi nähtavale jääda tervet faili ümbritsevat koodiplokki. Suhtelised lingid võivad ajutiselt mitte avaneda, kuni kaastudeng on oma vastava faili lisanud. Lõppkontroll tehakse pärast kõigi tööde valmimist.
