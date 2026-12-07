@@ -53,7 +53,6 @@ Ligipääsu või seadme puudumisel aitab õpetaja leida koolis kasutatava altern
 Õpilaste töö lähtekohaks on varasem Rühmaraja arendusprojekt. Selle materjalide autorid on Astrid Maasen-Pärnala, Diana Logvinenko, Jaanus Paasoja ja Helery Sagaja. Varasem töötav rakendus on näide, mitte õpilase valmis vastus. Õpilaste tulemusi ei esitata varasema meeskonna tööna ega varasemat tööd õpilaste omana.
 
 Varasema projekti seisu kirjeldab [5. detsembri kokkuvõte](https://helerys.wordpress.com/2026/12/05/ruhmarada-kuidas-sundis-ruhmatoode-haldamise-prototuup/). [Taustamaterjalide ülevaade](Materjalid/varasemad-materjalid.md) eristab varasema arenduse tõendeid õpilaste tulevastest töödest. Selle GitHubi projektipesa koostavad Astrid, Jaanus ja Helery.
-```
 
 
-**Kontroll pärast salvestamist:** ava fail uuesti. Pealkiri peab olema vormindatud ja tekstis ei tohi nähtavale jääda tervet faili ümbritsevat koodiplokki. Suhtelised lingid võivad ajutiselt mitte avaneda, kuni kaastudeng on oma vastava faili lisanud. Lõppkontroll tehakse pärast kõigi tööde valmimist.
+
