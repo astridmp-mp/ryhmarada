@@ -1,6 +1,6 @@
 # Rühmaraja digiloovtöö juhendid
 
-- [Õpilase teejuht](juhend-õpilasele.md)
+- [Õpilase teejuht](sissejuhatus.md)
 - [Sprint 1: kasutaja ja probleem](sprint-1.md)
 - [Sprint 2: esimene lahendus](sprint-2.md)
 - [Sprint 3: katse ja andmed](sprint-3.md)
