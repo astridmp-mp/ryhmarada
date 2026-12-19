@@ -64,7 +64,7 @@ Vajaduse korral täpsustage või muutke oma probleemi kirjeldust. Pange [projekt
 
 **Persoona ja stsenaarium.** Kogutud andmed aitavad teil paremini mõista, kellele hakkate lahendust looma ja millises olukorras ta seda vajab.
 
-Koostage küsitluse ja intervjuu tulemuste põhjal persoona ja stsenaarium, kasutades vastavaid malle ([persoona mall](../mallid/persoona.md), [stsenaariumi mall](../mallid/stsenaarium.md)). Lisage valminud tööd või lingid neile vastavatele Wiki lehtedele: [persoona](../WIKI/persoona.md) ja [stsenaarium](../WIKI/stsenaarium.md).
+Koostage küsitluse ja intervjuu tulemuste põhjal persoona ja stsenaarium, kasutades vastavaid malle ([persoona mall](../mallid/persoonad.md), [stsenaariumi mall](../mallid/stsenaariumid.md)). Lisage valminud tööd või lingid neile vastavatele Wiki lehtedele: [persoona](../WIKI/persoonad.md) ja [stsenaarium](../WIKI/stsenaariumid.md).
 
 Vaadake rühmaga koostatud persoona ja stsenaarium üle ning uuendage Kanban-tahvlil ülesannete seisu.
 
@@ -74,7 +74,7 @@ Enne järgmise sprindi algust tehke järgmised tegevused.
 
 **Tagasiside persoonale ja stsenaariumile.** Näidake oma persoonat ja stsenaariumi vähemalt ühele sihtrühma esindajale. Küsige, kas kirjeldatud kasutaja vajadused ja probleem tunduvad elulised ning kas midagi olulist on jäänud tähelepanuta.
 
-Vajaduse korral täiendage oma persoonat ja stsenaariumi. Pange saadud tagasiside kirja vastavatele Wiki lehtedele ([persoona](../WIKI/persoona.md), [stsenaarium](../WIKI/stsenaarium.md)). Kui tegite selle põhjal muudatusi, selgitage, mida muutsite ja miks.
+Vajaduse korral täiendage oma persoonat ja stsenaariumi. Pange saadud tagasiside kirja vastavatele Wiki lehtedele ([persoona](../WIKI/persoonad.md), [stsenaarium](../WIKI/stsenaariumid.md)). Kui tegite selle põhjal muudatusi, selgitage, mida muutsite ja miks.
 
 ## Partnerhindamine
 
