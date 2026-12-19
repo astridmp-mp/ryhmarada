@@ -19,9 +19,11 @@ Alusta siit, et tutvuda projekti ülesehituse, reeglite ja sprindijuhenditega:
 - [Küsitluse juhend](juhendid/kysitlus.md)
 - [Andmeanalüüs](juhendid/andmeanalyys.md)
 - [Testimine](juhendid/testimine.md)
-- ### Õpetajale (opetajale/)
-* [Õpetaja hindamisjuhend](opetajale/hindamisjuhend.md)
-* [Õpitulemused ja lõiming](opetajale/opitulemused-ja-loiming.md)
+- ### Õpetajale (`opetajale/`)
+
+- [Õpetaja hindamisjuhend](opetajale/hindamisjuhend.md)
+- [Õpitulemused ja lõiming](opetajale/opitulemused-ja-loiming.md)
+- [Digiloovtöö juhend](opetajale/digiloovtööjuhend.md)
 
 ### Sprindid
 
