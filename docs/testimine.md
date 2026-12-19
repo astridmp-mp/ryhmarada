@@ -1,6 +1,6 @@
 # Katsetamine ja tagasiside
 
-See leht on õpilaste tulevase kasutuskatse juhend. Varasema Rühmaraja meeskonna tagasiside on eraldi [taustamaterjalide lehel](../Materjalid/varasemad-materjalid.md). Teiste kogutud vastuseid ei märgita enda katsetulemusteks.
+See leht on õpilaste tulevase kasutuskatse juhend. Varasema Rühmaraja meeskonna tagasiside on eraldi [taustamaterjalide lehel](../Materjalid/taustauuring.md). Teiste kogutud vastuseid ei märgita enda katsetulemusteks.
 
 ## Enne katset
 
