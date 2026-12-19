@@ -27,8 +27,8 @@ Harjutage liftikõne ja prototüübi demonstreerimine rühmaga läbi, et kontrol
 ## Iseseisev töö enne kaitsmist (kuni 30 min)
 
 Harjutage oma osa liftikõnest.
+Täiendage pärast teist sprinti täidetud enesehindamise faili, täites individuaalselt kaitsmiseelse enesehindamise ja lõpurefleksiooni ühe tervikliku tegevusena, lähtudes hindamisjuhendist [hindamisjuhendist](hindamine.md). Hinnake oma ainealaseid teadmisi ja oskusi ning mõelge, mida projekti jooksul tegite ja õppisite, kuidas saavutasite oma isiklikud õpieesmärgid ning mida soovite veel õppida või harjutada.
 
-Täiendage pärast teist sprinti täidetud [enesehindamise faili](../mallid/enesehindamine.md), täites individuaalselt kaitsmiseelse enesehindamise ja lõpurefleksiooni ühe tervikliku tegevusena, lähtudes [hindamisjuhendist](hindamine.md). Hinnake oma ainealaseid teadmisi ja oskusi ning mõelge, mida projekti jooksul tegite ja õppisite, kuidas saavutasite oma isiklikud õpieesmärgid ning mida soovite veel õppida või harjutada.
 
 ## Digiloovtöö kaitsmine
 
