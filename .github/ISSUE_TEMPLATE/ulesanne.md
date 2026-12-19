@@ -34,4 +34,4 @@ Määra ülesandele vastutaja (Assignee).
 Lisa vastava sprindi silt (Label): Sprint 1, Sprint 2, Sprint 3 või Sprint 4.
 Lisa ülesanne rühma Kanban-tahvlile (Projects).
 -->
-```
+
