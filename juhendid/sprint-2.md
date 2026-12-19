@@ -42,7 +42,7 @@ Jagage andmete analüüsimisega seotud ülesanded rühmaliikmete vahel nii, et i
 
 ## Iseseisev töö sprindi lõpus
 
-**[Enesehindamine](../mallid/enesehindamine.md).** Hinnake oma teadmisi ja oskusi [hindamisjuhendis](hindamine.md) kirjeldatud enesehindamise tasemete järgi. Lähtuge nendest hindamiskriteeriumidest, millega seotud tegevusi olete seni teinud.
+**Enesehindamine.** Hinnake oma teadmisi ja oskusi [hindamisjuhendis](hindamine.md) kirjeldatud enesehindamise tasemete järgi. Lähtuge nendest hindamiskriteeriumidest, millega seotud tegevusi olete seni teinud.
 
 Vaadake enesehindamise käigus üle ka sissejuhatavas tunnis seatud isiklikud õpieesmärgid.
 
