@@ -4,9 +4,9 @@ Selles sprindis analüüsite põhjalikumalt küsitluse tulemusi ning kavandate n
 
 ## 5. tund – 40 min
 
-**Eelmise sprindi vahekokkuvõte.** Koostage rühmaga [eelmise sprindi vahekokkuvõte]([eelmise sprindi vahekokkuvõte](vahekokkuvotted.md)). Analüüsige oma koostööd ja töökorraldust ning leppige saadud kogemuste ja õpetaja tagasiside põhjal kokku, mida teete selles sprindis teisiti.
+**Eelmise sprindi vahekokkuvõte.** Koostage rühmaga eelmise sprindi vahekokkuvõte. Analüüsige oma koostööd ja töökorraldust ning leppige saadud kogemuste ja õpetaja tagasiside põhjal kokku, mida teete selles sprindis teisiti.
 
-**Sprindi töö planeerimine.** Vahetage rühmas rolle. Vaadake üle teise sprindi ülesanded [Kanban-tahvlil](LISA-KANBAN-TAHVLI-LINK) ning leppige kokku vastutajad ja tähtajad. Vajaduse korral lisage ülesandeid. Uuendage töö käigus ülesannete seisu ja lisage kaartidele lingid tehtud töödele.
+**Sprindi töö planeerimine.** Vahetage rühmas rolle. Vaadake üle teise sprindi ülesanded [Kanban-tahvlil](https://github.com/users/astridmp-mp/projects/1) ning leppige kokku vastutajad ja tähtajad. Vajaduse korral lisage ülesandeid. Uuendage töö käigus ülesannete seisu ja lisage kaartidele lingid tehtud töödele.
 
 **Arvutused.** Jätkake tööd esimeses sprindis korrastatud andmetabeliga. Koostage küsitluse vastuste põhjal sageduste ja suhteliste sageduste tabel. Leidke arvandmete aritmeetiline keskmine, mediaan, mood, miinimum, maksimum ja ulatus.
 
