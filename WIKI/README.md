@@ -17,6 +17,7 @@ Siit kaustast leiad digiloovtöö projekti peamised tööfailid ja dokumentatsio
 - [Kasutusjuhend](kasutusjuhend.md)
 - [Vahekokkuvõtted](vahekokkuvõtted.md)
 - [Lõppkokkuvõte](lõppkokkuvõte.md)
+- [Külgmenüü (\_Sidebar)](_Sidebar.md)
 
 ## Kasulikud viited
 
