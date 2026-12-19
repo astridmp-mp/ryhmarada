@@ -16,7 +16,7 @@ Leppige rühmaga kokku prototüübi ühine kujundus ja tööjaotus nii, et kõik
 
 **Prototüübi kontrollimine.** Proovige ise prototüübi abil kavandatud tegevus algusest lõpuni läbi teha. Kontrollige, kas lingid töötavad, kasutuslugude vastuvõtukriteeriumid on täidetud ning prototüüp vastab tegevusskeemile, sealhulgas olukorrale, kus midagi on puudu või ei õnnestu. Vajaduse korral parandage prototüüpi. Säilitage enne kasutajakatsetusi prototüübi esimene versioon ja lisage sellele link projekti Wikisse.
 
-**Katsetamise kava.** Koostage [katsetamise juhendi](JÄTA-OLEMASOLEV-LINK) põhjal kasutajakatsetuste kava.
+**Katsetamise kava.** Koostage katsetamise juhendi põhjal kasutajakatsetuste kava.
 
 **Katse proovimine.** Proovige koostatud katsetamise kava teise rühmaga läbi ning vajaduse korral täiendage seda enne sihtrühma esindajatega katsetamist.
 
