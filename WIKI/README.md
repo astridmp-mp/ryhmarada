@@ -15,15 +15,21 @@ Siit kaustast leiad digiloovtöö projekti peamised tööfailid ja dokumentatsio
 - [Prototüüp](prototyyp.md)
 - [Kasutajakatsetused](kasutajakatsetused.md)
 - [Kasutusjuhend](kasutusjuhend.md)
-- [Vahekokkuvõtted](vahekokkuvotted.md)
+- [Vahekokkuvõtted](vahekokkuvõtted.md)
 - [Lõppkokkuvõte](lõppkokkuvõte.md)
+
+## Kasulikud viited
+
+- [Tagasi pealehele](../README.md)
+- [Õpetaja juhend (lähteülesanne)](../juhendid/opetaja-juhend.md)
+- [Kanban-tahvel](https://github.com/users/astridmp-mp/projects/1)
 
 ## Kuidas seda kausta kasutada?
 
 1. Alusta faili **projekti-kirjeldus.md** täitmisest.
 2. Seejärel tee läbi analüüsifailid: **kysitluse-tulemused.md**, **persoonad.md**, **stsenaariumid.md** ja **kasutuslood.md**.
 3. Dokumenteeri lahendus failides **prototyyp.md**, **kasutajakatsetused.md** ja **kasutusjuhend.md**.
-4. Projekti jooksul täida **vahekokkuvotted.md**.
+4. Projekti jooksul täida **vahekokkuvõtted.md**.
 5. Projekti lõpus täida **lõppkokkuvõte.md**.
 
 ## Tähtis
