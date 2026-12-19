@@ -1,60 +1,87 @@
-# Rühmarada – 8. klassi digiloovtöö
+# Kuidas teha rühmatöö sujuvamaks?
 
-Tere tulemast projekti **Rühmarada** repositooriumisse! Siit leiad kõik projekti juhendid, tööpõhjad ja meeskonna dokumentatsiooni.
+Rühmatöös tuleb sageli ette olukordi, kus töö jääb seisma. Näiteks:
 
-* **Kanban-tahvel:** [GitHub Projects](https://github.com/users/astridmp-mp/projects/1)
+- keegi ei tea, mis on järgmine samm;
+- pole selge, kes mille eest vastutab;
+- abi on vaja, aga pole teada, kellelt seda küsida;
+- tähtaeg läheneb ja keegi ei märka seda.
 
----
+Valige neist üks olukord või pakkuge välja mõni muu. Teie ülesanne on leida sellele probleemile digitaalne lahendus. Esialgu te veel ei tea, kas see probleem on ka teistele oluline. 1. sprindis ehk projekti esimeses tööetapis uurite seda küsitluse abil.
 
-## Juhendid (juhendid/)
+Kui küsitlus näitab, et teie valitud probleem ei ole kaaslastele oluline, aga välja tuleb mõni teine mure, võite oma probleemi muuta. See ei ole viga, vaid hea uurimistöö tulemus. Täiendage oma projekti kirjeldust [Wikis](WIKI/projekti-kirjeldus.md), selgitage, mida küsitlus näitas, mida muutsite ja miks, ning jätkake uue probleemiga.
 
-Alusta siit, et tutvuda projekti ülesehituse, reeglite ja sprindijuhenditega:
+Keskenduge ühele olukorrale: uurige seda, katsetage lahendust kasutajatega ja parandage seda. Teie lahendus on prototüüp ehk digilahenduse katsetamiseks loodud mudel. Selle välimuse, tekstid ja toimimise mõtlete välja ise.
 
-- [Sissejuhatus](juhendid/sissejuhatus.md)
-- [Õpetaja juhend (lähteülesanne)](juhendid/opetaja-juhend.md)
-- [AI reeglid](juhendid/ai-reeglid.md)
-- [GitHubi juhend](juhendid/githubi-juhend.md)
-- [Hindamine](juhendid/hindamine.md)
-- [Sõnastik](juhendid/sonastik.md)
-- [Küsitluse juhend](juhendid/kysitlus.md)
-- [Andmeanalüüs](juhendid/andmeanalyys.md)
-- [Testimine](juhendid/testimine.md)
-- ### Õpetajale (`opetajale/`)
+## Mis lõpuks valmib?
 
+Töötate **2–4-liikmelistes rühmades**. Projekti lõpuks on teil valmis järgmised peamised tööd:
+- küsitlus, selle andmetabel ja diagrammid;
+- paberprototüüp ehk lahenduse visand paberil;
+- klikitav prototüüp, milles on 3–5 omavahel seotud ekraanivaadet;
+- vähemalt kolme sihtrühma esindajaga (inimesega, kellele teie lahendus on mõeldud) tehtud kasutajakatsete tulemused, vähemalt üks tulemuste põhjal tehtud parandus ning korduskatse tulemused;
+- lühike kasutusjuhend;
+- liftikõne ehk lühike lahendust tutvustav esitlus.
+
+Iga rühmaliige saab eraldi hinde informaatikas, matemaatikas ja eesti keeles. Hindamisel arvestatakse nii rühma ühist tööd kui ka igaühe teadmisi, oskusi ja panust. Täpsemalt lugege [hindamisjuhendist](juhendid/hindamine.md).
+
+## Mida te õpite?
+
+- **Informaatika:** õpite, kuidas leida kasutaja probleem, kavandada sellele lahendus samm-sammult, teha ja katsetada prototüüpi ning katse põhjal seda parandada.
+- **Matemaatika:** õpite, kuidas koguda ja korrastada küsitluse andmeid, leida sagedused, suhtelised sagedused, aritmeetiline keskmine, mediaan, mood, miinimum, maksimum ja ulatus, esitada tulemusi tabelite ja diagrammidena ning teha andmete põhjal järeldusi.
+- **Eesti keel:** õpite, kuidas sõnastada selgeid küsimusi, kirjutada arusaadav juhend, oma teksti toimetada ja lahendust liftikõnes veenvalt põhjendada.
+
+Lisaks harjutate rühmas koostööd: jagate rolle, lepite kokku ja annate üksteisele tagasisidet. Õpite oma tööd planeerima ja ennast hindama, kasutajaga suhtlema ning digivahendeid turvaliselt kasutama.
+
+## Ajakava ja töövahendid
+
+Projekt kestab **12 õppetundi**, millele lisandub digiloovtöö kaitsmine. Projekt koosneb ühest sissejuhatavast tunnist ja neljast sprindist. Esimesed kolm sprinti kestavad igaüks kolm õppetundi ning neljas sprint kaks õppetundi. Iga sprindi kohta võib lisanduda kuni 30 minutit iseseisvat tööd. Täpse ajakava annab õpetaja.
+
+Töös kasutate neid vahendeid:
+- **GitHub:** siit leiate juhendid ja oma rühma ülesannete tahvli ehk Kanban-tahvli ning siia salvestate oma töö.
+- **Veebipõhine küsitlusvahend:** küsitluse koostamiseks ja vastuste kogumiseks.
+- **Figma, esitlusprogramm või muu koolis lubatud programm:** prototüübi tegemiseks.
+- **Tabelarvutusprogramm:** küsitluse andmete analüüsiks ja diagrammide tegemiseks.
+
+> **Andmekaitse:** Kui teil pole mõnele vahendile ligipääsu, aitab õpetaja leida asenduse. Ärge lisage avalikku projektikeskkonda küsitluses või kasutajakatsetes osalenud inimeste pärisnimesid ega muid isikuandmeid. Kasutage nende asemel tähiseid, näiteks „Vastaja 1“.
+
+## Kuidas alustada?
+
+1. Tutvuge [hindamisjuhendiga](juhendid/hindamine.md).
+2. Avage [sissejuhatava tunni juhend](juhendid/sissejuhatus.md) ja järgige seal toodud tegevusjuhiseid.
+3. Kui sissejuhatava tunni tegevused on tehtud, liikuge edasi [esimese sprindi juurde](juhendid/sprint-1.md).
+
+## Juhendid ja materjalid
+
+Iga etapi jaoks on oma juhend:
+- [Sissejuhatus: Rühma moodustamine ja töö planeerimine](juhendid/sissejuhatus.md)
+- [1. sprint: Kasutaja ja küsitlus](juhendid/sprint-1.md)
+- [2. sprint: Andmete analüüs ja lahenduse kavandamine](juhendid/sprint-2.md)
+- [3. sprint: Klikitav prototüüp ja kasutajakatsetused](juhendid/sprint-3.md)
+- [4. sprint: Lahenduse täiustamine ja digiloovtöö kaitsmine](juhendid/sprint-4.md)
+
+Lisaks leiate abi siit:
+- [Küsitluse koostamise juhend](juhendid/kysitlus.md): kuidas koostada häid küsimusi ja küsitlust katsetada.
+- [Andmeanalüüsi juhend](juhendid/andmeanalyys.md): kuidas vastuseid korrastada, analüüsida ja järeldusi teha.
+- [Kasutajakatse juhend](juhendid/testimine.md): kuidas prototüüpi katsetada.
+- [Tehisaru kasutamise kokkulepped](juhendid/ai-reeglid.md): millal ja kuidas tehisaru kasutada tohib.
+- [Sõnastik](juhendid/sonastik.md): digiloovtöö tegemisel kasutatavate mõistete selgitused.
+
+Oma rühma töö korraldamiseks kasutate:
+- [Wiki](WIKI/README.md): teie rühma projekti dokumenteerimiseks, töötulemuste ja vahekokkuvõtete koondamiseks. Juhendid ja mallid paiknevad repositooriumis.
+- **Kanban-tahvel:** ülesannete planeerimiseks, vastutajate ja tähtaegade määramiseks ning töö edenemise jälgimiseks *(lisa siia oma GitHub Projectsi link)*.
+
+## Õpetajale: millest see projekt lähtub?
+
+Projekt põhineb RühmaRaja arendusprojektil, mis valmis kursusel „Õpikeskkonnad ja võrgustatud õpe“. Selle autorid on Astrid Maasen-Pärnala, Diana Logvinenko, Jaanus Paasoja ja Helery Sagaja. Käesoleva stardipaketi koostasid kursusel „Informaatika didaktika“ Astrid, Jaanus ja Helery. Projekti seisu kirjeldab 5. detsembri kokkuvõte.
+
+RühmaRada ei ole õpilase jaoks valmis vastus. Õpilased alustavad probleemist ja oma küsitlusest. RühmaRada tuleb neile näiteks alles 2. sprindis, kui nad analüüsivad sarnaseid lahendusi. Õpilaste tööd ei esitata varasema meeskonna tööna ega vastupidi.
+
+Projekt järgib TLÜ e-õpikut [„Digiloovtöö“](https://web.htk.tlu.ee/informaatika/digiloovtoo/front-matter/introduction/): sissejuhatav faas ja neli sprinti, persoonad ja stsenaariumid, paberprototüüp enne interaktiivset prototüüpi, enese- ja partnerhindamine ning digiloovtöö kaitsmine, mis hõlmab liftikõnet, prototüübi demonstratsiooni, tehtud valikute põhjendamist ja küsimustele vastamist. E-õpik soovitab Taigat. Meie kasutame GitHubi, sest kursuse „Informaatika didaktika“ ülesanne näeb seda ette. Täpsem töökorraldus on kirjeldatud [GitHubi kasutamise juhendis](juhendid/githubi-juhend.md).
+
+Ülesanded on RühmaRada projektis. Õpilaste töid näete vaates „Õpilaste stardikomplekt“, mille filter on `label:opilasprojekt`. Samas projektis on ka koostajate ettevalmistustööd.
+
+### Õpetaja materjalid (`opetajale/`)
+- [Digiloovtöö juhend õpetajale](opetajale/digiloovtööjuhend.md)
 - [Õpetaja hindamisjuhend](opetajale/hindamisjuhend.md)
 - [Õpitulemused ja lõiming](opetajale/opitulemused-ja-loiming.md)
-- [Digiloovtöö juhend](opetajale/digiloovtööjuhend.md)
-
-### Sprindid
-
-- [Sprint 1](juhendid/sprint-1.md)
-- [Sprint 2](juhendid/sprint-2.md)
-- [Sprint 3](juhendid/sprint-3.md)
-- [Sprint 4](juhendid/sprint-4.md)
-
----
-
-## Projekti dokumentatsioon (WIKI/)
-
-Kõik rühma täidetavad tööfailid ja dokumentatsioon asuvad kaustas [WIKI](WIKI/README.md):
-
-- [Avaleht (Home)](WIKI/Home.md)
-- [Projekti kirjeldus](WIKI/projekti-kirjeldus.md)
-- [Sarnaste lahenduste võrdlus](WIKI/sarnaste-lahenduste-vordlus.md)
-- [Küsitluse tulemused](WIKI/kysitluse-tulemused.md)
-- [Mõistete kaart](WIKI/moistete-kaart.md)
-- [Persoonad](WIKI/persoonad.md)
-- [Stsenaariumid](WIKI/stsenaariumid.md)
-- [Kasutuslood](WIKI/kasutuslood.md)
-- [Prototüüp](WIKI/prototyyp.md)
-- [Kasutajakatsetused](WIKI/kasutajakatsetused.md)
-- [Kasutusjuhend](WIKI/kasutusjuhend.md)
-- [Vahekokkuvõtted](WIKI/vahekokkuvõtted.md)
-- [Lõppkokkuvõte](WIKI/lõppkokkuvõte.md)
-
----
-
-## Kiire ülevaade kaustadest
-
-- **`juhendid/`** – õpetaja lähteülesanne, reeglid, metoodilised juhendid ja 1.–4. sprindi ülesanded.
-- **`WIKI/`** – rühma enda täidetav dokumentatsioon ja projekti tulemused.
