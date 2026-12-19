@@ -69,7 +69,7 @@ Lisaks leiate abi siit:
 
 Oma rühma töö korraldamiseks kasutate:
 - [Wiki](WIKI/README.md): teie rühma projekti dokumenteerimiseks, töötulemuste ja vahekokkuvõtete koondamiseks. Juhendid ja mallid paiknevad repositooriumis.
-- **Kanban-tahvel:** ülesannete planeerimiseks, vastutajate ja tähtaegade määramiseks ning töö edenemise jälgimiseks *(lisa siia oma GitHub Projectsi link)*.
+- [Kanban-tahvel](https://github.com/users/astridmp-mp/projects/1/views/1): ülesannete planeerimiseks, vastutajate ja tähtaegade määramiseks ning töö edenemise jälgimiseks.
 
 ## Õpetajale: millest see projekt lähtub?
 
