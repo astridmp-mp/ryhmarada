@@ -22,7 +22,7 @@ Selles sprindis täiustate oma prototüüpi kasutajakatsetuste tulemuste põhjal
 
 Harjutage liftikõne ja prototüübi demonstreerimine rühmaga läbi, et kontrollida esinemise sujuvust ja mahtumist etteantud aega.
 
-**Projekti kokkuvõte ja tööde ülevaatamine.** Koostage rühmaga kogu projekti kokkuvõte, kasutades [Wiki lõppkokkuvõtte tööpõhja](../Wiki/loppkokkuvote.md). Vaadake [hindamisjuhendi](hindamine.md) abil üle oma töötulemused ja igaühe panus. Uuendage Kanban-tahvlil ülesannete seisu ning lisage puuduvad lingid tehtud töödele. Põhjendage, kui mõni ülesanne jäi tegemata.
+**Projekti kokkuvõte ja tööde ülevaatamine.** Koostage rühmaga kogu projekti kokkuvõte, kasutades [Wiki lõppkokkuvõtte tööpõhja](../WIKI/lõppkokkuvõte.md) Vaadake [hindamisjuhendi](hindamine.md) abil üle oma töötulemused ja igaühe panus. Uuendage Kanban-tahvlil ülesannete seisu ning lisage puuduvad lingid tehtud töödele. Põhjendage, kui mõni ülesanne jäi tegemata.
 
 ## Iseseisev töö enne kaitsmist (kuni 30 min)
 
