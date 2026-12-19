@@ -4,28 +4,30 @@ Siit kaustast leiad digiloovtöö projekti peamised tööfailid ja dokumentatsio
 
 ## Kiirlingid
 
-- [Projekti kirjeldus](./projekti-kirjeldus.md)
-- [Persoonad](./persoonad.md)
-- [Stsenaariumid](./stsenaariumid.md)
-- [Teooria](./teooria.md)
-- [Ajakava (üldine)](./ajakava-uldine.md)
-- [Ajakava (sprindid)](./ajakava-sprindid.md)
-- [Planeeritavad issue'd](./planeeritavad-issued.md)
-- [Vahekokkuvõtted](./vahekokkuvotted.md)
-- [Retrospektiivid](./retrospektiivid.md)
-- [Lõppkokkuvõte](./loppkokkuvote.md)
+- [Avaleht (Home)](Home.md)
+- [Projekti kirjeldus](projekti-kirjeldus.md)
+- [Sarnaste lahenduste võrdlus](sarnaste-lahenduste-vordlus.md)
+- [Küsitluse tulemused](kysitluse-tulemused.md)
+- [Mõistete kaart](moistete-kaart.md)
+- [Persoonad](persoonad.md)
+- [Stsenaariumid](stsenaariumid.md)
+- [Kasutuslood](kasutuslood.md)
+- [Prototüüp](prototyyp.md)
+- [Kasutajakatsetused](kasutajakatsetused.md)
+- [Kasutusjuhend](kasutusjuhend.md)
+- [Vahekokkuvõtted](vahekokkuvotted.md)
+- [Lõppkokkuvõte](lõppkokkuvõte.md)
 
 ## Kuidas seda kausta kasutada?
 
 1. Alusta faili **projekti-kirjeldus.md** täitmisest.
-2. Seejärel tee läbi analüüsifailid: **persoonad** ja **stsenaariumid**.
-3. Pane paika üldine ajakava ja sprindid.
-4. Loo töö käigus issue’d vastavalt failile **planeeritavad-issue-d.md**.
-5. Projekti jooksul täida vahekokkuvõtteid ja retrospektiive.
-6. Projekti lõpus täida **lõppkokkuvote.md**.
+2. Seejärel tee läbi analüüsifailid: **kysitluse-tulemused.md**, **persoonad.md**, **stsenaariumid.md** ja **kasutuslood.md**.
+3. Dokumenteeri lahendus failides **prototyyp.md**, **kasutajakatsetused.md** ja **kasutusjuhend.md**.
+4. Projekti jooksul täida **vahekokkuvotted.md**.
+5. Projekti lõpus täida **lõppkokkuvõte.md**.
 
 ## Tähtis
 
 - See **WIKI** kaust on repositooriumi sees olev dokumentatsioonikaust.
 - See **ei ole sama asi** mis GitHubi eraldi Wiki funktsioon.
-- GitHub Wiki kasutamine võib olla lisavõimalus edasijõudnutele.
+- GitHub Wiki kasutamine võib olla lisavõimalus edasijõudnutele (seal on abiks ka `_Sidebar.md` fail).
