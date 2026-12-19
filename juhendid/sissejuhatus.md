@@ -14,7 +14,7 @@ Selles tunnis moodustate oma rühma, tutvute projekti töökorralduse ja vajalik
 
 Kui teie rühmas on vähem kui neli liiget, jagage rollid omavahel nii, et kõik vajalikud ülesanded oleksid kaetud. Ühel rühmaliikmel võib olla mitu rolli. Rolle vahetate iga sprindi alguses. Roll tähendab vastutust, mitte seda, et teised selles osas kaasa ei tee. Igaüks peab saama harjutada ja näidata oma teadmisi ja oskusi kõigis kolmes aines.
 
-**Tutvumine.** Tutvuge oma rühma [Kanban-tahvliga] https://github.com/users/astridmp-mp/projects/1. Vaadake, millised ülesanded on tahvlil, kuidas määrata ülesandele vastutajat ning kuidas märkida ülesande edenemist. Liigutage harjutamiseks üks ülesanne sobivasse tulpa.
+**Tutvumine.** Tutvuge oma rühma [Kanban-tahvliga](https://github.com/users/astridmp-mp/projects/1). Vaadake, millised ülesanded on tahvlil, kuidas määrata ülesandele vastutajat ning kuidas märkida ülesande edenemist. Liigutage harjutamiseks üks ülesanne sobivasse tulpa.
 
 **Probleem ja sihtrühm.** Arutage rühmas, milliseid raskusi olete rühmatööde tegemisel kogenud. Valige üks probleem, mida soovite lähemalt uurida. Võite lähtuda projekti avalehel toodud näidetest või valida enda kogemustest lähtuva probleemi.
 
