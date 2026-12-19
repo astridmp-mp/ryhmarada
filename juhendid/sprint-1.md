@@ -6,7 +6,7 @@ Selles sprindis uurite, kas teie valitud probleem esineb ka teistel inimestel ni
 
 ### Sprindi töö planeerimine
 
-Avage oma rühma [Kanban-tahvel](LISA-KANBAN-TAHVLI-LINK) ja vaadake üle esimese sprindi ülesanded. Leppige kokku ülesannete vastutajad ja tähtajad. Vajaduse korral lisage uusi ülesandeid.
+Avage oma rühma Kanban-tahvel (lisa siia oma rühma tahvli link)ja vaadake üle esimese sprindi ülesanded. Leppige kokku ülesannete vastutajad ja tähtajad. Vajaduse korral lisage uusi ülesandeid.
 
 Uuendage töö käigus ülesannete seisu ja lisage ülesannete kaartidele lingid tehtud töödele. Kui vajate Kanban-tahvli kasutamisel abi, vaadake [GitHubi kasutamise juhendit](githubi-juhend.md).
 
