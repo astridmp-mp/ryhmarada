@@ -6,7 +6,7 @@ Tere tulemast projekti **Rühmarada** repositooriumisse! Siit leiad kõik projek
 
 ---
 
-## Juhendid (`juhendid/`)
+## Juhendid (juhendid/)
 
 Alusta siit, et tutvuda projekti ülesehituse, reeglite ja sprindijuhenditega:
 
@@ -19,7 +19,7 @@ Alusta siit, et tutvuda projekti ülesehituse, reeglite ja sprindijuhenditega:
 - [Küsitluse juhend](juhendid/kysitlus.md)
 - [Andmeanalüüs](juhendid/andmeanalyys.md)
 - [Testimine](juhendid/testimine.md)
-- ### Õpetajale (`opetajale/`)
+- ### Õpetajale (opetajale/)
 * [Õpetaja hindamisjuhend](opetajale/hindamisjuhend.md)
 * [Õpitulemused ja lõiming](opetajale/opitulemused-ja-loiming.md)
 
@@ -32,7 +32,7 @@ Alusta siit, et tutvuda projekti ülesehituse, reeglite ja sprindijuhenditega:
 
 ---
 
-## Projekti dokumentatsioon (`WIKI/`)
+## Projekti dokumentatsioon (WIKI/)
 
 Kõik rühma täidetavad tööfailid ja dokumentatsioon asuvad kaustas [WIKI](WIKI/README.md):
 
