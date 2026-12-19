@@ -4,7 +4,7 @@ Selles sprindis analüüsite põhjalikumalt küsitluse tulemusi ning kavandate n
 
 ## 5. tund – 40 min
 
-**Eelmise sprindi vahekokkuvõte.** Koostage rühmaga [eelmise sprindi vahekokkuvõte](../mallid/vahekokkuvote.md). Analüüsige oma koostööd ja töökorraldust ning leppige saadud kogemuste ja õpetaja tagasiside põhjal kokku, mida teete selles sprindis teisiti.
+**Eelmise sprindi vahekokkuvõte.** Koostage rühmaga [eelmise sprindi vahekokkuvõte]([eelmise sprindi vahekokkuvõte](vahekokkuvotted.md)). Analüüsige oma koostööd ja töökorraldust ning leppige saadud kogemuste ja õpetaja tagasiside põhjal kokku, mida teete selles sprindis teisiti.
 
 **Sprindi töö planeerimine.** Vahetage rühmas rolle. Vaadake üle teise sprindi ülesanded [Kanban-tahvlil](LISA-KANBAN-TAHVLI-LINK) ning leppige kokku vastutajad ja tähtajad. Vajaduse korral lisage ülesandeid. Uuendage töö käigus ülesannete seisu ja lisage kaartidele lingid tehtud töödele.
 
