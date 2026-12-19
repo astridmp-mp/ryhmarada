@@ -16,7 +16,7 @@ Projekt järgib TLÜ e-õpikut [„Digiloovtöö“](https://web.htk.tlu.ee/info
 * **Matemaatikaõpetaja** toetab küsitlusandmete korrastamist, statistilisi arvutusi, diagrammide valikut ja tulemuste tõlgendamist.
 * **Eesti keele õpetaja** toetab küsimuste sõnastamist, intervjuud, tekstide koostamist, argumenteerimist ja suulist esitlust.
 
-Täpsemad õpitulemused: [opitulemused.md](opitulemused.md)
+Täpsemad õpitulemused: [opitulemused-ja-loiming.md](../opetajale/opitulemused-ja-loiming.md)
 
 ## Projekti ajakava
 
@@ -99,7 +99,7 @@ Sissejuhatavas tunnis seavad õpilased isiklikud õpieesmärgid, mille juurde p�
 * kaitsmiseelne individuaalne enesehindamine koos lõpurefleksiooniga.
 
 Viited hindamisdokumentidele:
-* **Õpetaja hindamisjuhend** *(individuaalsete teadmiste ja oskuste hindamine ning hinnete kujunemine – lisamisel eraldi failina)*.
+* [Õpetaja hindamisjuhend](../opetajale/hindamisjuhend.md) – individuaalsete teadmiste ja oskuste hindamine ning hinnete kujunemine.
 * [Õpilaste hindamiskriteeriumid](hindamine.md) – hindamiskriteeriumid õpilastele.
 
 ## Digiloovtöö kaitsmine
