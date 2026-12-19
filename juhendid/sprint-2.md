@@ -20,7 +20,7 @@ Jagage andmete analüüsimisega seotud ülesanded rühmaliikmete vahel nii, et i
 
 ## 6. tund – 40 min
 
-**Sarnased lahendused.** Uurige 2–3 olemasolevat lahendust, näiteks [Rühmarada](LISA-RUHMARADA-LINK), [Google Classroom](https://classroom.google.com/), [Trello](https://trello.com/) või kooli e-päevik. Mõelge, mis aitab teie persoonal soovitud tegevust teha ja mis võiks teda takistada. Pange kirja, mida uurisite, mida märkasite ja milliseid ideid saite oma lahenduse jaoks. Lisage uuritud lahenduste juurde lingid või allikaviited. Võrdluse vormi võite ise valida. Võite kasutada [WIKI tööpõhja](../Wiki/sarnaste-lahenduste-vordlus.md).
+**Sarnased lahendused.** Uurige 2–3 olemasolevat lahendust, näiteks [Rühmarada](LISA-RUHMARADA-LINK), [Google Classroom](https://classroom.google.com/), [Trello](https://trello.com/) või kooli e-päevik. Mõelge, mis aitab teie persoonal soovitud tegevust teha ja mis võiks teda takistada. Pange kirja, mida uurisite, mida märkasite ja milliseid ideid saite oma lahenduse jaoks. Lisage uuritud lahenduste juurde lingid või allikaviited. Võrdluse vormi võite ise valida. Võite kasutada [Wiki tööpõhja](../WIKI/sarnaste-lahenduste-vordlus.md).
 
 **Ideed.** Iga rühmaliige pakub välja oma lahendusidee, näiteks visandi, skeemi või lühikese kirjeldusena. Võrrelge ideid persoona vajaduste ning küsitluse ja intervjuu tulemuste põhjal. Valige üks idee või ühendage sobivad ideed. Põhjendage, kuidas valitud lahendus kasutajat aitab ja miks selle valisite.
 
