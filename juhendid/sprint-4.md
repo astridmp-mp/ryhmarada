@@ -6,7 +6,7 @@ Selles sprindis täiustate oma prototüüpi kasutajakatsetuste tulemuste põhjal
 
 **Eelmise sprindi vahekokkuvõte.** Koostage rühmaga eelmise sprindi vahekokkuvõte. Analüüsige oma koostööd ja töökorraldust ning leppige saadud kogemuste ja õpetaja tagasiside põhjal kokku, mida teete selles sprindis teisiti.
 
-**Sprindi töö planeerimine.** Vahetage rühmas rolle. Vaadake üle neljanda sprindi ülesanded [Kanban-tahvlil](LISA-KANBAN-TAHVLI-LINK) ning leppige kokku vastutajad ja tähtajad. Vajaduse korral lisage ülesandeid. Uuendage töö käigus ülesannete seisu ja lisage kaartidele lingid tehtud töödele.
+**Sprindi töö planeerimine.** Vahetage rühmas rolle. Vaadake üle kolmanda sprindi ülesanded [Kanban-tahvlil](https://github.com/users/astridmp-mp/projects/1) ning leppige kokku vastutajad ja tähtajad. Vajaduse korral lisage ülesandeid. Uuendage töö käigus ülesannete seisu ja lisage kaartidele lingid tehtud töödele.
 
 **Prototüübi parandamine.** Tehke kolmandas sprindis kavandatud parandus või parandused. Näidake sobival viisil, mis prototüübis muutus. Säilitage esimene ja parandatud versioon ning lisage nende lingid [projekti Wikisse](LISA-WIKI-PROTOTYYP-LINK).
 
