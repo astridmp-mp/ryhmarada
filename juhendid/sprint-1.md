@@ -50,7 +50,7 @@ Kui teil ei õnnestu piisavalt vastuseid koguda, arutage õpetajaga, kuidas jõu
 
 **Andmed tabelisse.** Avage küsitluse vastused tabelarvutusprogrammis. Kontrollige, kas andmed on korrektselt tabelisse jõudnud ning kas esineb puuduvaid või sobimatuid vastuseid. Kasutage [andmeanalüüsi juhendit](andmeanalyys.md).
 
-Märkige puuduvad ja sobimatud vastused ning põhjendage, kui jätate mõne vastuse analüüsist välja. Lisage korrastatud andmetabeli link [küsitluse tulemuste lehele Wikis](../WIKI/kysitluse-tulemused.md).
+Märkige puuduvad ja sobimatud vastused ning põhjendage, kui jätate mõne vastuse analüüsist välja. Lisage korrastatud andmetabeli link küsitluse tulemuste lehele Wikis (või loo WIKI kausta tühi fail kysitluse-tulemused.md.
 
 Tutvuge küsitluse vastustega, et saada esmane ülevaade kasutajate kogemustest ja vajadustest. Põhjalikumalt analüüsite kogutud andmeid järgmises sprindis.
 
@@ -64,7 +64,7 @@ Vajaduse korral täpsustage või muutke oma probleemi kirjeldust. Pange [projekt
 
 **Persoona ja stsenaarium.** Kogutud andmed aitavad teil paremini mõista, kellele hakkate lahendust looma ja millises olukorras ta seda vajab.
 
-Koostage küsitluse ja intervjuu tulemuste põhjal persoona ja stsenaarium, kasutades vastavaid malle ([persoona mall](../mallid/persoonad.md), [stsenaariumi mall](../mallid/stsenaariumid.md)). Lisage valminud tööd või lingid neile vastavatele Wiki lehtedele: [persoona](../WIKI/persoonad.md) ja [stsenaarium](../WIKI/stsenaariumid.md).
+Koostage küsitluse ja intervjuu tulemuste põhjal persoona ja stsenaarium, kasutades vastavaid malle (persoona mall, stsenaariumi mall). Lisage valminud tööd või lingid neile vastavatele Wiki lehtedele: [persoona](../WIKI/persoonad.md) ja stsenaarium.
 
 Vaadake rühmaga koostatud persoona ja stsenaarium üle ning uuendage Kanban-tahvlil ülesannete seisu.
 
@@ -74,7 +74,7 @@ Enne järgmise sprindi algust tehke järgmised tegevused.
 
 **Tagasiside persoonale ja stsenaariumile.** Näidake oma persoonat ja stsenaariumi vähemalt ühele sihtrühma esindajale. Küsige, kas kirjeldatud kasutaja vajadused ja probleem tunduvad elulised ning kas midagi olulist on jäänud tähelepanuta.
 
-Vajaduse korral täiendage oma persoonat ja stsenaariumi. Pange saadud tagasiside kirja vastavatele Wiki lehtedele ([persoona](../WIKI/persoonad.md), [stsenaarium](../WIKI/stsenaariumid.md)). Kui tegite selle põhjal muudatusi, selgitage, mida muutsite ja miks.
+Vajaduse korral täiendage oma persoonat ja stsenaariumi. Pange saadud tagasiside kirja vastavatele Wiki lehtedele ([persoona](../WIKI/persoonad.md), stsenaarium). Kui tegite selle põhjal muudatusi, selgitage, mida muutsite ja miks.
 
 ## Partnerhindamine
 
