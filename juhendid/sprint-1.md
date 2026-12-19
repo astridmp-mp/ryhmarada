@@ -34,7 +34,7 @@ Kui te ei jõua küsitlust tunnis katsetada ja jagada, leppige õpetajaga kokku,
 
 **Küsitluse katsetamine ja parandamine.** Paluge kahel väljaspool teie rühma oleval kaaslasel veebivormis küsitlust katsetada. Uurige, kas küsimused ja vastusevariandid olid arusaadavad ning kas küsitlusele oli võimalik probleemideta vastata.
 
-Parandage küsitlust saadud tagasiside põhjal. Pange [küsitluse tulemuste lehele Wikis](../WIKI/kysitluse-tulemused.md) kirja, mida muutsite ja miks, ning lisage sinna küsitluse link.
+Parandage küsitlust saadud tagasiside põhjal. Pange küsitluse tulemuste lehele Wikis kirja, mida muutsite ja miks, ning lisage sinna küsitluse link.
 
 **Küsitluse jagamine.** Enne küsitluse jagamist kontrollige, et see ei koguks vastajate nimesid, e-posti aadresse ega muid andmeid, mille põhjal oleks võimalik vastajaid tuvastada.
 
