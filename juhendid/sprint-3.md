@@ -14,9 +14,9 @@ Leppige rühmaga kokku prototüübi ühine kujundus ja tööjaotus nii, et kõik
 
 ## 9. tund – 40 min
 
-**Prototüübi kontrollimine.** Proovige ise prototüübi abil kavandatud tegevus algusest lõpuni läbi teha. Kontrollige, kas lingid töötavad, kasutuslugude vastuvõtukriteeriumid on täidetud ning prototüüp vastab tegevusskeemile, sealhulgas olukorrale, kus midagi on puudu või ei õnnestu. Vajaduse korral parandage prototüüpi. Säilitage enne kasutajakatsetusi prototüübi esimene versioon ja lisage sellele link [projekti Wikisse](LISA-WIKI-PROTOTYYP-LINK).
+**Prototüübi kontrollimine.** Proovige ise prototüübi abil kavandatud tegevus algusest lõpuni läbi teha. Kontrollige, kas lingid töötavad, kasutuslugude vastuvõtukriteeriumid on täidetud ning prototüüp vastab tegevusskeemile, sealhulgas olukorrale, kus midagi on puudu või ei õnnestu. Vajaduse korral parandage prototüüpi. Säilitage enne kasutajakatsetusi prototüübi esimene versioon ja lisage sellele link projekti Wikisse.
 
-**Katsetamise kava.** Koostage [katsetamise juhendi](testimine.md) põhjal [kasutajakatsetuste kava](../mallid/kasutajakatse.md).
+**Katsetamise kava.** Koostage [katsetamise juhendi](JÄTA-OLEMASOLEV-LINK) põhjal kasutajakatsetuste kava.
 
 **Katse proovimine.** Proovige koostatud katsetamise kava teise rühmaga läbi ning vajaduse korral täiendage seda enne sihtrühma esindajatega katsetamist.
 
