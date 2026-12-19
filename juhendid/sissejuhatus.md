@@ -18,9 +18,9 @@ Kui teie rühmas on vähem kui neli liiget, jagage rollid omavahel nii, et kõik
 
 **Probleem ja sihtrühm.** Arutage rühmas, milliseid raskusi olete rühmatööde tegemisel kogenud. Valige üks probleem, mida soovite lähemalt uurida. Võite lähtuda projekti avalehel toodud näidetest või valida enda kogemustest lähtuva probleemi.
 
-Pange oma [projekti kirjelduse tööpõhja Wikis](../Wiki/projekti-kirjeldus.md) kirja, milles probleem seisneb, kellel see esineb ja miks see teie arvates tekib. Praegu on need teie oletused, mida kontrollite esimeses sprindis.
+Pange oma [projekti kirjelduse tööpõhja Wikis](../WIKI/projekti-kirjeldus.md) kirja, milles probleem seisneb, kellel see esineb ja miks see teie arvates tekib. Praegu on need teie oletused, mida kontrollite esimeses sprindis.
 
-**Tegevuskava ja isiklikud õpieesmärgid.** Pange rühmaga [projekti kirjeldusse Wikis](../Wiki/projekti-kirjeldus.md) kirja, mida soovite projekti lõpuks valmis saada. Leppige kokku esimese sprindi ülesannete vastutajad ja märkige need Kanban-tahvlile.
+**Tegevuskava ja isiklikud õpieesmärgid.** Pange rühmaga [projekti kirjeldusse Wikiss](../WIKI/projekti-kirjeldus.md) kirja, mida soovite projekti lõpuks valmis saada. Leppige kokku esimese sprindi ülesannete vastutajad ja märkige need Kanban-tahvlile.
 
 Seejärel seadke igaüks endale 1–2 isiklikku õpieesmärki. Mõelge, mida soovite selle projekti käigus õppida või millist oskust arendada. Näiteks võite soovida õppida diagramme koostama, neutraalseid küsitluse küsimusi sõnastama või prototüübi vaateid omavahel siduma.
 
