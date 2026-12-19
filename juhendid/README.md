@@ -9,6 +9,9 @@
 - [Sprint 4: parandus ja kaitsmine](sprint-4.md)
 - [Õpitulemused](opitulemused.md)
 - [Hindamise kord](hindamine.md)
+- ## Õpetaja materjalid (`opetajale/`)
+- [Õpetaja hindamisjuhend](../opetajale/hindamisjuhend.md)
+- [Õpitulemused ja lõiming](../opetajale/opitulemused-ja-loiming.md)
 
 ## Metoodika, tööriistad ja reeglid
 - [Katsetamise juhend](testimine.md)
