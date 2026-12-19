@@ -24,7 +24,7 @@ Leppige rühmaga kokku prototüübi ühine kujundus ja tööjaotus nii, et kõik
 
 **Kasutajakatsetused.** Katsetage prototüübi sama versiooni vähemalt kolme sihtrühma esindajaga. Lähtuge koostatud kavast ja [katsetamise juhendist](testimine.md). Pange katsetuste tulemused kirja samasse dokumenti, milles koostasite kasutajakatsete kava.
 
-**Parandusotsus.** Võrrelge kasutajakatsetuste tähelepanekuid ja mõelge, millised muudatused aitaksid kasutajal soovitud tegevust paremini teha. Valige vähemalt üks parandus ning põhjendage valikut katsetulemuste põhjal. Lisage parandusotsus koos põhjendusega samasse dokumenti ning veenduge, et kasutajakatsete dokumentatsioon on [projekti Wikis](LISA-WIKI-KASUTAJAKATSED-LINK) kättesaadav. Parandused ja korduskatse teete neljandas sprindis.
+**Parandusotsus.** Võrrelge kasutajakatsetuste tähelepanekuid ja mõelge, millised muudatused aitaksid kasutajal soovitud tegevust paremini teha. Valige vähemalt üks parandus ning põhjendage valikut katsetulemuste põhjal. Lisage parandusotsus koos põhjendusega samasse dokumenti ning veenduge, et kasutajakatsete dokumentatsioon on [projekti Wikis](../WIKI/kasutajakatsetused.md) kättesaadav. Parandused ja korduskatse teete neljandas sprindis.
 
 ## Iseseisev töö sprindi lõpus
 
