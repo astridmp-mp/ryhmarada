@@ -4,9 +4,9 @@ Selles sprindis loote oma paberprototüübi põhjal klikitava prototüübi, kats
 
 ## 8. tund – 40 min
 
-**Eelmise sprindi vahekokkuvõte.** Koostage rühmaga [eelmise sprindi vahekokkuvõte](../mallid/vahekokkuvote.md). Analüüsige oma koostööd ja töökorraldust ning leppige saadud kogemuste ja õpetaja tagasiside põhjal kokku, mida teete selles sprindis teisiti.
+**Eelmise sprindi vahekokkuvõte.** Koostage rühmaga eelmise sprindi vahekokkuvõte. Analüüsige oma koostööd ja töökorraldust ning leppige saadud kogemuste ja õpetaja tagasiside põhjal kokku, mida teete selles sprindis teisiti.
 
-**Sprindi töö planeerimine.** Vahetage rühmas rolle. Vaadake üle kolmanda sprindi ülesanded [Kanban-tahvlil](LISA-KANBAN-TAHVLI-LINK) ning leppige kokku vastutajad ja tähtajad. Vajaduse korral lisage ülesandeid. Uuendage töö käigus ülesannete seisu ja lisage kaartidele lingid tehtud töödele.
+**Sprindi töö planeerimine.** Vahetage rühmas rolle. Vaadake üle kolmanda sprindi ülesanded [Kanban-tahvlil](https://github.com/users/astridmp-mp/projects/1) ning leppige kokku vastutajad ja tähtajad. Vajaduse korral lisage ülesandeid. Uuendage töö käigus ülesannete seisu ja lisage kaartidele lingid tehtud töödele.
 
 **Klikitav prototüüp.** Looge valitud vahendis 3–5 omavahel seotud vaatega klikitav prototüüp. Lähtuge paberprototüübist, selle katsetamisel saadud tagasisidest, kasutuslugudest ja tegevusskeemist. Kasutaja peab saama ühe tegevuse algusest lõpuni läbi teha ja vajaduse korral tagasi liikuda. Te ei pea programmeerima päriselt toimivat rakendust.
 
