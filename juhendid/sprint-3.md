@@ -1,23 +1,50 @@
-# Sprint 3. Katse ja andmed
+# Sprint 3. Klikitav prototüüp ja kasutajakatsetused
 
-## 7. tund – 40 min
-
-Testige sama prototüübi sama versiooni vähemalt kolme sihtrühma esindajaga. Igaüks teeb kaks ülesannet. Jagage testija, vaatleja ja märkija ülesandeid. Mõõtke aega sama reegli järgi; ärge õpetage lahendust katse ajal ette.
+Selles sprindis loote oma paberprototüübi põhjal klikitava prototüübi, katsetate seda sihtrühma esindajatega ning selgitate välja, mida saaks kasutaja jaoks paremini teha.
 
 ## 8. tund – 40 min
 
-Kontrollige kuut või enamat katsekirjet (10 min). Koostage sagedustabel, õnnestumiste osakaal ja ülesannete keskmised kestused (20 min). Kontrollige valemeid ja puuduvaid väärtusi (10 min).
+**Eelmise sprindi vahekokkuvõte.** Koostage rühmaga [eelmise sprindi vahekokkuvõte](../mallid/vahekokkuvote.md). Analüüsige oma koostööd ja töökorraldust ning leppige saadud kogemuste ja õpetaja tagasiside põhjal kokku, mida teete selles sprindis teisiti.
+
+**Sprindi töö planeerimine.** Vahetage rühmas rolle. Vaadake üle kolmanda sprindi ülesanded [Kanban-tahvlil](LISA-KANBAN-TAHVLI-LINK) ning leppige kokku vastutajad ja tähtajad. Vajaduse korral lisage ülesandeid. Uuendage töö käigus ülesannete seisu ja lisage kaartidele lingid tehtud töödele.
+
+**Klikitav prototüüp.** Looge valitud vahendis 3–5 omavahel seotud vaatega klikitav prototüüp. Lähtuge paberprototüübist, selle katsetamisel saadud tagasisidest, kasutuslugudest ja tegevusskeemist. Kasutaja peab saama ühe tegevuse algusest lõpuni läbi teha ja vajaduse korral tagasi liikuda. Te ei pea programmeerima päriselt toimivat rakendust.
+
+Leppige rühmaga kokku prototüübi ühine kujundus ja tööjaotus nii, et kõik saaksid selle loomisel osaleda. Kasutage väljamõeldud andmeid. Kasutage ainult materjale, mille kasutamiseks teil on õigus, ning märkige kasutatud piltide, tekstide ja muude materjalide allikad.
 
 ## 9. tund – 40 min
 
-Looge sobiv diagramm (15 min). Sõnastage kaks arvudele toetuvat järeldust ning piirang (10 min). Valige üks parandatav koht ja küsige õpetajalt tagasisidet (10 min). Tehke retrospektiiv (5 min).
+**Prototüübi kontrollimine.** Proovige ise prototüübi abil kavandatud tegevus algusest lõpuni läbi teha. Kontrollige, kas lingid töötavad, kasutuslugude vastuvõtukriteeriumid on täidetud ning prototüüp vastab tegevusskeemile, sealhulgas olukorrale, kus midagi on puudu või ei õnnestu. Vajaduse korral parandage prototüüpi. Säilitage enne kasutajakatsetusi prototüübi esimene versioon ja lisage sellele link [projekti Wikisse](LISA-WIKI-PROTOTYYP-LINK).
 
-## Sprindi lõpus näitate
+**Katsetamise kava.** Koostage [katsetamise juhendi](testimine.md) põhjal [kasutajakatsetuste kava](../mallid/kasutajakatse.md).
 
-Tegelikest katsetest täidetud tabel, valemid, sagedused, protsent, keskmised, diagramm ja üks põhjendatud parandusotsus.
+**Katse proovimine.** Proovige koostatud katsetamise kava teise rühmaga läbi ning vajaduse korral täiendage seda enne sihtrühma esindajatega katsetamist.
 
-## Igaühe panus ja iseseisev töö
+## 10. tund – 40 min
 
-Iga liige osaleb vähemalt ühe katse vaatlemises ja selgitab vähemalt üht enda kontrollitud arvutust. Kodus kuni 30 minutit andmefaili või kokkuvõtte korrastamiseks.
+**Kasutajakatsetused.** Katsetage prototüübi sama versiooni vähemalt kolme sihtrühma esindajaga. Lähtuge koostatud kavast ja [katsetamise juhendist](testimine.md). Pange katsetuste tulemused kirja samasse dokumenti, milles koostasite kasutajakatsete kava.
 
-Salvestage tõendite lingid oma rühma dokumenti ja vastavatesse ülesannetesse. Vastutajad ning täpsed tähtajad lepite ise kokku. [Hindamise kord](../docs/hindamine.md) on kogu töö vältel nähtav.
+**Parandusotsus.** Võrrelge kasutajakatsetuste tähelepanekuid ja mõelge, millised muudatused aitaksid kasutajal soovitud tegevust paremini teha. Valige vähemalt üks parandus ning põhjendage valikut katsetulemuste põhjal. Lisage parandusotsus koos põhjendusega samasse dokumenti ning veenduge, et kasutajakatsete dokumentatsioon on [projekti Wikis](LISA-WIKI-KASUTAJAKATSED-LINK) kättesaadav. Parandused ja korduskatse teete neljandas sprindis.
+
+## Iseseisev töö sprindi lõpus
+
+Täitke individuaalselt partnerhindamine, lähtudes [hindamisjuhendist](hindamine.md). Partnerhindamise vastuseid näeb ainult õpetaja.
+
+## Igaühe panus
+
+Iga rühmaliige osaleb klikitava prototüübi loomisel, kontrollimisel ning kasutajakatsetuste ettevalmistamisel ja läbiviimisel.
+
+Tehke oma panus nähtavaks Kanban-tahvlil. Olge valmis selgitama, mida tegite ja miks.
+
+## Sprindi kontrollnimekiri
+
+Vaadake üle [hindamisjuhend](hindamine.md) ja kontrollige, kas teie tehtud tööd vastavad selle sprindiga seotud hindamiskriteeriumidele.
+
+Enne järgmise sprindi algust kontrollige, kas:
+- [ ] Klikitav 3–5 omavahel seotud vaatega prototüüp on loodud ja kontrollitud.
+- [ ] Kasutatud materjalide allikad on märgitud ning prototüübi esimene versioon on säilitatud ja lingitud.
+- [ ] Katsetamise kava on koostatud, läbi proovitud ja vajaduse korral täiendatud.
+- [ ] Prototüüpi on katsetatud vähemalt kolme sihtrühma esindajaga ning tulemused on kirja pandud.
+- [ ] Vähemalt üks parandusotsus on tehtud ja katsetulemuste põhjal põhjendatud.
+- [ ] Kanban-tahvlil on kajastatud rühma ülesanded, vastutajad ja töö edenemine ning lisatud lingid tehtud töödele.
+- [ ] Iga rühmaliige on täitnud partnerhindamise.
