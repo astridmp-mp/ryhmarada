@@ -8,7 +8,7 @@ Selles sprindis täiustate oma prototüüpi kasutajakatsetuste tulemuste põhjal
 
 **Sprindi töö planeerimine.** Vahetage rühmas rolle. Vaadake üle kolmanda sprindi ülesanded [Kanban-tahvlil](https://github.com/users/astridmp-mp/projects/1) ning leppige kokku vastutajad ja tähtajad. Vajaduse korral lisage ülesandeid. Uuendage töö käigus ülesannete seisu ja lisage kaartidele lingid tehtud töödele.
 
-**Prototüübi parandamine.** Tehke kolmandas sprindis kavandatud parandus või parandused. Näidake sobival viisil, mis prototüübis muutus. Säilitage esimene ja parandatud versioon ning lisage nende lingid [projekti Wikisse](LISA-WIKI-PROTOTYYP-LINK).
+**Prototüübi parandamine.** Tehke kolmandas sprindis kavandatud parandus või parandused. Näidake sobival viisil, mis prototüübis muutus. Säilitage esimene ja parandatud versioon ning lisage nende lingid [projekti Wikisse](../WIKI/prototyyp.md)
 
 **Korduskatse.** Paluge vähemalt ühel sihtrühma esindajal parandatud lahendust proovida, lähtudes [katsetamise juhendist](testimine.md). Täiendage kolmandas sprindis koostatud kasutajakatsete dokumentatsiooni korduskatse tulemuste ja järeldustega. Selgitage katsetulemuste põhjal, kas ja kuidas aitas tehtud parandus kasutajal soovitud tegevust paremini teha.
 
