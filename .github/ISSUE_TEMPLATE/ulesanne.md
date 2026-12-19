@@ -6,24 +6,32 @@ labels: ''
 assignees: ''
 ---
 
-## Kirjeldus
+## Ülesande kirjeldus
 
-Kirjelda lühidalt, mida on vaja teha.
+Kirjelda lühidalt, mida on vaja teha ja miks.
 
-## Miks see on vajalik
+## Tegevused (vajaduse korral)
 
-Selgita, miks see tegevus on oluline.
+Jaga ülesanne vajaduse korral väiksemateks tegevusteks.
 
-## Tegevused
+- [ ]
+- [ ]
 
--
--
--
+## Oodatav tulemus
 
-## Valmiskriteerium
+Kirjelda, milline peab olema töötulemus, et ülesande saaks lugeda lõpetatuks.
 
-Kirjelda, millal võib selle ülesande lugeda lõpetatuks.
+## Tähtaeg
 
-## Lisainfo
+PP.KK.AAAA
 
-Lisa siia vajadusel muu oluline info.
+## Töötulemuse link
+
+Kui ülesande käigus valmis dokument, tabel, prototüüp või muu materjal, lisa siia selle link.
+
+<!--
+Määra ülesandele vastutaja (Assignee).
+Lisa vastava sprindi silt (Label): Sprint 1, Sprint 2, Sprint 3 või Sprint 4.
+Lisa ülesanne rühma Kanban-tahvlile (Projects).
+-->
+```
