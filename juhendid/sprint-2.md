@@ -2,7 +2,7 @@
 
 Selles sprindis analüüsite põhjalikumalt küsitluse tulemusi ning kavandate nende ja kasutaja vajaduste põhjal lahenduse. Uurite sarnaseid lahendusi, töötate välja oma idee ning koostate ja katsetate paberprototüüpi.
 
-## 5. tund – 40 min
+## 5. tund
 
 **Eelmise sprindi vahekokkuvõte.** Koostage rühmaga eelmise sprindi [vahekokkuvõte](../mallid/vahekokkuvote.md) ja lisage see [Wikisse](https://github.com/astridmp-mp/ryhmarada/wiki/vahekokkuvotted). Analüüsige oma koostööd ja töökorraldust ning leppige saadud kogemuste ja õpetaja tagasiside põhjal kokku, mida teete selles sprindis teisiti.
 
@@ -18,7 +18,7 @@ Jagage andmete analüüsimisega seotud ülesanded rühmaliikmete vahel nii, et i
 
 **Järeldused.** Koostage oma sõnadega lühike kokkuvõte küsitluse tulemustest, milles esitate vähemalt kaks arvutuste tulemustele toetuvat järeldust. Selgitage ka, mida kogutud andmete põhjal öelda ei saa ja miks. Vaadake üle esimeses sprindis valitud probleem, persoona ja stsenaarium. Kas põhjalikum analüüs kinnitab teie varasemaid otsuseid? Vajaduse korral täiendage neid ning põhjendage muudatusi. Lisage tabel, diagrammid ja järeldused [küsitluse tulemuste lehele](https://github.com/astridmp-mp/ryhmarada/wiki/kysitluse-tulemused).
 
-## 6. tund – 40 min
+## 6. tund
 
 **Sarnased lahendused.** Uurige 2–3 olemasolevat lahendust, näiteks [RühmaRaja prototüüpi](https://www.figma.com/proto/UjCPmCXbnEMoPj093iq2dM/R%C3%BChmarada-%E2%80%93-%C3%B5pikeskkonna-protot%C3%BC%C3%BCp?node-id=112-1530&t=L4vX4izIxYswxAiv-6&starting-point-node-id=112%3A1530) ([projekti tutvustus](https://helerys.wordpress.com/2026/12/05/ruhmarada-kuidas-sundis-ruhmatoode-haldamise-prototuup/)), [Google Classroom](https://classroom.google.com/), [Trello](https://trello.com/) või kooli e-päevik. Mõelge, mis aitab teie persoonal soovitud tegevust teha ja mis võiks teda takistada. Pange kirja, mida uurisite, mida märkasite ja milliseid ideid saite oma lahenduse jaoks. Lisage uuritud lahenduste juurde lingid või allikaviited. Võrdluse vormi võite ise valida. Võite kasutada [Wiki tööpõhja](https://github.com/astridmp-mp/ryhmarada/wiki/sarnaste-lahenduste-vordlus).
 
@@ -30,7 +30,7 @@ Jagage andmete analüüsimisega seotud ülesanded rühmaliikmete vahel nii, et i
 
 **Mõistete kaart ehk kontseptuaalne mudel.** Mõelge, millistest olulistest mõistetest teie lahendus koosneb ja kuidas need omavahel seotud on. Näiteks õpilane kuulub rühma, rühmal on ülesanded ja ülesandel on tähtaeg. Kujutage mõisted ja nende seosed skeemina. Lisage skeem [mõistete kaardi lehele](https://github.com/astridmp-mp/ryhmarada/wiki/moistete-kaart).
 
-## 7. tund – 40 min
+## 7. tund
 
 **Tegevusskeem.** Kirjeldage kasutaja tegevuse samme skeemi või pseudokoodina. Tegevusskeem näitab samme ja nendevahelisi seoseid, pseudokood kirjeldab neid lihtsate järjestatud juhistena. Näidake vähemalt üht valikut ning seda, mis juhtub tavalisel juhul ja siis, kui midagi on puudu või ei õnnestu.
 

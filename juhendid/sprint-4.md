@@ -1,8 +1,8 @@
-# Sprint 4. Lahenduse täiustamine ja digiloovtöö kaitsmine
+# Sprint 4. Lahenduse täiustamine ja kaitsmiseks valmistumine
 
 Selles sprindis täiustate oma prototüüpi kasutajakatsetuste tulemuste põhjal, kontrollite paranduse toimimist korduskatsega, koostate kasutusjuhendi ja valmistute digiloovtöö kaitsmiseks. Teete kokkuvõtted projektist ja mõtestate õpitut.
 
-## 11. tund – 40 min
+## 11. tund
 
 **Eelmise sprindi vahekokkuvõte.** Koostage rühmaga eelmise sprindi [vahekokkuvõte](../mallid/vahekokkuvote.md) ja lisage see [Wikisse](https://github.com/astridmp-mp/ryhmarada/wiki/vahekokkuvotted). Analüüsige oma koostööd ja töökorraldust ning leppige saadud kogemuste ja õpetaja tagasiside põhjal kokku, mida teete selles sprindis teisiti.
 
@@ -14,7 +14,7 @@ Selles sprindis täiustate oma prototüüpi kasutajakatsetuste tulemuste põhjal
 
 **Kasutusjuhendi koostamine.** Alustage kasutusjuhendi kirjutamist oma sihtrühmale, lähtudes persoonast ja parandatud prototüübist. Juhend peab aitama kasutajal soovitud tegevuse iseseisvalt läbi teha. Leppige kokku tööjaotus nii, et igaüks saaks kirjutada osa juhendist.
 
-## 12. tund – 40 min
+## 12. tund
 
 **Kasutusjuhendi toimetamine.** Lugege üksteise kirjutatud tekste ning andke tagasisidet nende arusaadavuse, loogilise ülesehituse, õigekeelsuse ja prototüübile vastavuse kohta. Parandage juhendit tagasiside põhjal. Olge valmis selgitama, mida ja miks muutsite. Säilitage juhendi esimene ja parandatud versioon ning tehke nähtavaks igaühe kirjutatud tekstilõigud. Lisage mõlemad versioonid [kasutusjuhendi lehele](https://github.com/astridmp-mp/ryhmarada/wiki/kasutusjuhend).
 

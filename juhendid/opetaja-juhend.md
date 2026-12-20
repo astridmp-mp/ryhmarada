@@ -22,14 +22,14 @@ Täpsemad õpitulemused: [opitulemused-ja-loiming.md](../opetajale/opitulemused-
 
 | Tunnid | Maht | Etapp / tegevus | Juhend |
 | :--- | :--- | :--- | :--- |
-| **1. tund** | 40 min | Projekti tutvustus ja töö käivitamine | [sissejuhatus.md](sissejuhatus.md) |
-| **2.–4. tund** | 3 × 40 min | **Sprint 1** – kasutaja ja küsitlus | [sprint-1.md](sprint-1.md) |
-| **5.–7. tund** | 3 × 40 min | **Sprint 2** – andmete analüüs ja lahenduse kavandamine | [sprint-2.md](sprint-2.md) |
-| **8.–10. tund** | 3 × 40 min | **Sprint 3** – klikitav prototüüp ja kasutajakatsetused | [sprint-3.md](sprint-3.md) |
-| **11.–12. tund** | 2 × 40 min | **Sprint 4** – lahenduse täiustamine ja digiloovtöö kaitsmine | [sprint-4.md](sprint-4.md) |
+| **1. tund** | 1 õppetund | Projekti tutvustus ja töö käivitamine | [sissejuhatus.md](sissejuhatus.md) |
+| **2.–4. tund** | 3 õppetundi | **Sprint 1** – kasutaja ja küsitlus | [sprint-1.md](sprint-1.md) |
+| **5.–7. tund** | 3 õppetundi | **Sprint 2** – andmete analüüs ja lahenduse kavandamine | [sprint-2.md](sprint-2.md) |
+| **8.–10. tund** | 3 õppetundi | **Sprint 3** – klikitav prototüüp ja kasutajakatsetused | [sprint-3.md](sprint-3.md) |
+| **11.–12. tund** | 2 õppetundi | **Sprint 4** – lahenduse täiustamine ja kaitsmiseks valmistumine | [sprint-4.md](sprint-4.md) |
 | **Kaitsmispäev** | Eraldi päev | Rühmade esitlused ja tagasiside | — |
 
-Projekti maht on **12 × 40 minutit**, millele lisanduvad **kuni 30 minutit iseseisvat tööd** õpilase kohta igas sprindis ning kaitsmispäev. Täpne aineõpetajate tundide jaotus lepitakse koolis kokku.
+[Projekti ajakava](ajakava-sprindid.md) näeb ette **12 kontakttundi**. Õppetunni pikkus lähtub kooli tunniplaanist. Igal õpilasel võib lisanduda kuni 30 minutit iseseisvat tööd sprindi kohta, kokku kuni 120 minutit. Pärast sissejuhatavat tundi koostatud küsitlusküsimused kuuluvad esimese sprindi iseseisva töö hulka. Kaitsmine toimub eraldi päeval. Aineõpetajad lepivad tundide jaotuse koolis kokku.
 
 ## Eelteadmised ja jõukohasus
 

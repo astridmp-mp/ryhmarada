@@ -2,7 +2,7 @@
 
 Selles sprindis uurite, kas teie valitud probleem esineb ka teistel inimestel ning millised on nende vajadused. Selleks koostate küsitluse ja viite läbi lühiintervjuu. Kogutud andmete põhjal koostate persoona ja stsenaariumi, mis aitavad teil järgmises sprindis lahendust kavandada.
 
-## 2. tund – 40 min
+## 2. tund
 
 ### Sprindi töö planeerimine
 
@@ -52,7 +52,7 @@ Kui teil ei õnnestu piisavalt vastuseid koguda, arutage õpetajaga, kuidas jõu
 
 **Iseseisev töö tundide vahel.** Jälgige küsitluse vastuste laekumist. Vajaduse korral saatke meeldetuletus.
 
-## 3. tund – 40 min
+## 3. tund
 
 **Andmed tabelisse.** Avage küsitluse vastused tabelarvutusprogrammis. Kontrollige, kas andmed on korrektselt tabelisse jõudnud ning kas esineb puuduvaid või sobimatuid vastuseid. Kasutage [andmeanalüüsi juhendit](andmeanalyys.md).
 
@@ -66,7 +66,7 @@ Tutvuge küsitluse vastustega, et saada esmane ülevaade kasutajate kogemustest 
 
 Vajaduse korral täpsustage või muutke oma probleemi kirjeldust. Pange [projekti kirjeldusse Wikis](https://github.com/astridmp-mp/ryhmarada/wiki/projekti-kirjeldus) kirja, mida muutsite ja miks.
 
-## 4. tund – 40 min
+## 4. tund
 
 **Persoona ja stsenaarium.** Kogutud andmed aitavad teil paremini mõista, kellele hakkate lahendust looma ja millises olukorras ta seda vajab.
 

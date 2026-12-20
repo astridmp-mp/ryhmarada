@@ -1,5 +1,7 @@
 # Kuidas teha rühmatöö sujuvamaks?
 
+[Tundide ja sprintide ajakava](juhendid/ajakava-sprindid.md) · [Esimesed kolm ülesannet](juhendid/planeeritavad-issued.md)
+
 Rühmatöös tuleb sageli ette olukordi, kus töö jääb seisma. Näiteks:
 
 - keegi ei tea, mis on järgmine samm;
@@ -35,7 +37,7 @@ Lisaks harjutate rühmas koostööd: jagate rolle, lepite kokku ja annate ükste
 
 ## Ajakava ja töövahendid
 
-Projekt kestab **12 õppetundi**, millele lisandub digiloovtöö kaitsmine. Projekt koosneb ühest sissejuhatavast tunnist ja neljast sprindist. Esimesed kolm sprinti kestavad igaüks kolm õppetundi ning neljas sprint kaks õppetundi. Iga sprindi kohta võib lisanduda kuni 30 minutit iseseisvat tööd. Täpse ajakava annab õpetaja.
+Projektis on **12 kontakttundi**: üks sissejuhatav tund ja neli sprinti. Esimesed kolm sprinti kestavad igaüks kolm õppetundi ja viimane kaks õppetundi. Igas sprindis võib igaühel lisanduda kuni 30 minutit iseseisvat tööd, kogu projekti jooksul kokku kuni 120 minutit. **Kaitsmine toimub eraldi päeval.** Täpsed kuupäevad leppige kokku õpetajaga.
 
 Töös kasutate neid vahendeid:
 - **GitHub:** siit leiate juhendid ja oma rühma ülesannete tahvli ehk Kanban-tahvli ning siia salvestate oma töö.
@@ -44,8 +46,6 @@ Töös kasutate neid vahendeid:
 - **Tabelarvutusprogramm:** küsitluse andmete analüüsiks ja diagrammide tegemiseks.
 
 > **Andmekaitse:** Kui teil pole mõnele vahendile ligipääsu, aitab õpetaja leida asenduse. Ärge lisage avalikku projektikeskkonda küsitluses või kasutajakatsetes osalenud inimeste pärisnimesid ega muid isikuandmeid. Kasutage nende asemel tähiseid, näiteks „Vastaja 1“.
-
-[Tundide ja sprintide ajakava](juhendid/ajakava-sprindid.md) · [Esimesed kolm ülesannet](juhendid/planeeritavad-issued.md)
 
 ## Kuidas alustada?
 
@@ -60,7 +60,7 @@ Iga etapi jaoks on oma juhend:
 - [1. sprint: Kasutaja ja küsitlus](juhendid/sprint-1.md)
 - [2. sprint: Andmete analüüs ja lahenduse kavandamine](juhendid/sprint-2.md)
 - [3. sprint: Klikitav prototüüp ja kasutajakatsetused](juhendid/sprint-3.md)
-- [4. sprint: Lahenduse täiustamine ja digiloovtöö kaitsmine](juhendid/sprint-4.md)
+- [4. sprint: Lahenduse täiustamine ja kaitsmiseks valmistumine](juhendid/sprint-4.md)
 
 Lisaks leiate abi siit:
 - [Küsitluse koostamise juhend](juhendid/kysitlus.md): kuidas koostada häid küsimusi ja küsitlust katsetada.

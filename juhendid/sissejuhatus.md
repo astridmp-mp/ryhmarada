@@ -2,7 +2,7 @@
 
 Selles tunnis moodustate oma rühma, tutvute projekti töökorralduse ja vajalike digivahenditega, valite uuritava probleemi ning kavandate edasist tööd.
 
-## 1. tund – 40 min
+## 1. tund
 
 **Projektiga tutvumine.** Õpetaja tutvustab projekti eesmärki, töökorraldust ja oodatavaid töötulemusi. Tutvuge [repositooriumi avalehe](../README.md) ja [hindamisjuhendiga](hindamine.md) ning küsige, kui midagi jääb arusaamatuks.
 
@@ -36,5 +36,7 @@ Oma õpieesmärkide juurde pöördute tagasi pärast teist sprinti ja enne kaits
 - [ ] Igaüks on seadnud endale isiklikud õpieesmärgid.
 
 ## Iseseisev töö
+
+Küsimuste koostamine kuulub esimese sprindi iseseisva töö hulka.
 
 Mõelge igaüks välja vähemalt kaks küsimust, mida sooviksite oma sihtrühmalt küsida, et valitud probleemi paremini mõista. Avage [ülesanne S1-01](https://github.com/astridmp-mp/ryhmarada/issues/14). Lisage oma küsimused eraldi kommentaarina ja jätke need alles ka pärast parandamist.

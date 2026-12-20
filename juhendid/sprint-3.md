@@ -2,7 +2,7 @@
 
 Selles sprindis loote oma paberprototüübi põhjal klikitava prototüübi, katsetate seda sihtrühma esindajatega ning selgitate välja, mida saaks kasutaja jaoks paremini teha.
 
-## 8. tund – 40 min
+## 8. tund
 
 **Eelmise sprindi vahekokkuvõte.** Koostage rühmaga eelmise sprindi [vahekokkuvõte](../mallid/vahekokkuvote.md) ja lisage see [Wikisse](https://github.com/astridmp-mp/ryhmarada/wiki/vahekokkuvotted). Analüüsige oma koostööd ja töökorraldust ning leppige saadud kogemuste ja õpetaja tagasiside põhjal kokku, mida teete selles sprindis teisiti.
 
@@ -12,7 +12,7 @@ Selles sprindis loote oma paberprototüübi põhjal klikitava prototüübi, kats
 
 Leppige rühmaga kokku prototüübi ühine kujundus ja tööjaotus nii, et kõik saaksid selle loomisel osaleda. Kasutage väljamõeldud andmeid. Kasutage ainult materjale, mille kasutamiseks teil on õigus, ning märkige kasutatud piltide, tekstide ja muude materjalide allikad.
 
-## 9. tund – 40 min
+## 9. tund
 
 **Prototüübi kontrollimine.** Proovige ise prototüübi abil kavandatud tegevus algusest lõpuni läbi teha. Kontrollige, kas lingid töötavad, kasutuslugude vastuvõtukriteeriumid on täidetud ning prototüüp vastab tegevusskeemile, sealhulgas olukorrale, kus midagi on puudu või ei õnnestu. Vajaduse korral parandage prototüüpi. Säilitage enne kasutajakatsetusi prototüübi esimene versioon ja lisage selle link [prototüübi lehele](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp).
 
@@ -20,7 +20,7 @@ Leppige rühmaga kokku prototüübi ühine kujundus ja tööjaotus nii, et kõik
 
 **Katse proovimine.** Proovige koostatud katsetamise kava teise rühmaga läbi ning vajaduse korral täiendage seda enne sihtrühma esindajatega katsetamist.
 
-## 10. tund – 40 min
+## 10. tund
 
 **Kasutajakatsetused.** Katsetage prototüübi sama versiooni vähemalt kolme sihtrühma esindajaga. Lähtuge koostatud kavast ja [katsetamise juhendist](testimine.md). Pange katsetuste tulemused kirja samasse dokumenti, milles koostasite kasutajakatsete kava.
 

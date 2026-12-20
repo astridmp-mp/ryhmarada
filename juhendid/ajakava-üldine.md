@@ -1,5 +1,5 @@
 # Projekti üldine ajakava
 
-Projekt algab ühe sissejuhatava tunniga. Sellele järgnevad neli sprinti: 3 + 3 + 3 + 2 tundi. Kokku on 12 õppetundi pikkusega 40 minutit ning eraldi kaitsmispäev. Iga sprindi kohta võib lisanduda kuni 30 minutit iseseisvat tööd.
+Projektis on **12 kontakttundi**: üks sissejuhatav tund ja neli sprinti (3 + 3 + 3 + 2 õppetundi). Lisaks on igal õpilasel kuni 30 minutit iseseisvat tööd sprindi kohta, kokku kuni 120 minutit. **Kaitsmine toimub eraldi päeval.**
 
 [Ava tundide ja sprintide ajakava](ajakava-sprindid.md) · [Vaata kolme esimest ülesannet](planeeritavad-issued.md)
