@@ -4,9 +4,9 @@ Selles sprindis analüüsite põhjalikumalt küsitluse tulemusi ning kavandate n
 
 ## 5. tund – 40 min
 
-**Eelmise sprindi vahekokkuvõte.** Koostage rühmaga eelmise sprindi vahekokkuvõte. Analüüsige oma koostööd ja töökorraldust ning leppige saadud kogemuste ja õpetaja tagasiside põhjal kokku, mida teete selles sprindis teisiti.
+**Eelmise sprindi vahekokkuvõte.** Koostage rühmaga eelmise sprindi [vahekokkuvõte](../mallid/vahekokkuvote.md) ja lisage see [Wikisse](https://github.com/astridmp-mp/ryhmarada/wiki/vahekokkuvotted). Analüüsige oma koostööd ja töökorraldust ning leppige saadud kogemuste ja õpetaja tagasiside põhjal kokku, mida teete selles sprindis teisiti.
 
-**Sprindi töö planeerimine.** Vahetage rühmas rolle. Vaadake üle teise sprindi ülesanded [Kanban-tahvlil](https://github.com/users/astridmp-mp/projects/1) ning leppige kokku vastutajad ja tähtajad. Vajaduse korral lisage ülesandeid. Uuendage töö käigus ülesannete seisu ja lisage kaartidele lingid tehtud töödele.
+**Sprindi töö planeerimine.** Vahetage rühmas rolle. Koostage teise sprindi ülesanded ja lisage need [Kanban-tahvlile](https://github.com/users/astridmp-mp/projects/1/views/6). Märkige igale kaardile sildid **opilasprojekt** ja **Sprint 2**, vastutaja ning tähtaeg. Uuendage töö käigus ülesannete seisu ja lisage kaartidele lingid tehtud töödele.
 
 **Arvutused.** Jätkake tööd esimeses sprindis korrastatud andmetabeliga. Koostage küsitluse vastuste põhjal sageduste ja suhteliste sageduste tabel. Leidke arvandmete aritmeetiline keskmine, mediaan, mood, miinimum, maksimum ja ulatus.
 
@@ -16,19 +16,19 @@ Jagage andmete analüüsimisega seotud ülesanded rühmaliikmete vahel nii, et i
 
 **Diagrammid.** Koostage vähemalt kaks andmetele sobivat diagrammi. Mõelge, mida soovite iga diagrammiga näidata ja milline diagrammiliik seda kõige paremini võimaldab. Lisage arusaadav pealkiri ning valitud diagrammiliigile vajalikud tähised, näiteks telgede nimetused, ühikud või legend.
 
-**Järeldused.** Koostage oma sõnadega lühike kokkuvõte küsitluse tulemustest, milles esitate vähemalt kaks arvutuste tulemustele toetuvat järeldust. Selgitage ka, mida kogutud andmete põhjal öelda ei saa ja miks. Vaadake üle esimeses sprindis valitud probleem, persoona ja stsenaarium. Kas põhjalikum analüüs kinnitab teie varasemaid otsuseid? Vajaduse korral täiendage neid ning põhjendage muudatusi.
+**Järeldused.** Koostage oma sõnadega lühike kokkuvõte küsitluse tulemustest, milles esitate vähemalt kaks arvutuste tulemustele toetuvat järeldust. Selgitage ka, mida kogutud andmete põhjal öelda ei saa ja miks. Vaadake üle esimeses sprindis valitud probleem, persoona ja stsenaarium. Kas põhjalikum analüüs kinnitab teie varasemaid otsuseid? Vajaduse korral täiendage neid ning põhjendage muudatusi. Lisage tabel, diagrammid ja järeldused [küsitluse tulemuste lehele](https://github.com/astridmp-mp/ryhmarada/wiki/kysitluse-tulemused).
 
 ## 6. tund – 40 min
 
-**Sarnased lahendused.** Uurige 2–3 olemasolevat lahendust, näiteks [Rühmarada](LISA-RUHMARADA-LINK), [Google Classroom](https://classroom.google.com/), [Trello](https://trello.com/) või kooli e-päevik. Mõelge, mis aitab teie persoonal soovitud tegevust teha ja mis võiks teda takistada. Pange kirja, mida uurisite, mida märkasite ja milliseid ideid saite oma lahenduse jaoks. Lisage uuritud lahenduste juurde lingid või allikaviited. Võrdluse vormi võite ise valida. Võite kasutada [Wiki tööpõhja](../WIKI/sarnaste-lahenduste-vordlus.md).
+**Sarnased lahendused.** Uurige 2–3 olemasolevat lahendust, näiteks [RühmaRaja prototüüpi](https://www.figma.com/proto/UjCPmCXbnEMoPj093iq2dM/R%C3%BChmarada-%E2%80%93-%C3%B5pikeskkonna-protot%C3%BC%C3%BCp?node-id=112-1530&t=L4vX4izIxYswxAiv-6&starting-point-node-id=112%3A1530) ([projekti tutvustus](https://helerys.wordpress.com/2026/12/05/ruhmarada-kuidas-sundis-ruhmatoode-haldamise-prototuup/)), [Google Classroom](https://classroom.google.com/), [Trello](https://trello.com/) või kooli e-päevik. Mõelge, mis aitab teie persoonal soovitud tegevust teha ja mis võiks teda takistada. Pange kirja, mida uurisite, mida märkasite ja milliseid ideid saite oma lahenduse jaoks. Lisage uuritud lahenduste juurde lingid või allikaviited. Võrdluse vormi võite ise valida. Võite kasutada [Wiki tööpõhja](https://github.com/astridmp-mp/ryhmarada/wiki/sarnaste-lahenduste-vordlus).
 
 **Ideed.** Iga rühmaliige pakub välja oma lahendusidee, näiteks visandi, skeemi või lühikese kirjeldusena. Võrrelge ideid persoona vajaduste ning küsitluse ja intervjuu tulemuste põhjal. Valige üks idee või ühendage sobivad ideed. Põhjendage, kuidas valitud lahendus kasutajat aitab ja miks selle valisite.
 
 **Stsenaariumi täiendamine.** Täiendage esimeses sprindis koostatud stsenaariumi: kirjeldage, kuidas kasutaja teie kavandatavat lahendust kasutab ja millise tulemuseni jõuab.
 
-**Kasutuslood.** Kasutuslugu kirjeldab, mida kasutaja soovib teha ja miks see talle vajalik on. Koostage vähemalt kolm kasutuslugu kujul „[Kasutajana] tahan [teha tegevust], et [jõuda soovitud tulemuseni].“ Lisage igale kasutusloole kontrollitav vastuvõtukriteerium ehk tingimus, mille järgi saate kontrollida, kas kasutaja soovitud tegevus on lahenduses võimalik. Näiteks: „Õpilasena tahan näha oma ülesande tähtaega, et saaksin töö õigel ajal valmis.“ *Vastuvõtukriteerium:* tähtaeg on ülesande juures nähtav. Pange kasutuslood koos vastuvõtukriteeriumidega kirja [projekti Wikisse](../WIKI/kasutuslood.md). Kasutage neid edaspidi prototüübi kavandamisel ja katsetamisel.
+**Kasutuslood.** Kasutuslugu kirjeldab, mida kasutaja soovib teha ja miks see talle vajalik on. Koostage vähemalt kolm [kasutuslugu](../mallid/kasutuslood.md) kujul „[Kasutajana] tahan [teha tegevust], et [jõuda soovitud tulemuseni].“ Lisage igale kasutusloole kontrollitav vastuvõtukriteerium ehk tingimus, mille järgi saate kontrollida, kas kasutaja soovitud tegevus on lahenduses võimalik. Näiteks: „Õpilasena tahan näha oma ülesande tähtaega, et saaksin töö õigel ajal valmis.“ *Vastuvõtukriteerium:* tähtaeg on ülesande juures nähtav. Pange kasutuslood koos vastuvõtukriteeriumidega kirja [projekti Wikisse](https://github.com/astridmp-mp/ryhmarada/wiki/kasutuslood). Kasutage neid edaspidi prototüübi kavandamisel ja katsetamisel.
 
-**Mõistete kaart ehk kontseptuaalne mudel.** Mõelge, millistest olulistest mõistetest teie lahendus koosneb ja kuidas need omavahel seotud on. Näiteks õpilane kuulub rühma, rühmal on ülesanded ja ülesandel on tähtaeg. Kujutage mõisted ja nende seosed skeemina.
+**Mõistete kaart ehk kontseptuaalne mudel.** Mõelge, millistest olulistest mõistetest teie lahendus koosneb ja kuidas need omavahel seotud on. Näiteks õpilane kuulub rühma, rühmal on ülesanded ja ülesandel on tähtaeg. Kujutage mõisted ja nende seosed skeemina. Lisage skeem [mõistete kaardi lehele](https://github.com/astridmp-mp/ryhmarada/wiki/moistete-kaart).
 
 ## 7. tund – 40 min
 
@@ -36,7 +36,7 @@ Jagage andmete analüüsimisega seotud ülesanded rühmaliikmete vahel nii, et i
 
 **Paberprototüüp.** Paberprototüüp aitab enne digitaalse prototüübi loomist läbi proovida, kuidas kasutaja lahenduses liigub. Lähtuge oma persoonast, stsenaariumist, kasutuslugudest ja tegevusskeemist. Joonistage 3–5 omavahel seotud vaadet paberile või tahvlile. Kasutage väljamõeldud nimesid. Keskenduge lahenduse toimimisele, mitte ilusale kujundusele. Vajaduse korral täiendage töö käigus ka tegevusskeemi.
 
-**Paberprototüübi katsetamine.** Paluge teisel rühmal või sihtrühma esindajal proovida prototüübi abil soovitud tegevust läbi teha. Üks teist vahetab kasutaja valikute järgi paberil olevaid vaateid. Jälgige, kas kasutaja mõistab, mida teha, leiab järgmise sammu ja jõuab soovitud tulemuseni. Pange tähelepanekud kirja ning täiendage nende põhjal paberprototüüpi enne digitaalse prototüübi loomist.
+**Paberprototüübi katsetamine.** Paluge teisel rühmal või sihtrühma esindajal proovida prototüübi abil soovitud tegevust läbi teha. Üks teist vahetab kasutaja valikute järgi paberil olevaid vaateid. Jälgige, kas kasutaja mõistab, mida teha, leiab järgmise sammu ja jõuab soovitud tulemuseni. Pange tähelepanekud kirja ning täiendage nende põhjal paberprototüüpi enne digitaalse prototüübi loomist. Lisage skeem ja paberil tehtud visandid [prototüübi lehele](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp).
 
 **Prototüüpimise vahend.** Valige vahend, millega saate järgmises sprindis luua klikitava prototüübi, näiteks Figma, esitlusprogramm või muu koolis lubatud vahend. Veenduge, et vahend sobib teie lahenduse tegemiseks ja on teile kättesaadav. Vajaduse korral küsige õpetajalt abi.
 
@@ -46,7 +46,7 @@ Jagage andmete analüüsimisega seotud ülesanded rühmaliikmete vahel nii, et i
 
 Vaadake enesehindamise käigus üle ka sissejuhatavas tunnis seatud isiklikud õpieesmärgid.
 
-Esitage oma enesehindamine õpetaja määratud keskkonnas.
+Täitke [enesehindamise mall](../mallid/enesehindamine.md) ja esitage see õpetaja määratud privaatses keskkonnas. Hoidke fail alles, et seda enne kaitsmist täiendada.
 
 **Partnerhindamine.** Andke igale oma rühmakaaslasele tagasisidet, lähtudes [hindamisjuhendist](hindamine.md). Partnerhindamise vastuseid näeb ainult õpetaja.
 

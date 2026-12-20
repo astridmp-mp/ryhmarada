@@ -9,7 +9,7 @@ Rühmatöös tuleb sageli ette olukordi, kus töö jääb seisma. Näiteks:
 
 Valige neist üks olukord või pakkuge välja mõni muu. Teie ülesanne on leida sellele probleemile digitaalne lahendus. Esialgu te veel ei tea, kas see probleem on ka teistele oluline. 1. sprindis ehk projekti esimeses tööetapis uurite seda küsitluse abil.
 
-Kui küsitlus näitab, et teie valitud probleem ei ole kaaslastele oluline, aga välja tuleb mõni teine mure, võite oma probleemi muuta. See ei ole viga, vaid hea uurimistöö tulemus. Täiendage oma projekti kirjeldust [Wikis](WIKI/projekti-kirjeldus.md), selgitage, mida küsitlus näitas, mida muutsite ja miks, ning jätkake uue probleemiga.
+Kui küsitlus näitab, et teie valitud probleem ei ole kaaslastele oluline, aga välja tuleb mõni teine mure, võite oma probleemi muuta. See ei ole viga, vaid hea uurimistöö tulemus. Täiendage oma projekti kirjeldust [Wikis](https://github.com/astridmp-mp/ryhmarada/wiki/projekti-kirjeldus), selgitage, mida küsitlus näitas, mida muutsite ja miks, ning jätkake uue probleemiga.
 
 Keskenduge ühele olukorrale: uurige seda, katsetage lahendust kasutajatega ja parandage seda. Teie lahendus on prototüüp ehk digilahenduse katsetamiseks loodud mudel. Selle välimuse, tekstid ja toimimise mõtlete välja ise.
 
@@ -45,6 +45,8 @@ Töös kasutate neid vahendeid:
 
 > **Andmekaitse:** Kui teil pole mõnele vahendile ligipääsu, aitab õpetaja leida asenduse. Ärge lisage avalikku projektikeskkonda küsitluses või kasutajakatsetes osalenud inimeste pärisnimesid ega muid isikuandmeid. Kasutage nende asemel tähiseid, näiteks „Vastaja 1“.
 
+[Tundide ja sprintide ajakava](juhendid/ajakava-sprindid.md) · [Esimesed kolm ülesannet](juhendid/planeeritavad-issued.md)
+
 ## Kuidas alustada?
 
 1. Tutvuge [hindamisjuhendiga](juhendid/hindamine.md).
@@ -67,19 +69,28 @@ Lisaks leiate abi siit:
 - [Tehisaru kasutamise kokkulepped](juhendid/ai-reeglid.md): millal ja kuidas tehisaru kasutada tohib.
 - [Sõnastik](juhendid/sonastik.md): digiloovtöö tegemisel kasutatavate mõistete selgitused.
 
-Oma rühma töö korraldamiseks kasutate:
-- [Wiki](WIKI/README.md): teie rühma projekti dokumenteerimiseks, töötulemuste ja vahekokkuvõtete koondamiseks. Juhendid ja mallid paiknevad repositooriumis.
-- [Kanban-tahvel](https://github.com/users/astridmp-mp/projects/1/views/1): ülesannete planeerimiseks, vastutajate ja tähtaegade määramiseks ning töö edenemise jälgimiseks.
+### Töömallid
+
+- **1. sprint:** [persoona ja näide](mallid/persoona.md) · [stsenaarium ja näide](mallid/stsenaarium.md)
+- **2. sprint:** [kasutuslood](mallid/kasutuslood.md)
+- **3. ja 4. sprint:** [kasutajakatse ja korduskatse](mallid/kasutajakatse.md)
+- **Kokkuvõtted:** [rühma vahekokkuvõte](mallid/vahekokkuvote.md) · [isiklik enesehindamine](mallid/enesehindamine.md)
+
+### Rühma töökorraldus
+
+- [GitHubi juhend](juhendid/githubi-juhend.md): kuidas lisada ülesandeid ja muuta Wiki lehti.
+- [Wiki](https://github.com/astridmp-mp/ryhmarada/wiki): teie rühma projekti dokumenteerimiseks, töötulemuste ja vahekokkuvõtete koondamiseks. Juhendid ja mallid paiknevad repositooriumis.
+- [Kanban-tahvel](https://github.com/users/astridmp-mp/projects/1/views/6): ülesannete planeerimiseks, vastutajate ja tähtaegade määramiseks ning töö edenemise jälgimiseks.
 
 ## Õpetajale: millest see projekt lähtub?
 
-Projekt põhineb RühmaRaja arendusprojektil, mis valmis kursusel „Õpikeskkonnad ja võrgustatud õpe“. Selle autorid on Astrid Maasen-Pärnala, Diana Logvinenko, Jaanus Paasoja ja Helery Sagaja. Käesoleva stardipaketi koostasid kursusel „Informaatika didaktika“ Astrid, Jaanus ja Helery. Projekti seisu kirjeldab 5. detsembri kokkuvõte.
+Projekt põhineb RühmaRaja arendusprojektil, mis valmis kursusel „Õpikeskkonnad ja võrgustatud õpe“. Selle autorid on Astrid Maasen-Pärnala, Diana Logvinenko, Jaanus Paasoja ja Helery Sagaja. Käesoleva stardipaketi koostasid kursusel „Informaatika didaktika“ Astrid, Jaanus ja Helery. Projekti seisu kirjeldab [5. detsembri kokkuvõte](https://helerys.wordpress.com/2026/12/05/ruhmarada-kuidas-sundis-ruhmatoode-haldamise-prototuup/).
 
 RühmaRada ei ole õpilase jaoks valmis vastus. Õpilased alustavad probleemist ja oma küsitlusest. RühmaRada tuleb neile näiteks alles 2. sprindis, kui nad analüüsivad sarnaseid lahendusi. Õpilaste tööd ei esitata varasema meeskonna tööna ega vastupidi.
 
 Projekt järgib TLÜ e-õpikut [„Digiloovtöö“](https://web.htk.tlu.ee/informaatika/digiloovtoo/front-matter/introduction/): sissejuhatav faas ja neli sprinti, persoonad ja stsenaariumid, paberprototüüp enne interaktiivset prototüüpi, enese- ja partnerhindamine ning digiloovtöö kaitsmine, mis hõlmab liftikõnet, prototüübi demonstratsiooni, tehtud valikute põhjendamist ja küsimustele vastamist. E-õpik soovitab Taigat. Meie kasutame GitHubi, sest kursuse „Informaatika didaktika“ ülesanne näeb seda ette. Täpsem töökorraldus on kirjeldatud [GitHubi kasutamise juhendis](juhendid/githubi-juhend.md).
 
-Ülesanded on RühmaRada projektis. Õpilaste töid näete vaates „Õpilaste stardikomplekt“, mille filter on `label:opilasprojekt`. Samas projektis on ka koostajate ettevalmistustööd.
+Ülesanded on RühmaRada projektis. Õpilaste töid näete vaates „Õpilaste stardikomplekt“, mille filter on `label:opilasprojekt`. Õpilastele mõeldud ülesanded leiate [esimese sprindi nimekirjast](juhendid/planeeritavad-issued.md).
 
 ### Õpetaja materjalid (`opetajale/`)
 - [Digiloovtöö juhend õpetajale](opetajale/digiloovtööjuhend.md)

@@ -1,18 +1,15 @@
-# Õpilaste ülesannete stardikomplekt
+# Esimese sprindi stardikomplekt
 
-Õpetaja loob järgmised ülesanded päris Issues-kaartidena ja lisab need õpilaste Kanban-tahvlile. See fail üksi kaarte ei loo.
+Avage [õpilaste Kanban-tahvel](https://github.com/users/astridmp-mp/projects/1/views/6). Leppige kokku iga ülesande vastutaja ja tähtaeg. Kirjutage oma esimesed küsimused kaardi S1-01 kommentaaridesse.
 
-| Sprint | Stardikaardid |
-|---|---|
-| 1 | S1-01 Rühma töökorraldus; S1-02 kasutaja ja probleem; S1-03 stsenaarium ning rühma enda ülesanded. |
-| 2 | S2-01 visandid ja tegevusloogika; S2-02 prototüüp; S2-03 katseplaan. |
-| 3 | S3-01 kasutuskatsed; S3-02 andmete analüüs. |
-| 4 | S4-01 parandus ja korduskatse; S4-02 kasutusjuhend; S4-03 kaitsmine ja isiklik tõendus. |
+| Millal? | Ülesanne | Millal on töö valmis? |
+| --- | --- | --- |
+| 2. tund | [S1-01. Küsitluse koostamine, katsetamine ja jagamine](https://github.com/astridmp-mp/ryhmarada/issues/14) | 8–12 küsimust, kaks katsetajat ning parandatud ja jagatud vorm. |
+| 3. tund | [S1-02. Vastused, lühiintervjuu ja probleemi täpsustamine](https://github.com/astridmp-mp/ryhmarada/issues/15) | Korrastatud tabel, kolme avatud küsimusega intervjuu kokkuvõte ja põhjendatud probleemikirjeldus. Eesmärk on saada vähemalt 15 vastust. |
+| 4. tund ja sprindi lõpp | [S1-03. Persoona, stsenaarium ja tagasiside](https://github.com/astridmp-mp/ryhmarada/issues/16) | Andmetel põhinev persoona, praegune ja soovitud olukord ning vähemalt ühe sihtrühma esindaja tagasiside. |
 
-[Hoidla ülesannete loend](https://github.com/astridmp-mp/ryhmarada/issues)
+Lisage tehtud töö lingid ülesandekaardile. Viige kaart veergu **In review**, kui töö on kontrollimiseks valmis. Pärast ülevaatamist tõstke see veergu **Done**.
 
-Kaardid lisatakse [olemasolevasse RühmaRada projekti](https://github.com/users/astridmp-mp/projects/1), mitte uude projekti. Õpilaste kaartidel on silt `opilasprojekt`; need on koondatud vaatesse „Õpilaste stardikomplekt“. Vastutajad, tähtajad ja tõendite lingid täpsustab õpilasrühm. Lisaks luuakse vähemalt kolm enda lahendusest lähtuvat sisulist ülesannet.
+Alates teisest sprindist valige ise oma projekti jaoks vajalikud ülesanded. Avage [Issues](https://github.com/astridmp-mp/ryhmarada/issues) → **New issue** → **Ülesanne**. Määrake vastutaja ja tähtaeg, lisage sildid **opilasprojekt** ja vastav sprint ning valige projekt **RühmaRada**.
 
-S1–S4 on sprintide tähised, mitte GitHubi issue-numbrid.
-
-Kaardid liiguvad seisu järgi: Backlog → Ready → In progress → In review → Done. Done tähendab, et tulemus on olemas ja see on valmiskriteeriumi järgi üle vaadatud.
+[Esimese sprindi juhend](sprint-1.md) · [GitHubi juhend](githubi-juhend.md) · [Wiki](https://github.com/astridmp-mp/ryhmarada/wiki)

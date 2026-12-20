@@ -1,3 +1,5 @@
+> **Varasem versioon.** [Ava praegune juhend](../juhendid/ai-reeglid.md).
+
 # AI kasutamise kokkulepped õpilasprojektis
 
 AI-d võib kasutada ideede võrdlemiseks, juhendi arusaadavuse kontrollimiseks, valemi selgituse küsimiseks või enda loodud lahendusele tagasiside saamiseks. Õpetaja tutvustab enne töö alustamist koolis lubatud vahendeid ja kokkuleppeid. Kasutamine ei ole kohustuslik.

@@ -52,7 +52,7 @@ Enne projekti alustamist lepivad aineõpetajad kokku omavahelise vastutuse jaotu
 
 ### Informaatikaõpetaja
 - [ ] Kontrollib arvutite, internetiühenduse, kontode ja ligipääsuõiguste toimimist.
-- [ ] Valmistab ette õpilasrühmade GitHubi töökeskkonnad, lisab stardikomplekti ülesanded Kanban-tahvlitele ning kontrollib juhendite ja mallide kättesaadavust.
+- [ ] Valmistab ette õpilasrühmade GitHubi töökeskkonnad, kontrollib [esimese sprindi ülesandeid](planeeritavad-issued.md) [Kanban-tahvlil](https://github.com/users/astridmp-mp/projects/1/views/6) ning kontrollib juhendite ja mallide kättesaadavust.
 - [ ] Valib eakohase ja kättesaadava küsitlusvahendi ning määrab koolis lubatud ja sobivad prototüüpimisvahendid, mille hulgast õpilased valivad teises sprindis. Vajadusel valmistab ette kasutusjuhendid.
 
 ### Matemaatikaõpetaja
@@ -104,6 +104,6 @@ Viited hindamisdokumentidele:
 
 ## Digiloovtöö kaitsmine
 
-Digiloovtööde kaitsmine toimub eraldi kaitsmispäeval. Iga rühma esitluseks on ette nähtud **8–10 minutit**, millele lisandub aeg küsimusteks ja tagasisideks. Kaitsmisel osalejad ja tagasiside andjad määrab kool oma loovtöö juhendi alusel.
+Digiloovtööde kaitsmine toimub eraldi kaitsmispäeval. Planeerige rühma kohta **8–10 minutit koos küsimuste ja tagasisidega**: liftikõne kuni 3 minutit, prototüübi näitamine kuni 2 minutit, komisjoni küsimustele vastamine 3 minutit ning vajaduse korral kuni 2 minutit tagasisideks. Kaitsmisel osalejad ja tagasiside andjad määrab kool oma loovtöö juhendi alusel.
 
 Esitluses osalevad kõik rühmaliikmed. Kaitsmise ettevalmistavad tegevused on kirjeldatud [neljanda sprindi juhendis](sprint-4.md) ning esitluse sisulised nõuded [õpilaste hindamisjuhendis](hindamine.md).

@@ -1,40 +1,25 @@
-# WIKI
+# Projekti tööpõhjad
 
-Siit kaustast leiad digiloovtöö projekti peamised tööfailid ja dokumentatsiooni.
+Täitke oma rühma tööd [projekti Wiki vahekaardil](https://github.com/astridmp-mp/ryhmarada/wiki). Selles kaustas olevad Markdown-failid on varasemad tööpõhjad ja näited.
 
-## Kiirlingid
+## Wiki lehed
 
-- [Avaleht (Home)](Home.md)
-- [Projekti kirjeldus](projekti-kirjeldus.md)
-- [Sarnaste lahenduste võrdlus](sarnaste-lahenduste-vordlus.md)
-- [Küsitluse tulemused](kysitluse-tulemused.md)
-- [Mõistete kaart](moistete-kaart.md)
-- [Persoonad](persoonad.md)
-- [Stsenaariumid](stsenaariumid.md)
-- [Kasutuslood](kasutuslood.md)
-- [Prototüüp](prototyyp.md)
-- [Kasutajakatsetused](kasutajakatsetused.md)
-- [Kasutusjuhend](kasutusjuhend.md)
-- [Vahekokkuvõtted](vahekokkuvõtted.md)
-- [Lõppkokkuvõte](lõppkokkuvõte.md)
-- [Külgmenüü (\_Sidebar)](_Sidebar.md)
+- [Projekti kirjeldus](https://github.com/astridmp-mp/ryhmarada/wiki/projekti-kirjeldus)
+- [Küsitluse tulemused](https://github.com/astridmp-mp/ryhmarada/wiki/kysitluse-tulemused)
+- [Persoona](https://github.com/astridmp-mp/ryhmarada/wiki/persoona)
+- [Stsenaarium](https://github.com/astridmp-mp/ryhmarada/wiki/stsenaarium)
+- [Sarnaste lahenduste võrdlus](https://github.com/astridmp-mp/ryhmarada/wiki/sarnaste-lahenduste-vordlus)
+- [Kasutuslood](https://github.com/astridmp-mp/ryhmarada/wiki/kasutuslood)
+- [Mõistete kaart](https://github.com/astridmp-mp/ryhmarada/wiki/moistete-kaart)
+- [Prototüüp](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp)
+- [Kasutajakatsetused](https://github.com/astridmp-mp/ryhmarada/wiki/kasutajakatsetused)
+- [Kasutusjuhend](https://github.com/astridmp-mp/ryhmarada/wiki/kasutusjuhend)
+- [Vahekokkuvõtted](https://github.com/astridmp-mp/ryhmarada/wiki/vahekokkuvotted)
+- [Lõppkokkuvõte](https://github.com/astridmp-mp/ryhmarada/wiki/loppkokkuvote)
 
-## Kasulikud viited
+## Juhendid
 
-- [Tagasi pealehele](../README.md)
-- [Õpetaja juhend (lähteülesanne)](../juhendid/opetaja-juhend.md)
-- [Kanban-tahvel](https://github.com/users/astridmp-mp/projects/1)
-
-## Kuidas seda kausta kasutada?
-
-1. Alusta faili **projekti-kirjeldus.md** täitmisest.
-2. Seejärel tee läbi analüüsifailid: **kysitluse-tulemused.md**, **persoonad.md**, **stsenaariumid.md** ja **kasutuslood.md**.
-3. Dokumenteeri lahendus failides **prototyyp.md**, **kasutajakatsetused.md** ja **kasutusjuhend.md**.
-4. Projekti jooksul täida **vahekokkuvõtted.md**.
-5. Projekti lõpus täida **lõppkokkuvõte.md**.
-
-## Tähtis
-
-- See **WIKI** kaust on repositooriumi sees olev dokumentatsioonikaust.
-- See **ei ole sama asi** mis GitHubi eraldi Wiki funktsioon.
-- GitHub Wiki kasutamine võib olla lisavõimalus edasijõudnutele (seal on abiks ka `_Sidebar.md` fail).
+- [Õpilase juhendid ja mallid](../juhendid/README.md)
+- [Õpilaste stardikomplekt](https://github.com/users/astridmp-mp/projects/1/views/6)
+- [Esimese sprindi kolm ülesannet](../juhendid/planeeritavad-issued.md)
+- [Tagasi projekti avalehele](../README.md)

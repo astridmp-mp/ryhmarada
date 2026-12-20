@@ -14,13 +14,13 @@ Selles tunnis moodustate oma rühma, tutvute projekti töökorralduse ja vajalik
 
 Kui teie rühmas on vähem kui neli liiget, jagage rollid omavahel nii, et kõik vajalikud ülesanded oleksid kaetud. Ühel rühmaliikmel võib olla mitu rolli. Rolle vahetate iga sprindi alguses. Roll tähendab vastutust, mitte seda, et teised selles osas kaasa ei tee. Igaüks peab saama harjutada ja näidata oma teadmisi ja oskusi kõigis kolmes aines.
 
-**Tutvumine.** Tutvuge oma rühma [Kanban-tahvliga](https://github.com/users/astridmp-mp/projects/1). Vaadake, millised ülesanded on tahvlil, kuidas määrata ülesandele vastutajat ning kuidas märkida ülesande edenemist. Liigutage harjutamiseks üks ülesanne sobivasse tulpa.
+**Tutvumine.** Tutvuge oma rühma [Kanban-tahvliga](https://github.com/users/astridmp-mp/projects/1/views/6). Vaadake, millised ülesanded on tahvlil, kuidas määrata ülesandele vastutajat ning kuidas märkida ülesande edenemist. Liigutage harjutamiseks üks ülesanne sobivasse tulpa.
 
 **Probleem ja sihtrühm.** Arutage rühmas, milliseid raskusi olete rühmatööde tegemisel kogenud. Valige üks probleem, mida soovite lähemalt uurida. Võite lähtuda projekti avalehel toodud näidetest või valida enda kogemustest lähtuva probleemi.
 
-Pange oma [projekti kirjelduse tööpõhja Wikis](../WIKI/projekti-kirjeldus.md) kirja, milles probleem seisneb, kellel see esineb ja miks see teie arvates tekib. Praegu on need teie oletused, mida kontrollite esimeses sprindis.
+Pange oma [projekti kirjelduse tööpõhja Wikis](https://github.com/astridmp-mp/ryhmarada/wiki/projekti-kirjeldus) kirja, milles probleem seisneb, kellel see esineb ja miks see teie arvates tekib. Praegu on need teie oletused, mida kontrollite esimeses sprindis.
 
-**Tegevuskava ja isiklikud õpieesmärgid.** Pange rühmaga [projekti kirjeldusse Wikiss](../WIKI/projekti-kirjeldus.md) kirja, mida soovite projekti lõpuks valmis saada. Leppige kokku esimese sprindi ülesannete vastutajad ja märkige need Kanban-tahvlile.
+**Tegevuskava ja isiklikud õpieesmärgid.** Pange rühmaga [projekti kirjeldusse Wikis](https://github.com/astridmp-mp/ryhmarada/wiki/projekti-kirjeldus) kirja, mida soovite projekti lõpuks valmis saada. Leppige kokku esimese sprindi ülesannete vastutajad ja märkige need Kanban-tahvlile.
 
 Seejärel seadke igaüks endale 1–2 isiklikku õpieesmärki. Mõelge, mida soovite selle projekti käigus õppida või millist oskust arendada. Näiteks võite soovida õppida diagramme koostama, neutraalseid küsitluse küsimusi sõnastama või prototüübi vaateid omavahel siduma.
 
@@ -37,4 +37,4 @@ Oma õpieesmärkide juurde pöördute tagasi pärast teist sprinti ja enne kaits
 
 ## Iseseisev töö
 
-Mõelge igaüks välja vähemalt kaks küsimust, mida sooviksite oma sihtrühmalt küsida, et valitud probleemi paremini mõista. Kirjutage oma küsimused vastavale ülesandekaardile Kanban-tahvlil.
+Mõelge igaüks välja vähemalt kaks küsimust, mida sooviksite oma sihtrühmalt küsida, et valitud probleemi paremini mõista. Avage [ülesanne S1-01](https://github.com/astridmp-mp/ryhmarada/issues/14). Lisage oma küsimused eraldi kommentaarina ja jätke need alles ka pärast parandamist.

@@ -1,7 +1,5 @@
 # Projekti üldine ajakava
 
-Õpilaste töö koosneb neljast sprindist: kasutaja vajadus, prototüüp, katseandmed ning parandus ja kaitsmine. Kokku on kavandatud 12 × 40 minutit kontaktõpet ja kuni kaks tundi iseseisvat tööd õpilase kohta kogu projekti jooksul.
+Projekt algab ühe sissejuhatava tunniga. Sellele järgnevad neli sprinti: 3 + 3 + 3 + 2 tundi. Kokku on 12 õppetundi pikkusega 40 minutit ning eraldi kaitsmispäev. Iga sprindi kohta võib lisanduda kuni 30 minutit iseseisvat tööd.
 
-Täpne sisu ja vahekontrollid on [sprintide ajakavas](ajakava-sprindid.md). Kuupäevad määratakse projekti alustamisel koos õpetajaga.
-
-Enne alustamist tehke õpetajaga kokkulepe: milliste ainetundide ajal töötate, kus hoiate oma faile, millist Kanban-tahvlit kasutate, kuidas saate vahenditele ligipääsu ning millal toimub kaitsmine. Vajadusel jaotatakse sama maht pikema aja peale.
+[Ava tundide ja sprintide ajakava](ajakava-sprindid.md) · [Vaata kolme esimest ülesannet](planeeritavad-issued.md)

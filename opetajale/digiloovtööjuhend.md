@@ -16,17 +16,17 @@ Projekt järgib TLÜ e-õpikut [„Digiloovtöö“](https://web.htk.tlu.ee/info
 * **Matemaatikaõpetaja** toetab küsitlusandmete korrastamist, statistilisi arvutusi, diagrammide valikut ja tulemuste tõlgendamist.
 * **Eesti keele õpetaja** toetab küsimuste sõnastamist, intervjuud, tekstide koostamist, argumenteerimist ja suulist esitlust.
 
-Täpsemad õpitulemused: [opetajale/opitulemused-ja-loiming.md](opetajale/opitulemused-ja-loiming.md)
+Täpsemad õpitulemused: [opetajale/opitulemused-ja-loiming.md](opitulemused-ja-loiming.md)
 
 ## Projekti ajakava
 
 | Tunnid | Maht | Etapp / tegevus | Juhend |
 | :--- | :--- | :--- | :--- |
-| **1. tund** | 40 min | Projekti tutvustus ja töö käivitamine | [juhendid/sissejuhatus.md](juhendid/sissejuhatus.md) |
-| **2.–4. tund** | 3 × 40 min | **Sprint 1** – kasutaja ja küsitlus | [juhendid/sprint-1.md](juhendid/sprint-1.md) |
-| **5.–7. tund** | 3 × 40 min | **Sprint 2** – andmete analüüs ja lahenduse kavandamine | [juhendid/sprint-2.md](juhendid/sprint-2.md) |
-| **8.–10. tund** | 3 × 40 min | **Sprint 3** – klikitav prototüüp ja kasutajakatsetused | [juhendid/sprint-3.md](juhendid/sprint-3.md) |
-| **11.–12. tund** | 2 × 40 min | **Sprint 4** – lahenduse täiustamine ja digiloovtöö kaitsmine | [juhendid/sprint-4.md](juhendid/sprint-4.md) |
+| **1. tund** | 40 min | Projekti tutvustus ja töö käivitamine | [juhendid/sissejuhatus.md](../juhendid/sissejuhatus.md) |
+| **2.–4. tund** | 3 × 40 min | **Sprint 1** – kasutaja ja küsitlus | [juhendid/sprint-1.md](../juhendid/sprint-1.md) |
+| **5.–7. tund** | 3 × 40 min | **Sprint 2** – andmete analüüs ja lahenduse kavandamine | [juhendid/sprint-2.md](../juhendid/sprint-2.md) |
+| **8.–10. tund** | 3 × 40 min | **Sprint 3** – klikitav prototüüp ja kasutajakatsetused | [juhendid/sprint-3.md](../juhendid/sprint-3.md) |
+| **11.–12. tund** | 2 × 40 min | **Sprint 4** – lahenduse täiustamine ja digiloovtöö kaitsmine | [juhendid/sprint-4.md](../juhendid/sprint-4.md) |
 | **Kaitsmispäev** | Eraldi päev | Rühmade esitlused ja tagasiside | — |
 
 Projekti maht on **12 × 40 minutit**, millele lisanduvad **kuni 30 minutit iseseisvat tööd** õpilase kohta igas sprindis ning kaitsmispäev. Täpne aineõpetajate tundide jaotus lepitakse koolis kokku.
@@ -52,7 +52,7 @@ Enne projekti alustamist lepivad aineõpetajad kokku omavahelise vastutuse jaotu
 
 ### Informaatikaõpetaja
 - [ ] Kontrollib arvutite, internetiühenduse, kontode ja ligipääsuõiguste toimimist.
-- [ ] Valmistab ette õpilasrühmade GitHubi töökeskkonnad, lisab stardikomplekti ülesanded Kanban-tahvlitele ning kontrollib juhendite ja mallide kättesaadavust.
+- [ ] Valmistab ette õpilasrühmade GitHubi töökeskkonnad, kontrollib [esimese sprindi ülesandeid](../juhendid/planeeritavad-issued.md) [Kanban-tahvlil](https://github.com/users/astridmp-mp/projects/1/views/6) ning kontrollib juhendite ja mallide kättesaadavust.
 - [ ] Valib eakohase ja kättesaadava küsitlusvahendi ning määrab koolis lubatud ja sobivad prototüüpimisvahendid, mille hulgast õpilased valivad teises sprindis. Vajadusel valmistab ette kasutusjuhendid.
 
 ### Matemaatikaõpetaja
@@ -65,7 +65,7 @@ Enne projekti alustamist lepivad aineõpetajad kokku omavahelise vastutuse jaotu
 
 ## Digivahendid ja töökeskkond
 
-E-õpikus soovitatud Taiga asemel kasutatakse selles projektis **GitHubi**, kuna selle kasutamine on ülikooli ülesandes ette nähtud. Mõlemad keskkonnad võimaldavad ülesandeid hallata, töö edenemist Kanban-tahvlil jälgida ja projekti Wikis dokumenteerida. GitHubi täiendav eelis on sisseehitatud repositoorium ja failide versioonihaldus, mis võimaldavad samas keskkonnas hoida ka struktureeritud õppematerjale ning neid taaskasutada ja edasi arendada. Täpsem töökorraldus on kirjeldatud [GitHubi juhendis](juhendid/githubi-juhend.md).
+E-õpikus soovitatud Taiga asemel kasutatakse selles projektis **GitHubi**, kuna selle kasutamine on ülikooli ülesandes ette nähtud. Mõlemad keskkonnad võimaldavad ülesandeid hallata, töö edenemist Kanban-tahvlil jälgida ja projekti Wikis dokumenteerida. GitHubi täiendav eelis on sisseehitatud repositoorium ja failide versioonihaldus, mis võimaldavad samas keskkonnas hoida ka struktureeritud õppematerjale ning neid taaskasutada ja edasi arendada. Täpsem töökorraldus on kirjeldatud [GitHubi juhendis](../juhendid/githubi-juhend.md).
 
 * **Repositooriumis** paiknevad juhendid ja mallid.
 * **Wikis** dokumenteerivad õpilased projekti sisulised tulemused (lisatakse ka prototüübi ja andmefailide viited).
@@ -73,7 +73,7 @@ E-õpikus soovitatud Taiga asemel kasutatakse selles projektis **GitHubi**, kuna
 
 GitHub on projekti läbiviimist toetav töövahend, mille kasutamisel pakub õpetaja õpilastele vajadusel tuge.
 
-Õpetaja tutvustab koolis lubatud tehisaruvahendeid ja nende kasutamise kokkuleppeid. Tehisaru kasutamisel lähtutakse õpilastele mõeldud [tehisaru kasutamise juhendist](juhendid/ai-reeglid.md).
+Õpetaja tutvustab koolis lubatud tehisaruvahendeid ja nende kasutamise kokkuleppeid. Tehisaru kasutamisel lähtutakse õpilastele mõeldud [tehisaru kasutamise juhendist](../juhendid/ai-reeglid.md).
 
 > **Privaatsus ja ligipääs:** Vajaduse korral piiratakse õpilaste ligipääsu õpetajatele mõeldud materjalidele. Individuaalsed enese- ja partnerhindamised ning hindamisandmed hoitakse õpetaja määratud piiratud ligipääsuga keskkonnas. Repositooriumi alamkaust ise ligipääsu ei piira.
 
@@ -85,7 +85,7 @@ Kanban-tahvlil on projekti alguses mõned esimese sprindi näidisülesanded. Õp
 
 Iga sprindi lõpus kontrollib kokkulepitud vastutav õpetaja sprindijuhendis nimetatud tulemuste valmimist. Esimese kolme sprindi järel lõpetavad õpilased enne järgmise sprindi algust individuaalsed tegevused ja partnerhindamise ning õpetaja teeb vastustest kokkuvõtte. Järgmise sprindi alguses koostab rühm ühise vahekokkuvõtte, arvestades õpetaja tagasisidet, pooleli jäänud ülesandeid ja koostööprobleeme.
 
-Õpilaste individuaalsete teadmiste ja oskuste hindamine sprintide jooksul on kirjeldatud [hindamisjuhendis](opetajale/hindamisjuhend.md).
+Õpilaste individuaalsete teadmiste ja oskuste hindamine sprintide jooksul on kirjeldatud [hindamisjuhendis](hindamisjuhend.md).
 
 ## Hindamise korraldus
 
@@ -99,11 +99,11 @@ Sissejuhatavas tunnis seavad õpilased isiklikud õpieesmärgid, mille juurde p�
 * kaitsmiseelne individuaalne enesehindamine koos lõpurefleksiooniga.
 
 Viited hindamisdokumentidele:
-* [Õpetaja hindamisjuhend](opetajale/hindamisjuhend.md) – individuaalsete teadmiste ja oskuste hindamine ning hinnete kujunemine.
-* [Õpilaste hindamiskriteeriumid](juhendid/hindamine.md) – hindamiskriteeriumid õpilastele.
+* [Õpetaja hindamisjuhend](hindamisjuhend.md) – individuaalsete teadmiste ja oskuste hindamine ning hinnete kujunemine.
+* [Õpilaste hindamiskriteeriumid](../juhendid/hindamine.md) – hindamiskriteeriumid õpilastele.
 
 ## Digiloovtöö kaitsmine
 
-Digiloovtööde kaitsmine toimub eraldi kaitsmispäeval. Iga rühma esitluseks on ette nähtud **8–10 minutit**, millele lisandub aeg küsimusteks ja tagasisideks. Kaitsmisel osalejad ja tagasiside andjad määrab kool oma loovtöö juhendi alusel.
+Digiloovtööde kaitsmine toimub eraldi kaitsmispäeval. Planeerige rühma kohta **8–10 minutit koos küsimuste ja tagasisidega**: liftikõne kuni 3 minutit, prototüübi näitamine kuni 2 minutit, komisjoni küsimustele vastamine 3 minutit ning vajaduse korral kuni 2 minutit tagasisideks. Kaitsmisel osalejad ja tagasiside andjad määrab kool oma loovtöö juhendi alusel.
 
-Esitluses osalevad kõik rühmaliikmed. Kaitsmise ettevalmistavad tegevused on kirjeldatud [neljanda sprindi juhendis](juhendid/sprint-4.md) ning esitluse sisulised nõuded [õpilaste hindamisjuhendis](juhendid/hindamine.md).
+Esitluses osalevad kõik rühmaliikmed. Kaitsmise ettevalmistavad tegevused on kirjeldatud [neljanda sprindi juhendis](../juhendid/sprint-4.md) ning esitluse sisulised nõuded [õpilaste hindamisjuhendis](../juhendid/hindamine.md).

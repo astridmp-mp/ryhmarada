@@ -1,3 +1,5 @@
+> **Varasem versioon.** [Ava praegune juhend](../juhendid/testimine.md).
+
 # Katsetamine ja tagasiside
 
 See leht on õpilaste tulevase kasutuskatse juhend. Varasema Rühmaraja meeskonna tagasiside on eraldi [taustamaterjalide lehel](../Materjalid/taustauuring.md). Teiste kogutud vastuseid ei märgita enda katsetulemusteks.

@@ -1,3 +1,5 @@
+> **Varasem versioon.** [Ava praegune juhend](../juhendid/hindamine.md).
+
 # Hindamine ja digiloovtöö kaitsmine
 
 See on projekti jaoks pakutud hindamiskord. Kolme aine õpetajad kinnitavad enne töö alustamist selle sobivuse kooli hindamiskorraga ning tutvustavad seda õpilastele. Kõik muudatused lepitakse kokku enne vastava tegevuse tegemist.

@@ -4,9 +4,9 @@ Selles sprindis loote oma paberprototüübi põhjal klikitava prototüübi, kats
 
 ## 8. tund – 40 min
 
-**Eelmise sprindi vahekokkuvõte.** Koostage rühmaga eelmise sprindi vahekokkuvõte. Analüüsige oma koostööd ja töökorraldust ning leppige saadud kogemuste ja õpetaja tagasiside põhjal kokku, mida teete selles sprindis teisiti.
+**Eelmise sprindi vahekokkuvõte.** Koostage rühmaga eelmise sprindi [vahekokkuvõte](../mallid/vahekokkuvote.md) ja lisage see [Wikisse](https://github.com/astridmp-mp/ryhmarada/wiki/vahekokkuvotted). Analüüsige oma koostööd ja töökorraldust ning leppige saadud kogemuste ja õpetaja tagasiside põhjal kokku, mida teete selles sprindis teisiti.
 
-**Sprindi töö planeerimine.** Vahetage rühmas rolle. Vaadake üle kolmanda sprindi ülesanded [Kanban-tahvlil](https://github.com/users/astridmp-mp/projects/1) ning leppige kokku vastutajad ja tähtajad. Vajaduse korral lisage ülesandeid. Uuendage töö käigus ülesannete seisu ja lisage kaartidele lingid tehtud töödele.
+**Sprindi töö planeerimine.** Vahetage rühmas rolle. Koostage kolmanda sprindi ülesanded ja lisage need [Kanban-tahvlile](https://github.com/users/astridmp-mp/projects/1/views/6). Märkige igale kaardile sildid **opilasprojekt** ja **Sprint 3**, vastutaja ning tähtaeg. Uuendage töö käigus ülesannete seisu ja lisage kaartidele lingid tehtud töödele.
 
 **Klikitav prototüüp.** Looge valitud vahendis 3–5 omavahel seotud vaatega klikitav prototüüp. Lähtuge paberprototüübist, selle katsetamisel saadud tagasisidest, kasutuslugudest ja tegevusskeemist. Kasutaja peab saama ühe tegevuse algusest lõpuni läbi teha ja vajaduse korral tagasi liikuda. Te ei pea programmeerima päriselt toimivat rakendust.
 
@@ -14,9 +14,9 @@ Leppige rühmaga kokku prototüübi ühine kujundus ja tööjaotus nii, et kõik
 
 ## 9. tund – 40 min
 
-**Prototüübi kontrollimine.** Proovige ise prototüübi abil kavandatud tegevus algusest lõpuni läbi teha. Kontrollige, kas lingid töötavad, kasutuslugude vastuvõtukriteeriumid on täidetud ning prototüüp vastab tegevusskeemile, sealhulgas olukorrale, kus midagi on puudu või ei õnnestu. Vajaduse korral parandage prototüüpi. Säilitage enne kasutajakatsetusi prototüübi esimene versioon ja lisage sellele link projekti Wikisse.
+**Prototüübi kontrollimine.** Proovige ise prototüübi abil kavandatud tegevus algusest lõpuni läbi teha. Kontrollige, kas lingid töötavad, kasutuslugude vastuvõtukriteeriumid on täidetud ning prototüüp vastab tegevusskeemile, sealhulgas olukorrale, kus midagi on puudu või ei õnnestu. Vajaduse korral parandage prototüüpi. Säilitage enne kasutajakatsetusi prototüübi esimene versioon ja lisage selle link [prototüübi lehele](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp).
 
-**Katsetamise kava.** Koostage katsetamise juhendi põhjal kasutajakatsetuste kava.
+**Katsetamise kava.** Koostage [katsetamise juhendi](testimine.md) põhjal kava. Kasutage [kasutajakatse malli](../mallid/kasutajakatse.md).
 
 **Katse proovimine.** Proovige koostatud katsetamise kava teise rühmaga läbi ning vajaduse korral täiendage seda enne sihtrühma esindajatega katsetamist.
 
@@ -24,7 +24,7 @@ Leppige rühmaga kokku prototüübi ühine kujundus ja tööjaotus nii, et kõik
 
 **Kasutajakatsetused.** Katsetage prototüübi sama versiooni vähemalt kolme sihtrühma esindajaga. Lähtuge koostatud kavast ja [katsetamise juhendist](testimine.md). Pange katsetuste tulemused kirja samasse dokumenti, milles koostasite kasutajakatsete kava.
 
-**Parandusotsus.** Võrrelge kasutajakatsetuste tähelepanekuid ja mõelge, millised muudatused aitaksid kasutajal soovitud tegevust paremini teha. Valige vähemalt üks parandus ning põhjendage valikut katsetulemuste põhjal. Lisage parandusotsus koos põhjendusega samasse dokumenti ning veenduge, et kasutajakatsete dokumentatsioon on [projekti Wikis](../WIKI/kasutajakatsetused.md) kättesaadav. Parandused ja korduskatse teete neljandas sprindis.
+**Parandusotsus.** Võrrelge kasutajakatsetuste tähelepanekuid ja mõelge, millised muudatused aitaksid kasutajal soovitud tegevust paremini teha. Valige vähemalt üks parandus ning põhjendage valikut katsetulemuste põhjal. Lisage parandusotsus koos põhjendusega samasse dokumenti ning veenduge, et kasutajakatsete dokumentatsioon on [projekti Wikis](https://github.com/astridmp-mp/ryhmarada/wiki/kasutajakatsetused) kättesaadav. Parandused ja korduskatse teete neljandas sprindis.
 
 ## Iseseisev töö sprindi lõpus
 

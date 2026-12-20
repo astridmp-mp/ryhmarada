@@ -1,3 +1,5 @@
+> **Varasem versioon.** [Ava praegune juhend](../opetajale/opitulemused-ja-loiming.md).
+
 # Kolme aine õpitulemused ja hindamistõendid
 
 Projekt on kavandatud 8. klassile. Allpool olevad I-, M- ja E-tähisega õpitulemused on projekti jaoks sõnastatud täpsustused, mitte sõnasõnalised RÕKi tsitaadid. Viited näitavad vastavat III kooliastme tulemust. Õpetajad seovad need enne alustamist kooli klassipõhise ainekavaga; projekt ei kata kõiki kooliastme tulemusi.

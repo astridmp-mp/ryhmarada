@@ -22,6 +22,8 @@ Kui teil tekib ligipääsuga probleeme, pöörduge õpetaja poole.
 
 ## Ülesannete loomine
 
+Esimese sprindi [kolm ülesannet](planeeritavad-issued.md) on juba tahvlil. Uue kaardi loomisel järgige alltoodud juhiseid.
+
 GitHubis nimetatakse tööülesannet *issue*'ks. Iga ülesanne peaks olema piisavalt konkreetne, et oleks arusaadav, mida on vaja teha ja millal saab ülesande lugeda lõpetatuks.
 
 Uue ülesande loomiseks avage oma rühma repositooriumis vahekaart **Issues** ja vajutage nuppu **New issue**. Kasutage digiloovtöö jaoks ettevalmistatud ülesande malli.
@@ -36,7 +38,7 @@ Määrake ülesandele vastutaja (**Assignee**) ning lisage ülesanne oma rühma 
 
 Kui ülesanne on liiga mahukas, jagage see väiksemateks ülesanneteks. Ülesande eest vastutamine ei tähenda, et vastutaja peab kogu töö üksinda ära tegema.
 
-Lisage ülesandele vastava sprindi silt (**Label**): `Sprint 1`, `Sprint 2`, `Sprint 3` või `Sprint 4`. Siltide abil saate Kanban-tahvlil kuvada ainult käimasoleva sprindi ülesandeid.
+Valige projekt **RühmaRada** ja lisage silt **opilasprojekt**, et uus ülesanne ilmuks [õpilaste tahvlile](https://github.com/users/astridmp-mp/projects/1/views/6). Lisage ka vastava sprindi silt (**Label**): `Sprint 1`, `Sprint 2`, `Sprint 3` või `Sprint 4`. Siltide abil saate Kanban-tahvlil kuvada ainult käimasoleva sprindi ülesandeid.
 
 ## Kanban-tahvli kasutamine
 
@@ -69,7 +71,7 @@ Näiteks:
 
 ## Wiki kasutamine
 
-Wiki on teie rühma ühine koht digiloovtöö tulemuste dokumenteerimiseks. Täiendage Wikit jooksvalt kogu projekti jooksul.
+[Wiki](https://github.com/astridmp-mp/ryhmarada/wiki) on teie rühma ühine koht digiloovtöö tulemuste dokumenteerimiseks. Täiendage Wikit jooksvalt kogu projekti jooksul.
 
 Olemasoleva Wiki lehe muutmiseks:
 1. Avage oma rühma repositooriumis vahekaart **Wiki**.
