@@ -71,6 +71,12 @@ Iga hindamiskriteeriumi eest antakse **0–3 punkti**, lähtudes töö vastavuse
 > Õpetajaga kokku lepitud abivahendite või õpitoe kasutamine ei vähenda õpilase punktisummat.  
 > Kui mõni töö on puudu või õpilane ei ole saanud oma teadmisi ja oskusi projekti käigus piisavalt näidata, antakse talle enne lõpphinde kujunemist täiendav võimalus töö tegemiseks või vastavate teadmiste ja oskuste näitamiseks.
 
+## Toetav lõiming kunstiga
+
+13.–14. tunnis vaadake koos õpilasega sama ekraanivaate kaht visandit. Paluge näidata, kuidas paigutus, kirja suurus või kontrast suunab vaataja pilku ja mida õpilane vaatluse järel muutis. Küsige 20.–21. tunnis, kuidas muudatuse mõju kontrolliti. [K1](opitulemused-ja-loiming.md) kohta andke sõnalist tagasisidet. Ärge lisage selle eest ainehinnetesse punkte.
+
+Näiteks: „Teises variandis on uus kellaaeg paremini märgatav. Kuidas saaksid kontrollida, kas kasutaja eristab seda vanast ajast ka siis, kui ta värvierinevust ei näe?“
+
 ## Individuaalne hindamine rühmatöös
 
 Rühma ühine töötulemus ei tähenda automaatselt kõigile rühmaliikmetele ühesugust punktisummat. Õpetaja kogub iga õpilase teadmiste ja oskuste kohta hindamisinfot kogu projekti vältel.
@@ -85,6 +91,8 @@ Individuaalse hindamisinfo kogumiseks saab õpetaja kasutada:
 Ülesannete arv ja muudatuste ajalugu aitavad õpilase panust tuvastada, kuid ei ole iseseisvad hindamiskriteeriumid.
 
 Õpetaja jälgib, et ülesannete ja rollide jagamine rühmas ei piiraks ühegi õpilase võimalust omandada ja näidata kõigis kolmes õppeaines hinnatavaid teadmisi ja oskusi.
+
+Näiteks küsige igalt õpilaselt 9.–10. tunnis ühe valemi ja järelduse selgitust, 16.–21. tunnis ühe kasutajasammu ja paranduse põhjendust ning 22. tunnis näidet tema enda toimetatud lausest. Kuulake kaitsmisel igaühe kõneosa. Kasutage neid tõendeid olemasolevate kriteeriumide hindamisel, lisapunkte juurde ei teki.
 
 Hindamisinfo fikseeritakse projekti jooksul iga õpilase ja hindamiskriteeriumi kohta eraldi. Selleks võib kasutada õpetaja hindamistabelit, kuhu märgitakse kogutud hindamisinfo, punktid ning vajaduse korral täiendavat hindamist vajavad teadmised ja oskused.
 

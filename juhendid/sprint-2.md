@@ -1,50 +1,81 @@
 # Sprint 2. Andmete analüüs ja lahenduse kavandamine
 
+**8.–14. tund · 7 × 45 minutit** · [Ajakava](ajakava-sprindid.md) · [Hindamine](hindamine.md)
+
 Selles sprindis analüüsite põhjalikumalt küsitluse tulemusi ning kavandate nende ja kasutaja vajaduste põhjal lahenduse. Uurite sarnaseid lahendusi, töötate välja oma idee ning koostate ja katsetate paberprototüüpi.
 
-## 5. tund
+Alates teisest sprindist valib ja [lisab kaardid](planeeritavad-issued.md) teie rühm ise. Hoidke kaardid ajakohased ning lisage neile valminud tööde lingid.
 
-**Eelmise sprindi vahekokkuvõte.** Koostage rühmaga eelmise sprindi [vahekokkuvõte](../mallid/vahekokkuvote.md) ja lisage see [Wikisse](https://github.com/astridmp-mp/ryhmarada/wiki/vahekokkuvotted). Analüüsige oma koostööd ja töökorraldust ning leppige saadud kogemuste ja õpetaja tagasiside põhjal kokku, mida teete selles sprindis teisiti.
+## 8. tund. Kui paljud vastasid nii?
 
-**Sprindi töö planeerimine.** Vahetage rühmas rolle. Koostage teise sprindi ülesanded ja lisage need [Kanban-tahvlile](https://github.com/users/astridmp-mp/projects/1/views/6). Märkige igale kaardile sildid **opilasprojekt** ja **Sprint 2**, vastutaja ning tähtaeg. Uuendage töö käigus ülesannete seisu ja lisage kaartidele lingid tehtud töödele.
+**Tulemus:** Ühe küsimuse sageduste ja suhteliste sageduste tabel.
 
-**Arvutused.** Jätkake tööd esimeses sprindis korrastatud andmetabeliga. Koostage küsitluse vastuste põhjal sageduste ja suhteliste sageduste tabel. Leidke arvandmete aritmeetiline keskmine, mediaan, mood, miinimum, maksimum ja ulatus.
+1. **15 min** · Võtke [eelmise sprindi töö](../mallid/vahekokkuvote.md) ja õpetaja tagasiside põhjal kokku: mida jätkate ja mida muudate? Salvestage [vahekokkuvõte](https://github.com/astridmp-mp/ryhmarada/wiki/vahekokkuvotted). Vahetage rolle. Lisage [Kanban-tahvlil](https://github.com/users/astridmp-mp/projects/1/views/6) oma ülesanded, vastutajad ja tähtajad. Kasutage silte `opilasprojekt` ja `Sprint 2`.
+2. **8 min** · Valige ühe vastusega valikküsimus. Loendage selle kehtivad vastused. Kui vahepeal lisandus vastuseid, korrastage ka need ning fikseerige lõplik andmestik.
+3. **17 min** · Koostage [andmeanalüüsi juhendi](andmeanalyys.md) abil tabel. Loendage iga valiku vastused ja jagage saadud arv selle küsimuse kehtivate vastuste arvuga. Näidake osakaale protsentides.
+4. **5 min** · Kontrollige koos: kas sagedused annavad kokku kehtivate vastuste arvu ja osakaalud ligikaudu 100%? Selgitage üht protsenti oma sõnadega.
 
-Valige andmete liigist lähtudes sobivad arvutused ning kasutage nende tegemiseks tabelarvutusprogrammi valemeid. Kontrollige arvutustulemuste õigsust ja mõelge, mida saadud tulemused tähendavad. Vajaduse korral kasutage [andmeanalüüsi juhendit](andmeanalyys.md).
+## 9. tund. Milline arv kirjeldab vastuseid kõige paremini?
 
-Jagage andmete analüüsimisega seotud ülesanded rühmaliikmete vahel nii, et igaüks saaks harjutada erinevate statistiliste näitajate arvutamist. Vaadake ühiselt üle arvutustulemused ning veenduge, et igaüks oskab selgitada nende tähendust.
+**Tulemus:** Valemitega arvutused ja igaühe selgitus ühe tulemuse kohta.
 
-**Diagrammid.** Koostage vähemalt kaks andmetele sobivat diagrammi. Mõelge, mida soovite iga diagrammiga näidata ja milline diagrammiliik seda kõige paremini võimaldab. Lisage arusaadav pealkiri ning valitud diagrammiliigile vajalikud tähised, näiteks telgede nimetused, ühikud või legend.
+1. **7 min** · Valige üks arvuline tunnus, näiteks minutite arv. Kontrollige ühikut ja andmevahemikku. Ärge arvutage keskmist vastusevariantide järjekorranumbritest.
+2. **23 min** · Leidke tabelarvutuse valemitega aritmeetiline keskmine, mediaan, mood, miinimum, maksimum ja ulatus. Kui moodi ei ole või võrdselt sagedasi väärtusi on mitu, selgitage seda. [Abiks on valemite näited](andmeanalyys.md).
+3. **10 min** · Igaüks teeb vähemalt ühe arvutuse ise ja kontrollib kaaslase tulemust teisel viisil. Märkige töölehel, kes millist arvutust tegi.
+4. **5 min** · Põhjendage ühe näitajaga, milline vastus on teie andmetes tüüpiline. Mida muudaks üks väga suur väärtus?
 
-**Järeldused.** Koostage oma sõnadega lühike kokkuvõte küsitluse tulemustest, milles esitate vähemalt kaks arvutuste tulemustele toetuvat järeldust. Selgitage ka, mida kogutud andmete põhjal öelda ei saa ja miks. Vaadake üle esimeses sprindis valitud probleem, persoona ja stsenaarium. Kas põhjalikum analüüs kinnitab teie varasemaid otsuseid? Vajaduse korral täiendage neid ning põhjendage muudatusi. Lisage tabel, diagrammid ja järeldused [küsitluse tulemuste lehele](https://github.com/astridmp-mp/ryhmarada/wiki/kysitluse-tulemused).
+## 10. tund. Mis meie andmetest välja paistab?
 
-## 6. tund
+**Tulemus:** Kaks diagrammi, kaks põhjendatud järeldust ja üks piirang.
 
-**Sarnased lahendused.** Uurige 2–3 olemasolevat lahendust, näiteks [RühmaRaja prototüüpi](https://www.figma.com/proto/UjCPmCXbnEMoPj093iq2dM/R%C3%BChmarada-%E2%80%93-%C3%B5pikeskkonna-protot%C3%BC%C3%BCp?node-id=112-1530&t=L4vX4izIxYswxAiv-6&starting-point-node-id=112%3A1530) ([projekti tutvustus](https://helerys.wordpress.com/2026/12/05/ruhmarada-kuidas-sundis-ruhmatoode-haldamise-prototuup/)), [Google Classroom](https://classroom.google.com/), [Trello](https://trello.com/) või kooli e-päevik. Mõelge, mis aitab teie persoonal soovitud tegevust teha ja mis võiks teda takistada. Pange kirja, mida uurisite, mida märkasite ja milliseid ideid saite oma lahenduse jaoks. Lisage uuritud lahenduste juurde lingid või allikaviited. Võrdluse vormi võite ise valida. Võite kasutada [Wiki tööpõhja](https://github.com/astridmp-mp/ryhmarada/wiki/sarnaste-lahenduste-vordlus).
+1. **5 min** · Valige kaks küsimust, mille vastused aitavad teie oletust kontrollida. Otsustage, mida igal joonisel näidata.
+2. **20 min** · Koostage vähemalt kaks sobivat diagrammi. Jagage töö paaride või rühmaliikmete vahel. Kontrollige pealkirju, ühikuid, tähiseid ja vajaduse korral legendi.
+3. **15 min** · Kirjutage oma sõnadega vähemalt kaks järeldust. Toetage kumbagi ühe arvuga. Lisage üks põhjendus, mida te nende vastuste põhjal väita ei saa.
+4. **5 min** · Lisage tabel, diagrammid ja järeldused [küsitluse tulemuste lehele](https://github.com/astridmp-mp/ryhmarada/wiki/kysitluse-tulemused). Märkige, millist vajadust peate lahendust kavandades arvestama.
 
-**Ideed.** Iga rühmaliige pakub välja oma lahendusidee, näiteks visandi, skeemi või lühikese kirjeldusena. Võrrelge ideid persoona vajaduste ning küsitluse ja intervjuu tulemuste põhjal. Valige üks idee või ühendage sobivad ideed. Põhjendage, kuidas valitud lahendus kasutajat aitab ja miks selle valisite.
+## 11. tund. Mida võiksime teistelt õppida?
 
-**Stsenaariumi täiendamine.** Täiendage esimeses sprindis koostatud stsenaariumi: kirjeldage, kuidas kasutaja teie kavandatavat lahendust kasutab ja millise tulemuseni jõuab.
+**Tulemus:** Kahe lahenduse võrdlus ja andmetega põhjendatud valik.
 
-**Kasutuslood.** Kasutuslugu kirjeldab, mida kasutaja soovib teha ja miks see talle vajalik on. Koostage vähemalt kolm [kasutuslugu](../mallid/kasutuslood.md) kujul „[Kasutajana] tahan [teha tegevust], et [jõuda soovitud tulemuseni].“ Lisage igale kasutusloole kontrollitav vastuvõtukriteerium ehk tingimus, mille järgi saate kontrollida, kas kasutaja soovitud tegevus on lahenduses võimalik. Näiteks: „Õpilasena tahan näha oma ülesande tähtaega, et saaksin töö õigel ajal valmis.“ *Vastuvõtukriteerium:* tähtaeg on ülesande juures nähtav. Pange kasutuslood koos vastuvõtukriteeriumidega kirja [projekti Wikisse](https://github.com/astridmp-mp/ryhmarada/wiki/kasutuslood). Kasutage neid edaspidi prototüübi kavandamisel ja katsetamisel.
+1. **8 min** · Vaadake andmete põhjal üle probleem, persoona ja stsenaarium. Vajadusel täpsustage neid. Valige üks tegevus, mida võrdlete ka teiste lahenduste juures.
+2. **18 min** · Uurige 2–3 sobivat lahendust. Näiteks võite rühmatöö teemal vaadata [RühmaRaja prototüüpi](https://www.figma.com/proto/UjCPmCXbnEMoPj093iq2dM/R%C3%BChmarada-%E2%80%93-%C3%B5pikeskkonna-protot%C3%BC%C3%BCp?node-id=112-1530&t=L4vX4izIxYswxAiv-6&starting-point-node-id=112%3A1530) ([projekti tutvustus](https://helerys.wordpress.com/2026/12/05/ruhmarada-kuidas-sundis-ruhmatoode-haldamise-prototuup/)), ürituse puhul aga kahte registreerimisvormi. Kirjutage [võrdlusse](https://github.com/astridmp-mp/ryhmarada/wiki/sarnaste-lahenduste-vordlus), mis kasutajat aitab ja mis takistab. Viidake allikatele.
+3. **12 min** · Igaüks pakub välja oma idee. Valige üks idee või ühendage mitu. Milline küsitluse või intervjuu tähelepanek teie valikut toetab?
+4. **7 min** · Täiendage [stsenaariumi](https://github.com/astridmp-mp/ryhmarada/wiki/stsenaarium): kuidas inimene teie lahendust kasutab ja millise tulemuseni jõuab? Lisage valiku põhjendus.
 
-**Mõistete kaart ehk kontseptuaalne mudel.** Mõelge, millistest olulistest mõistetest teie lahendus koosneb ja kuidas need omavahel seotud on. Näiteks õpilane kuulub rühma, rühmal on ülesanded ja ülesandel on tähtaeg. Kujutage mõisted ja nende seosed skeemina. Lisage skeem [mõistete kaardi lehele](https://github.com/astridmp-mp/ryhmarada/wiki/moistete-kaart).
+## 12. tund. Kuidas tunneme ära, et lahendus töötab?
 
-## 7. tund
+**Tulemus:** Vähemalt kolm kontrollitavat kasutuslugu ja mõistete kaart.
 
-**Tegevusskeem.** Kirjeldage kasutaja tegevuse samme skeemi või pseudokoodina. Tegevusskeem näitab samme ja nendevahelisi seoseid, pseudokood kirjeldab neid lihtsate järjestatud juhistena. Näidake vähemalt üht valikut ning seda, mis juhtub tavalisel juhul ja siis, kui midagi on puudu või ei õnnestu.
+1. **5 min** · Jagage valitud tegevus väiksemateks sammudeks. Hoidke fookuses üht kasutajat ja tema eesmärki.
+2. **20 min** · Kirjutage [malli](../mallid/kasutuslood.md) järgi vähemalt kolm [kasutuslugu](https://github.com/astridmp-mp/ryhmarada/wiki/kasutuslood). Iga loo juurde lisage vastuvõtukriteerium: mida peab saama näha või teha, et ülesanne oleks täidetud?
+3. **15 min** · Koostage [mõistete kaart](https://github.com/astridmp-mp/ryhmarada/wiki/moistete-kaart). Valige 4–6 olulist mõistet ning siduge need tegusõnadega. Näiteks „osaleja valib töötoa“. Joonistada võib paberil.
+4. **5 min** · Lugege ühe teise rühma lugu. Kas saate selle kriteeriumi järgi otsustada, kas tegevus õnnestus? Vajaduse korral täpsustage oma lugu.
 
-**Paberprototüüp.** Paberprototüüp aitab enne digitaalse prototüübi loomist läbi proovida, kuidas kasutaja lahenduses liigub. Lähtuge oma persoonast, stsenaariumist, kasutuslugudest ja tegevusskeemist. Joonistage 3–5 omavahel seotud vaadet paberile või tahvlile. Kasutage väljamõeldud nimesid. Keskenduge lahenduse toimimisele, mitte ilusale kujundusele. Vajaduse korral täiendage töö käigus ka tegevusskeemi.
+## 13. tund. Mis peab ekraanil esimesena silma jääma?
 
-**Paberprototüübi katsetamine.** Paluge teisel rühmal või sihtrühma esindajal proovida prototüübi abil soovitud tegevust läbi teha. Üks teist vahetab kasutaja valikute järgi paberil olevaid vaateid. Jälgige, kas kasutaja mõistab, mida teha, leiab järgmise sammu ja jõuab soovitud tulemuseni. Pange tähelepanekud kirja ning täiendage nende põhjal paberprototüüpi enne digitaalse prototüübi loomist. Lisage skeem ja paberil tehtud visandid [prototüübi lehele](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp).
+**Tulemus:** Tegevusskeem ja ühe olulise vaate kaks erinevat kavandit.
 
-**Prototüüpimise vahend.** Valige vahend, millega saate järgmises sprindis luua klikitava prototüübi, näiteks Figma, esitlusprogramm või muu koolis lubatud vahend. Veenduge, et vahend sobib teie lahenduse tegemiseks ja on teile kättesaadav. Vajaduse korral küsige õpetajalt abi.
+1. **15 min** · Joonistage skeem või kirjutage lihtsate sammudena pseudokood. Näidake vähemalt üht valikut, õnnestumist ning seda, kuidas kasutaja saab jätkata, kui midagi on puudu.
+2. **15 min** · Valige üks oluline vaade. Tehke sellest paberil kaks visandit, A ja B. Kasutage sama sisu, kuid muutke näiteks paigutust, kirja suurust või kontrasti. Mõelge, mida kasutaja kummaski variandis esimesena märkab.
+3. **10 min** · Näidake visandeid kaaslasele ilma selgituseta. Küsige: „Mida sa siin esimesena märkasid? Kust sa edasi läheksid?“ Võrrelge vastuseid oma kavatsusega.
+4. **5 min** · Lisage skeem, visandid ja üks valikut põhjendav lause [prototüübi lehele](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp). Millise kujundusvõtte mõju soovite veel kontrollida?
 
-## Iseseisev töö sprindi lõpus
+## 14. tund. Kas teine inimene saab paberil hakkama?
+
+**Tulemus:** Katsetatud ja parandatud paberprototüüp.
+
+1. **20 min** · Joonistage valitud kavandi põhjal 3–5 lihtsat vaadet eraldi paberilehtedele. Jagage lehed rühmaliikmete vahel. Kasutage väljamõeldud andmeid ja vaadake, et sammud vastaksid tegevusskeemile.
+2. **12 min** · Paluge teise rühma liikmel või sihtrühma esindajal üks tegevus läbi teha. Tema osutab, teie vahetate paberlehti. Ärge näidake õiget kohta ette. Märkige üles üks nähtud tegevus või kõhklus.
+3. **8 min** · Tehke tähelepaneku põhjal üks muudatus. Lisage fotod ja selgitus „Märkasime …, seetõttu muutsime …“ [prototüübi lehele](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp).
+4. **5 min** · Valige järgmiseks tunniks Figma, esitlusprogramm või muu koolis lubatud vahend. Kontrollige ligipääsu ja uuendage oma kaarte.
+
+## Iseseisev töö · kuni 30 minutit õpilase kohta
+
+Kuni 20 minutit enesehindamiseks ja 10 minutit partnerhindamiseks. Esitage mõlemad privaatselt õpetajale.
 
 **Enesehindamine.** Hinnake oma teadmisi ja oskusi [hindamisjuhendis](hindamine.md) kirjeldatud enesehindamise tasemete järgi. Lähtuge nendest hindamiskriteeriumidest, millega seotud tegevusi olete seni teinud.
 
-Vaadake enesehindamise käigus üle ka sissejuhatavas tunnis seatud isiklikud õpieesmärgid.
+Vaadake enesehindamise käigus üle ka 2. tunnis seatud isiklikud õpieesmärgid.
 
 Täitke [enesehindamise mall](../mallid/enesehindamine.md) ja esitage see õpetaja määratud privaatses keskkonnas. Hoidke fail alles, et seda enne kaitsmist täiendada.
 
@@ -68,9 +99,11 @@ Enne järgmise sprindi algust kontrollige, kas:
 - [ ] Iga rühmaliige on pakkunud lahendusidee ning ühine valik on põhjendatud.
 - [ ] Stsenaariumi on täiendatud kavandatava lahendusega.
 - [ ] Koostatud on vähemalt kolm kasutuslugu koos vastuvõtukriteeriumidega ja mõistete kaart.
-- [ ] Tegevusskeem ja paberprototüüp on koostatud.
+- [ ] Tegevusskeem, kaks visandit ja 3–5 vaatest koosnev paberprototüüp on olemas. Oskame põhjendada kujundusvalikut.
 - [ ] Paberprototüüpi on katsetatud ja tagasiside põhjal täiendatud.
 - [ ] Prototüüpimise vahend on valitud.
 - [ ] Kanban-tahvlil on kajastatud rühma ülesanded, vastutajad ja töö edenemine ning lisatud lingid tehtud töödele.
 - [ ] Iga rühmaliige on täitnud enesehindamise koos individuaalse refleksiooniga.
 - [ ] Iga rühmaliige on täitnud partnerhindamise.
+
+[Edasi: sprint 3](sprint-3.md)

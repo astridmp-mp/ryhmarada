@@ -34,6 +34,10 @@ Allolevast tabelist näete, mida igas aines hinnatakse ning milliste tööde ja 
 | | Oma sõnadega kirjutatud kokkuvõte küsitluse tulemustest, otsuste põhjendused ja viited kasutatud allikatele. | Kokkuvõte, otsuste põhjendused ja allikaviited. |
 | | Selge ja arusaadav eneseväljendus liftikõnes ning oskus vastata küsimustele ja oma otsuseid põhjendada. | Teie osa liftikõnes ja vastused kaitsmisel esitatud küsimustele. |
 
+### Mille kohta saame kunstis tagasisidet?
+
+Näidake ühe vaate kahte kavandit. Selgitage, mida lootsite, et kasutaja esimesena märkab, mida ta märkas ja mida selle põhjal muutsite. Õpetaja annab sõnalist tagasisidet. See ei muuda kolme aine punktisummasid ega lisa neljandat hinnet.
+
 ## Kuidas kujuneb hinne?
 
 Iga hindamiskriteeriumi eest saate 0–3 punkti:
@@ -117,7 +121,7 @@ Kui mõni teadmine või oskus vajab veel harjutamist, aitab õpetaja teil leida 
 
 ## Liftikõne ja kaitsmine
 
-Projekti lõpus tutvustate oma valminud lahendust digiloovtöö kaitsmisel. Täpsemat kaitsmise korraldust tutvustab teile õpetaja.
+Projekti lõpus tutvustate oma valminud lahendust digiloovtöö kaitsmisel. Kaitsmine toimub eraldi päeval. Koos õpetaja tagasisidega (kuni 2 minutit) on rühma jaoks 8–10 minutit.
 
 Kaitsmine koosneb kolmest osast:
 - **Liftikõne (kuni 3 minutit)** – lühike ja veenev ülevaade teie lahendatud probleemist ja loodud lahendusest.

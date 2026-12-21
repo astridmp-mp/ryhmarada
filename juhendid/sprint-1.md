@@ -1,84 +1,59 @@
 # Sprint 1. Kasutaja ja küsitlus
 
+**3.–7. tund · 5 × 45 minutit** · [Ajakava](ajakava-sprindid.md) · [Hindamine](hindamine.md)
+
 Selles sprindis uurite, kas teie valitud probleem esineb ka teistel inimestel ning millised on nende vajadused. Selleks koostate küsitluse ja viite läbi lühiintervjuu. Kogutud andmete põhjal koostate persoona ja stsenaariumi, mis aitavad teil järgmises sprindis lahendust kavandada.
 
-## 2. tund
+[Stardikomplekt](planeeritavad-issued.md): [S1-01](https://github.com/astridmp-mp/ryhmarada/issues/14) (3.–4. tund), [S1-02](https://github.com/astridmp-mp/ryhmarada/issues/15) (5.–6. tund), [S1-03](https://github.com/astridmp-mp/ryhmarada/issues/16) (7. tund ja tagasiside enne 8. tundi).
 
-### Sprindi töö planeerimine
+## 3. tund. Kas meie küsimused aitavad probleemi uurida?
 
-Avage [õpilaste Kanban-tahvel](https://github.com/users/astridmp-mp/projects/1/views/6) ja vaadake üle kolm ülesannet:
+**Tulemus:** Küsitluse esimene versioon, 8–12 küsimust.
 
-- **2. tund:** [S1-01. Koostage, katsetage ja jagage küsitlust](https://github.com/astridmp-mp/ryhmarada/issues/14).
-- **3. tund:** [S1-02. Korrastage vastused, tehke lühiintervjuu ja täpsustage probleemi](https://github.com/astridmp-mp/ryhmarada/issues/15).
-- **4. tund:** [S1-03. Koostage persoona ja stsenaarium ning küsige tagasisidet](https://github.com/astridmp-mp/ryhmarada/issues/16).
+1. **10 min** · Avage [S1-01](https://github.com/astridmp-mp/ryhmarada/issues/14) ja [küsitluse juhend](kysitlus.md). Lugege üksteise küsimusi. Milline vastus võiks teie oletuse ümber lükata? Eemaldage suunavad sõnad ja jagage topeltküsimused kaheks.
+2. **25 min** · Koostage rühmas ilma tehisaruta 8–12 küsimusega veebivorm. Lisage vähemalt üks ühe vastusega valikküsimus ja üks arvulise vastusega küsimus koos ühikuga. Igaüks lisab kaardi kommentaari oma parandatud küsimused. Jätke alles ka algsed variandid.
+3. **10 min** · Kontrollige, mille jaoks iga vastust vajate. Lisage küsitluse eesmärk, vastuste kasutus ja vabatahtlikkus. Lülitage nime ja e-posti kogumine välja. Soovi korral küsige alles nüüd sõnastuse kohta [tehisarult tagasisidet](ai-reeglid.md).
 
-Leppige kokku ülesannete vastutajad ja tähtajad. Vajaduse korral lisage uusi ülesandeid.
+## 4. tund. Kas kaks katsetajat saavad meist samamoodi aru?
 
-Uuendage töö käigus ülesannete seisu ja lisage ülesannete kaartidele lingid tehtud töödele. Kui vajate Kanban-tahvli kasutamisel abi, vaadake [GitHubi kasutamise juhendit](githubi-juhend.md).
+**Tulemus:** Katsetatud ja sihtrühmale saadetud küsimustik.
 
-**Oletused.** Vaadake üle sissejuhatavas tunnis kirja pandud probleem, sihtrühm ja oletused.
+1. **8 min** · Avage vorm vastaja vaates. Veenduge, et link töötab ja vastata saab isikuandmeid sisestamata.
+2. **12 min** · Paluge kahel inimesel väljastpoolt rühma vastata. Vaadake, kas vastamiseks kulub alla viie minuti. Küsige, millist küsimust oli raske mõista.
+3. **15 min** · Parandage vormi ja kirjutage [küsitluse tulemuste lehele](https://github.com/astridmp-mp/ryhmarada/wiki/kysitluse-tulemused), mida muutsite ja miks. Hoidke kaks proovivastust põhiandmetest eraldi.
+4. **10 min** · Kooskõlastage sihtrühm ja jagamisviis õpetajaga. Saatke vastamislink. Lisage see Wikisse ja kaardile [S1-01](https://github.com/astridmp-mp/ryhmarada/issues/14). Leppige kokku vastamise tähtaeg. Eesmärk on saada vähemalt 15 pärisvastust.
 
-Mõelge, millistes olukordades võib teie valitud probleem tekkida, mis võib seda põhjustada ja mida kasutaja sellises olukorras vajab.
+> Jätke 4. ja 5. tunni vahele küsitlusele vastamiseks 2–3 koolipäeva. Vastuste ootamine pole eraldi õppetund. Vastutaja kontrollib laekumisi ja saadab vajaduse korral ühe meeldetuletuse (kuni 5 minutit).
 
-Soovi korral tehke lühike rollimäng, kus üks rühmaliige kehastab sihtrühma esindajat ja teised esitavad talle küsimusi.
+## 5. tund. Millised vastused saame analüüsi võtta?
 
-Täiendage oma oletusi [projekti kirjelduses Wikis](https://github.com/astridmp-mp/ryhmarada/wiki/projekti-kirjeldus). Järgmiste tegevuste käigus uurite, kas need vastavad tegelikkusele.
+**Tulemus:** Korrastatud andmetabel ja põhjendatud vastajate arv.
 
-**Küsitluse koostamine.** Tutvuge [küsitluse koostamise juhendiga](kysitlus.md). Seejärel vaadake igaüks üle küsimused, mille koostasite pärast sissejuhatavat tundi. Mõelge, kas need aitavad teie rühma oletusi kontrollida ja vastavad juhendis toodud soovitustele. Vajaduse korral parandage oma küsimusi.
+1. **10 min** · Avage [S1-02](https://github.com/astridmp-mp/ryhmarada/issues/15). Salvestage algandmed kooli kokkulepitud keskkonnas. Tehke analüüsiks koopia. Ärge arvestage proovivastuseid.
+2. **20 min** · Kontrollige [andmeanalüüsi juhendi](andmeanalyys.md) abil ridu, veerge ja ühikuid. Märkige puuduvad või sobimatud vastused ning põhjendage välistamisi. Tühi lahter ei ole null.
+3. **15 min** · Lisage [küsitluse tulemuste lehele](https://github.com/astridmp-mp/ryhmarada/wiki/kysitluse-tulemused) vastajate arv, isikuandmeteta tabeli link ja üks tähelepanek. Kui vastuseid on alla 15, leppige õpetajaga kokku, kas pikendate vastamisaega või kirjeldate väikese valimi piirangut.
 
-Lisage oma parandatud küsimused [kaardi S1-01](https://github.com/astridmp-mp/ryhmarada/issues/14) kommentaari. Jätke alles ka esialgsed küsimused. Lisage ka küsimused, mida te ühises küsitluses ei kasuta.
+## 6. tund. Mida tahaksime ühelt kasutajalt juurde küsida?
 
-Vaadake koostatud küsimused ühiselt üle ning valige ja täiendage neid otse veebipõhises küsitluskeskkonnas, näiteks Google Formsis, nii et kokku valmiks 8–12 küsimusega küsitlus.
+**Tulemus:** Lühiintervjuu kokkuvõte ja täpsustatud probleem.
 
-Mõelge iga küsimuse puhul, mida soovite vastustest teada saada ja kuidas saadud vastuseid kasutate. Veenduge, et küsitlus sisaldab ka küsimusi, mille vastuste põhjal saate järgmises sprindis teha vajalikke arvutusi ja koostada diagramme.
+1. **12 min** · Valige küsitlusest üks ootamatu või ebaselge vastus. Sõnastage selle põhjal kolm avatud küsimust.
+2. **12 min** · Vestelge ühe varem kokku lepitud sihtrühma esindajaga. Üks küsib, teine teeb märkmeid. Paluge kirjeldada mõnda päriselt juhtunud olukorda.
+3. **16 min** · Lisage küsimused ja olulisemad vastused ilma isikuandmeteta [projekti kirjeldusse](https://github.com/astridmp-mp/ryhmarada/wiki/projekti-kirjeldus). Võrrelge intervjuud küsitlusega. Kirjutage, kas ja miks muudate probleemi sõnastust või jätate selle samaks.
+4. **5 min** · Lisage kaardile [S1-02](https://github.com/astridmp-mp/ryhmarada/issues/15) mõlema Wiki lehe lingid. Igaüks märgib, mida ta tegi.
 
-Koostage oma küsimused ja küsitluse esimene mustand iseseisvalt, ilma tehisaru abita. Hiljem võite kasutada tehisaru küsimuste ülevaatamiseks ja parandamisettepanekute saamiseks, järgides [tehisaru kasutamise kokkuleppeid](ai-reeglid.md).
+## 7. tund. Kelle jaoks me lahendust loome?
 
-**Küsitluse vormistamine.** Valige küsimustele sobivad vastamisviisid ja kontrollige, et kõik vajalikud küsimused oleksid olemas.
+**Tulemus:** Andmetest lähtuva persoona ja stsenaariumi esimene versioon.
 
-Kui te ei jõua küsitlust tunnis katsetada ja jagada, leppige õpetajaga kokku, kuidas töö enne järgmist tundi lõpetada.
+1. **8 min** · Avage [S1-03](https://github.com/astridmp-mp/ryhmarada/issues/16). Valige küsitlusest ja intervjuust kaks tähelepanekut, mis aitavad kasutaja raskust selgitada.
+2. **15 min** · Looge [persoona](../mallid/persoona.md) ehk tüüpilise kasutaja kirjeldus. Andke talle väljamõeldud nimi. Eristage andmetele tuginevad vajadused oma oletustest.
+3. **15 min** · Kirjutage [stsenaarium](../mallid/stsenaarium.md). Mis toimub praegu? Kuidas tahaks kasutaja, et see olukord lõpeks? Konkreetse lahenduse lisate teises sprindis.
+4. **7 min** · Lisage [persoona](https://github.com/astridmp-mp/ryhmarada/wiki/persoona) ja [stsenaarium](https://github.com/astridmp-mp/ryhmarada/wiki/stsenaarium) Wikisse ning nende lingid kaardile. Leppige kokku, kellelt küsite enne 8. tundi tagasisidet.
 
-**Küsitluse katsetamine ja parandamine.** Paluge kahel väljaspool teie rühma oleval kaaslasel veebivormis küsitlust katsetada. Uurige, kas küsimused ja vastusevariandid olid arusaadavad ning kas küsitlusele oli võimalik probleemideta vastata.
+## Iseseisev töö · kokku kuni 30 minutit õpilase kohta
 
-Parandage küsitlust saadud tagasiside põhjal. Pange [küsitluse tulemuste lehele Wikis](https://github.com/astridmp-mp/ryhmarada/wiki/kysitluse-tulemused) kirja, mida muutsite ja miks, ning lisage sinna küsitluse link.
-
-**Küsitluse jagamine.** Enne küsitluse jagamist kontrollige, et see ei koguks vastajate nimesid, e-posti aadresse ega muid andmeid, mille põhjal oleks võimalik vastajaid tuvastada.
-
-Lisage küsitluse algusesse lühike selgitus selle kohta, miks te küsitlust teete ja milleks vastuseid kasutate.
-
-Leppige õpetajaga kokku, kellele küsitlust jagate. Teie eesmärk on koguda vähemalt 15 vastust.
-
-Kui teil ei õnnestu piisavalt vastuseid koguda, arutage õpetajaga, kuidas jõuda rohkemate sihtrühma esindajateni.
-
-**Iseseisev töö tundide vahel.** Jälgige küsitluse vastuste laekumist. Vajaduse korral saatke meeldetuletus.
-
-## 3. tund
-
-**Andmed tabelisse.** Avage küsitluse vastused tabelarvutusprogrammis. Kontrollige, kas andmed on korrektselt tabelisse jõudnud ning kas esineb puuduvaid või sobimatuid vastuseid. Kasutage [andmeanalüüsi juhendit](andmeanalyys.md).
-
-Märkige puuduvad ja sobimatud vastused ning põhjendage, kui jätate mõne vastuse analüüsist välja. Ärge arvestage kahe katsetaja proovivastuseid põhiandmete hulka. Lisage isikuandmeteta tabeli link [küsitluse tulemuste lehele Wikis](https://github.com/astridmp-mp/ryhmarada/wiki/kysitluse-tulemused).
-
-Tutvuge küsitluse vastustega, et saada esmane ülevaade kasutajate kogemustest ja vajadustest. Põhjalikumalt analüüsite kogutud andmeid järgmises sprindis.
-
-**Lühiintervjuu.** Vaadake üle küsitluse vastused ja mõelge, mida sooviksite kasutaja kogemuste ja vajaduste kohta veel teada saada. Koostage selle põhjal kolm avatud küsimust ning esitage need ühele sihtrühma esindajale. Pange kirja vastuste olulisemad mõtted ja esitage vajadusel täpsustavaid küsimusi. Ärge lisage märkmetesse vastaja isikuandmeid. Lisage intervjuu märkmed [projekti kirjeldusse Wikis](https://github.com/astridmp-mp/ryhmarada/wiki/projekti-kirjeldus).
-
-**Probleemi ülevaatamine.** Vaadake kogutud andmete põhjal üle oma esialgne probleem ja oletused. Kas saadud vastused kinnitavad seda, mida alguses arvasite?
-
-Vajaduse korral täpsustage või muutke oma probleemi kirjeldust. Pange [projekti kirjeldusse Wikis](https://github.com/astridmp-mp/ryhmarada/wiki/projekti-kirjeldus) kirja, mida muutsite ja miks.
-
-## 4. tund
-
-**Persoona ja stsenaarium.** Kogutud andmed aitavad teil paremini mõista, kellele hakkate lahendust looma ja millises olukorras ta seda vajab.
-
-1. Koostage küsitluse ja intervjuu põhjal [persoona](../mallid/persoona.md). Tooge välja, millised vajadused ilmnesid vastustest ja mida veel oletate.
-2. Kirjutage [stsenaarium](../mallid/stsenaarium.md). Kirjeldage, mis kasutajat praegu takistab ja kuidas ta sooviks, et sama olukord laheneks. Konkreetse lahenduse lisate teises sprindis.
-3. Lisage oma tööd või nende lingid Wiki lehtedele [„Persoona“](https://github.com/astridmp-mp/ryhmarada/wiki/persoona) ja [„Stsenaarium“](https://github.com/astridmp-mp/ryhmarada/wiki/stsenaarium).
-
-Vaadake rühmaga koostatud persoona ja stsenaarium üle ning uuendage Kanban-tahvlil ülesannete seisu.
-
-## Iseseisev töö sprindi lõpus
-
-Enne järgmise sprindi algust tehke järgmised tegevused.
+Pärast 2. tundi kuni 10 minutit küsimustele, pärast 4. tundi kuni 5 minutit laekumiste kontrollile. Enne 8. tundi jääb kuni 10 minutit kasutaja tagasisideks ja kuni 5 minutit partnerhindamiseks.
 
 **Tagasiside persoonale ja stsenaariumile.** Näidake oma persoonat ja stsenaariumi vähemalt ühele sihtrühma esindajale. Küsige, kas kirjeldatud kasutaja vajadused ja probleem tunduvad elulised ning kas midagi olulist on jäänud tähelepanuta.
 
@@ -108,3 +83,5 @@ Enne järgmise sprindi algust kontrollige, kas:
 - [ ] Kanban-tahvlil on kajastatud rühma ülesanded, vastutajad ja töö edenemine ning lisatud lingid tehtud töödele.
 - [ ] Iga rühmaliige on täitnud partnerhindamise.
 - [ ] Kõik sprindi käigus valminud tööd on projekti Wikis kättesaadavad.
+
+[Edasi: sprint 2](sprint-2.md)

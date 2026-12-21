@@ -1,6 +1,6 @@
 # Õpitulemused ja lõiming
 
-Digiloovtöö projekt on kavandatud **8. klassile** ning lõimib **informaatikat, matemaatikat ja eesti keelt**. Käesolevas dokumendis on kirjeldatud projekti õpitulemused, nende seosed põhikooli riikliku õppekavaga ning projektis arendatavad üldpädevused. Projekti õpitulemused on sõnastatud III kooliastme õpitulemuste põhjal, lähtudes projekti sisust ja õppetegevustest. Projekt toetab tabelites esitatud riikliku õppekava õpitulemuste saavutamist, kuid ei pruugi hõlmata nende kõiki komponente. Enne projekti läbiviimist seovad aineõpetajad need kooli ainekavadega.
+Digiloovtöö projekt on kavandatud **8. klassile** ning lõimib **informaatikat, matemaatikat ja eesti keelt**. Igas nimetatud aines kujuneb individuaalne hinne. Kunstiõpetus toetab lahenduse kujundamist; selle kohta antakse sõnalist tagasisidet. Käesolevas dokumendis on kirjeldatud projekti õpitulemused, nende seosed põhikooli riikliku õppekavaga ning projektis arendatavad üldpädevused. Projekti õpitulemused on sõnastatud III kooliastme õpitulemuste põhjal, lähtudes projekti sisust ja õppetegevustest. Projekt toetab tabelites esitatud riikliku õppekava õpitulemuste saavutamist, kuid ei pruugi hõlmata nende kõiki komponente. Enne projekti läbiviimist seovad aineõpetajad need kooli ainekavadega.
 
 ## Ainealased õpitulemused
 
@@ -31,6 +31,20 @@ Digiloovtöö projekt on kavandatud **8. klassile** ning lõimib **informaatikat
 | **E2** | Koostab küsitluse tulemuste põhjal oma sõnadega selge ja sisulise kokkuvõtte, põhjendab kirjalikult tehtud otsuseid ning viitab kasutatud allikatele. | **Suuline ja kirjalik suhtlus:**<br>3) teeb kuuldu ja loetu kohta nii suulise kui ka kirjaliku kokkuvõtte;<br>**Tekstiloome:**<br>1) leiab tekstiloomeks vajalikku teavet eri allikatest ja keskkondadest, valib kriitiliselt teabeallikaid ning osundab neid sobivas vormis;<br>6) seostab oma kirjutise ja esinemise sündmuse või toimingu eesmärgiga, vahendab kuuldud ja loetud tekste sobiva pikkuse ja täpsusega, viidates allikale; | **Sprint 2:** küsitluse tulemuste kirjalik kokkuvõtmine.<br>**Läbivalt:** tehtud otsuste kirjalik põhjendamine ja kasutatud allikatele viitamine. |
 | **E3** | Koostab ja esitab koostöös rühmakaaslastega selge, loogilise ülesehitusega ja eesmärgipärase liftikõne ning põhjendab tehtud valikuid ja vastab asjakohaselt küsimustele. | **Suuline ja kirjalik suhtlus:**<br>5) põhjendab ning avaldab viisakalt ja asjakohaselt arvamust ja seisukohta sündmuse, nähtuse või teksti kohta nii suuliselt kui ka kirjalikult;<br>**Tekstiloome:**<br>2) kirjutab ja valmistub esinemiseks etappide kaupa;<br>4) esineb suuliselt (tervitab, võtab sõna, koostab ning peab lühikese ettekande ja kõne); | **Sprint 4:** liftikõne koostamine, esinemise ettevalmistamine ja harjutamine.<br>**Kaitsmine:** digiloovtöö esitlemine, tehtud valikute põhjendamine ning küsimustele vastamine. |
 
+### Kunst: disain ja visuaalne suhtlus (toetav lõiming)
+
+**K1.** Õpilane pakub kujundusprobleemile erinevaid lahendusi, kasutab paigutust, kontrasti või kirja suurust tähelepanu suunamiseks ning põhjendab valikut kasutaja tegevuse põhjal.
+
+**Seos õppekavaga:** [PRÕK lisa 3 „Kunstiained“, kunst, III kooliaste, lk 9–10](https://www.riigiteataja.ee/aktilisa/1080/3202/3005/18m_pohi_lisa3.pdf#page=9). Projekti panus: eesmärgist lähtuv ideearendus ja disainiprotsess („Plaanimine ja ideede arendamine“ 1–2), kompositsiooni põhimõtete kasutamine („Loomine“ 2) ning alternatiivide ja valikute põhjendamine („Refleksioon, analüüs ja kriitika“ 4).
+
+| Tund | Õpilase tegevus | Mida õpetaja vaatab? |
+| --- | --- | --- |
+| 13 | Võrdleb ühe vaate kahte kavandit. | Kas kujunduses muutub tähelepanu suunav võte ja õpilane oskab selgitada selle eesmärki? |
+| 14 | Vaatleb kasutaja tegevust ning parandab paberprototüüpi. | Kas muudatuse põhjendus toetub vaatlusele? |
+| 20–21 | Võrdleb digitaalse prototüübi kaht versiooni. | Kas õpilane eristab seda, mida ta lootis saavutada, sellest, mida kasutaja päriselt tegi? |
+
+**Tõend:** [Wiki „Prototüüp“](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp). Õpetaja annab kujundusvaliku kohta ühe konkreetse tähelepaneku ja soovituse. Kunsti eest eraldi punkte ega neljandat hinnet ei lisata.
+
 ## Üldpädevuste arendamine
 *Alus: põhikooli riikliku õppekava § 4 lõige 4.*
 
@@ -53,7 +67,7 @@ Projekti keskmes on eluline probleem, mille uurimine ja lahendamine eeldab infor
 * **Sprint 3 – prototüübi loomine ja katsetamine.** Informaatikas loodud prototüüpi katsetatakse sihtrühma esindajatega. Eesti keele oskusi rakendatakse katsetulemuste kirjalikul kokkuvõtmisel ja parandusotsuste põhjendamisel.
 * **Sprint 4 ja kaitsmine – lahenduse täiustamine ja esitlemine.** Kasutajate tagasiside põhjal täiustatakse prototüüpi ning kontrollitakse paranduste toimimist korduskatsega. Parandatud prototüüp on aluseks eesti keeles koostatavale kasutusjuhendile, mida toimetatakse rühmakaaslaste tagasiside põhjal. Digiloovtöö esitlemisel ühendatakse informaatikaalased teadmised lahenduse toimimisest, matemaatilised põhjendused ning eesti keele alased väljendus- ja argumenteerimisoskused.
 
-Selline lõiming võimaldab õpilasel rakendada eri õppeainetes omandatud teadmisi ja oskusi ühise eesmärgi saavutamiseks ning mõista nende praktilist väärtust.
+**Näide lõimingu selgitamiseks.** Kooliürituse korraldajad kahtlustavad, et osalejad ei leia uut prooviaega. Õpilased sõnastavad neutraalse küsimuse (eesti keel) ning arvutavad, kui suur osa vastajatest on sellega kokku puutunud (matemaatika). Kui andmed muret kinnitavad, võrdlevad nad kaht võimalust, kuidas uut aega märgatavaks teha (kunst). Seejärel ehitavad nad klikitava teekonna ja jälgivad, kas inimene leiab õige aja üles (informaatika). Kui küsitluses ilmneb hoopis teine vajadus, lähtuvad õpilased sellest.
 
 ## Metoodilised lähtekohad
 
@@ -70,6 +84,7 @@ Projekti õppetegevuste kavandamisel on lähtutud järgmistest metoodilistest p�
 
 * Lust, M., Lorenz, B., Valdmets, M., Palts, T. ja Saadjärv, R. (s.a.). [Digiloovtöö](https://web.htk.tlu.ee/informaatika/digiloovtoo/front-matter/introduction/). Tallinna Ülikool.
 * Põhikooli riiklik õppekava, § 4 „Pädevused“.
-* Põhikooli riikliku õppekava lisa 1. Ainevaldkond „Keel ja kirjandus“.
-* Põhikooli riikliku õppekava lisa 5. Ainevaldkond „Matemaatika“.
-* Põhikooli riikliku õppekava lisa 10. Valikõppeaine „Informaatika“.
+* Põhikooli riikliku õppekava [lisa 1. Ainevaldkond „Keel ja kirjandus“](https://www.riigiteataja.ee/aktilisa/1080/3202/3005/18m_pohi_lisa1.pdf#page=9).
+* Põhikooli riikliku õppekava [lisa 3. Ainevaldkond „Kunstiained“](https://www.riigiteataja.ee/aktilisa/1080/3202/3005/18m_pohi_lisa3.pdf#page=9).
+* Põhikooli riikliku õppekava [lisa 5. Ainevaldkond „Matemaatika“](https://www.riigiteataja.ee/aktilisa/1231/2202/5006/VV2011_m1_lisa5_2025.pdf#page=8).
+* Põhikooli riikliku õppekava [lisa 10. Valikõppeaine „Informaatika“](https://www.riigiteataja.ee/aktilisa/1080/3202/3005/18m_pohi_lisa10.pdf#page=10).

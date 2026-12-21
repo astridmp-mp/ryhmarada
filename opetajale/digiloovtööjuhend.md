@@ -2,7 +2,7 @@
 
 ## Projekti ülevaade ja eesmärk
 
-Projekt on mõeldud **8. klassi õpilastele** ning lõimib **informaatikat, matemaatikat ja eesti keelt**. Õpilased töötavad rühmades, uurivad sihtrühma vajadusi, kavandavad ja katsetavad digitaalset lahendust ning põhjendavad oma otsuseid kogutud andmete ja tagasiside põhjal. Eesmärk on arendada nii ainealaseid teadmisi kui ka koostöö- ja projektijuhtimisoskusi.
+Projekt on mõeldud **8. klassi õpilastele** ning lõimib **informaatikat, matemaatikat ja eesti keelt**. Õpilased töötavad rühmades, uurivad sihtrühma vajadusi, kavandavad ja katsetavad digitaalset lahendust ning põhjendavad oma otsuseid kogutud andmete ja tagasiside põhjal. Rühmatöö on töövorm. Uurida saab ka huviringi, trenni või ürituse korraldamisega seotud tegevust. Valige koos õpilastega jõukohane teema, mille kasutajateni nad jõuavad. Kunstiõpetus toetab kujunduse kavandamist ja selle mõju uurimist.
 
 ## Metoodilised ja korralduslikud alused
 
@@ -15,21 +15,29 @@ Projekt järgib TLÜ e-õpikut [„Digiloovtöö“](https://web.htk.tlu.ee/info
 * **Informaatikaõpetaja** toetab digivahendite kasutamist, lahenduse kavandamist, prototüüpimist, katsetamist ja töö dokumenteerimist.
 * **Matemaatikaõpetaja** toetab küsitlusandmete korrastamist, statistilisi arvutusi, diagrammide valikut ja tulemuste tõlgendamist.
 * **Eesti keele õpetaja** toetab küsimuste sõnastamist, intervjuud, tekstide koostamist, argumenteerimist ja suulist esitlust.
+* **Kunstiõpetaja või projekti juhendaja** aitab 13.–14. tunnis võrrelda sama vaate kaht kavandit ning annab sõnalist tagasisidet selle kohta, kas kujundus juhib tähelepanu vajalikule teabele.
 
 Täpsemad õpitulemused: [opetajale/opitulemused-ja-loiming.md](opitulemused-ja-loiming.md)
 
 ## Projekti ajakava
 
-| Tunnid | Maht | Etapp / tegevus | Juhend |
-| :--- | :--- | :--- | :--- |
-| **1. tund** | 1 õppetund | Projekti tutvustus ja töö käivitamine | [juhendid/sissejuhatus.md](../juhendid/sissejuhatus.md) |
-| **2.–4. tund** | 3 õppetundi | **Sprint 1** – kasutaja ja küsitlus | [juhendid/sprint-1.md](../juhendid/sprint-1.md) |
-| **5.–7. tund** | 3 õppetundi | **Sprint 2** – andmete analüüs ja lahenduse kavandamine | [juhendid/sprint-2.md](../juhendid/sprint-2.md) |
-| **8.–10. tund** | 3 õppetundi | **Sprint 3** – klikitav prototüüp ja kasutajakatsetused | [juhendid/sprint-3.md](../juhendid/sprint-3.md) |
-| **11.–12. tund** | 2 õppetundi | **Sprint 4** – lahenduse täiustamine ja kaitsmiseks valmistumine | [juhendid/sprint-4.md](../juhendid/sprint-4.md) |
-| **Kaitsmispäev** | Eraldi päev | Rühmade esitlused ja tagasiside | — |
+**24 kontakttundi, igaüks 45 minutit** (kokku 18 tundi). Igal õpilasel on lisaks kuni 30 minutit iseseisvat tööd sprindi kohta, kokku kuni 120 minutit. **Kaitsmine toimub eraldi päeval** ja kestab koos küsimuste ning tagasisidega 8–10 minutit rühma kohta.
 
-[Projekti ajakava](../juhendid/ajakava-sprindid.md) näeb ette **12 kontakttundi**. Õppetunni pikkus lähtub kooli tunniplaanist. Igal õpilasel võib lisanduda kuni 30 minutit iseseisvat tööd sprindi kohta, kokku kuni 120 minutit. Pärast sissejuhatavat tundi koostatud küsitlusküsimused kuuluvad esimese sprindi iseseisva töö hulka. Kaitsmine toimub eraldi päeval. Aineõpetajad lepivad tundide jaotuse koolis kokku.
+| Etapp | Tunnid | Maht | Mida teete? |
+| --- | :---: | :---: | --- |
+| [Sissejuhatus](../juhendid/sissejuhatus.md) | 1–2 | 2 | Olukorra valik ja tööjaotus |
+| [Sprint 1](../juhendid/sprint-1.md) | 3–7 | 5 | Kasutaja ja küsitlus |
+| [Sprint 2](../juhendid/sprint-2.md) | 8–14 | 7 | Andmete analüüs ja lahenduse kavandamine |
+| [Sprint 3](../juhendid/sprint-3.md) | 15–19 | 5 | Klikitav prototüüp ja kasutajakatsetused |
+| [Sprint 4](../juhendid/sprint-4.md) | 20–24 | 5 | Lahenduse täiustamine ja kaitsmiseks valmistumine |
+
+[Tegevused tundide kaupa](../juhendid/ajakava-sprindid.md) · [Stardikomplekt](../juhendid/planeeritavad-issued.md)
+
+**Tunniplaani näide:** kahe õppetunniga nädalas kestab projekt 12 õppenädalat. Kavandage 4. tund nädala lõppu ning 5. tund järgmisesse nädalasse. Jätke 4. ja 5. tunni vahele küsitlusele vastamiseks 2–3 koolipäeva. Vastuste ootamine pole eraldi õppetund. Leppige enne iga sprinti kokku osalejad: kaks proovilugejat 4. tunniks, intervjueeritav 6. tunniks, tagasiside andja enne 8. tundi, kolm kasutajat 18. tunniks ja korduskatse tegija 21. tunniks. Kui klassikaaslased on korraga ise uurijad, kaasake paralleelklass või korraldage katsed eri aegadel.
+
+**Miks selline jaotus?** 8. tunnis loendavad õpilased vastused ja kontrollivad osakaale. 9. tunnis tehakse valemitega arvutused; 10. tunnis tuleb arvudest teha järeldus. Kui sagedustabelis on viga, saab selle parandada enne jooniste koostamist. 11.–14. tund seovad ühe järelduse kavandi ja selle katsetamisega.
+
+**Kui aega napib:** piirake lahendus ühe tegevuse, kolme vaate ja ühe parandusotsusega. Andke vajadusel tühi arvutustabel või näidake ühe lingi loomist. Jätke arvutused, kujundusvalik ja järeldused õpilastele. Kui vastuseid on vähem kui 15, aidake leida vastajaid või hinnake põhjendatud järeldust koos väikese valimi piirangu selgitusega, mitte vastuste arvu.
 
 ## Eelteadmised ja jõukohasus
 
@@ -46,6 +54,8 @@ Keerukam tehniline lahendus ei ole omaette eesmärk. Töö mahtu ja tuge kohanda
 Enne projekti alustamist lepivad aineõpetajad kokku omavahelise vastutuse jaotuse. Alljärgnev ülesannete jaotus on soovituslik ning seda võib kohandada vastavalt õpetajate pädevustele ja kooli töökorraldusele.
 
 ### Õpetajate ühised tegevused
+
+- [ ] Varuvad 13.–14. tunniks paberi, pliiatsid ja võimaluse visandeid jäädvustada. Lepivad kokku, kes annab kujundusele tagasisidet.
 - [ ] Lepivad kokku projekti ajakava, vastutuse jaotuse ja hindamise korralduse.
 - [ ] Lepivad kokku küsitluste ja kasutajakatsetuste andmekaitse põhimõtted ning osalejate kaasamise korralduse.
 - [ ] Kavandavad 2–4-liikmeliste rühmade moodustamise, iseseisva töö võimalused ja kaitsmispäeva.
@@ -71,6 +81,8 @@ E-õpikus soovitatud Taiga asemel kasutatakse selles projektis **GitHubi**, kuna
 * **Wikis** dokumenteerivad õpilased projekti sisulised tulemused (lisatakse ka prototüübi ja andmefailide viited).
 * **GitHub Projectsis** jälgivad õpilased ülesandeid.
 
+Avalik näidistahvel ja Wiki on stardimaterjal. Tunnis määrake igale rühmale oma töökoht, et rühmad üksteise tööpõhju ega kaarte üle ei kirjutaks. Kui kasutatakse ühiskeskkonda, eristage rühmade lehed ja kaardid rühmatähisega. Kontrollige, et töökeskkonnas olevad lingid viiksid õige rühma töödeni.
+
 GitHub on projekti läbiviimist toetav töövahend, mille kasutamisel pakub õpetaja õpilastele vajadusel tuge.
 
 Õpetaja tutvustab koolis lubatud tehisaruvahendeid ja nende kasutamise kokkuleppeid. Tehisaru kasutamisel lähtutakse õpilastele mõeldud [tehisaru kasutamise juhendist](../juhendid/ai-reeglid.md).
@@ -81,7 +93,7 @@ GitHub on projekti läbiviimist toetav töövahend, mille kasutamisel pakub õpe
 
 Õpilaste ülesanded ja vastutajad kajastuvad Kanban-tahvlil, mis annab õpetajale ülevaate rühmade töö edenemisest.
 
-Kanban-tahvlil on projekti alguses mõned esimese sprindi näidisülesanded. Õpilased täiendavad ülesannete loetelu projekti käigus, lähtudes sprindijuhenditest ja oma rühma vajadustest. Õpetaja otsustab, millal ja millisel määral õpilasi ülesannete kavandamisel toetada.
+Kanban-tahvlil on projekti alguses kolm esimese sprindi ülesannet. Õpilased täiendavad ülesannete loetelu projekti käigus, lähtudes sprindijuhenditest ja oma rühma vajadustest. Õpetaja otsustab, millal ja millisel määral õpilasi ülesannete kavandamisel toetada.
 
 Iga sprindi lõpus kontrollib kokkulepitud vastutav õpetaja sprindijuhendis nimetatud tulemuste valmimist. Esimese kolme sprindi järel lõpetavad õpilased enne järgmise sprindi algust individuaalsed tegevused ja partnerhindamise ning õpetaja teeb vastustest kokkuvõtte. Järgmise sprindi alguses koostab rühm ühise vahekokkuvõtte, arvestades õpetaja tagasisidet, pooleli jäänud ülesandeid ja koostööprobleeme.
 
@@ -93,7 +105,7 @@ Digiloovtöö käigus hinnatakse õpilaste teadmisi ja oskusi kõigis kolmes õp
 
 Õpetajad koguvad hindamiseks vajalikku infot kogu projekti jooksul, mitte ainult kaitsmisel.
 
-Sissejuhatavas tunnis seavad õpilased isiklikud õpieesmärgid, mille juurde pöördutakse tagasi pärast teist sprinti ja enne kaitsmist. Hindamisprotsessi osad on:
+2. tunnis seavad õpilased isiklikud õpieesmärgid, mille juurde pöördutakse tagasi pärast teist sprinti ja enne kaitsmist. Hindamisprotsessi osad on:
 * partnerhindamine esimese kolme sprindi järel,
 * teise sprindi lõpus toimuv individuaalne enesehindamine,
 * kaitsmiseelne individuaalne enesehindamine koos lõpurefleksiooniga.

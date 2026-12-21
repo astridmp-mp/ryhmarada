@@ -1,32 +1,56 @@
 # Sprint 3. Klikitav prototüüp ja kasutajakatsetused
 
+**15.–19. tund · 5 × 45 minutit** · [Ajakava](ajakava-sprindid.md) · [Hindamine](hindamine.md)
+
 Selles sprindis loote oma paberprototüübi põhjal klikitava prototüübi, katsetate seda sihtrühma esindajatega ning selgitate välja, mida saaks kasutaja jaoks paremini teha.
 
-## 8. tund
+Alates teisest sprindist valib ja [lisab kaardid](planeeritavad-issued.md) teie rühm ise. Hoidke kaardid ajakohased ning lisage neile valminud tööde lingid.
 
-**Eelmise sprindi vahekokkuvõte.** Koostage rühmaga eelmise sprindi [vahekokkuvõte](../mallid/vahekokkuvote.md) ja lisage see [Wikisse](https://github.com/astridmp-mp/ryhmarada/wiki/vahekokkuvotted). Analüüsige oma koostööd ja töökorraldust ning leppige saadud kogemuste ja õpetaja tagasiside põhjal kokku, mida teete selles sprindis teisiti.
+## 15. tund. Kuidas paberilt ekraanile jõuda?
 
-**Sprindi töö planeerimine.** Vahetage rühmas rolle. Koostage kolmanda sprindi ülesanded ja lisage need [Kanban-tahvlile](https://github.com/users/astridmp-mp/projects/1/views/6). Märkige igale kaardile sildid **opilasprojekt** ja **Sprint 3**, vastutaja ning tähtaeg. Uuendage töö käigus ülesannete seisu ja lisage kaartidele lingid tehtud töödele.
+**Tulemus:** Ühine kujundus ja esimene toimiv üleminek.
 
-**Klikitav prototüüp.** Looge valitud vahendis 3–5 omavahel seotud vaatega klikitav prototüüp. Lähtuge paberprototüübist, selle katsetamisel saadud tagasisidest, kasutuslugudest ja tegevusskeemist. Kasutaja peab saama ühe tegevuse algusest lõpuni läbi teha ja vajaduse korral tagasi liikuda. Te ei pea programmeerima päriselt toimivat rakendust.
+1. **15 min** · Võtke [eelmise sprindi töö](../mallid/vahekokkuvote.md) ja õpetaja tagasiside põhjal kokku: mida jätkate ja mida muudate? Salvestage [vahekokkuvõte](https://github.com/astridmp-mp/ryhmarada/wiki/vahekokkuvotted). Vahetage rolle. Lisage [Kanban-tahvlil](https://github.com/users/astridmp-mp/projects/1/views/6) oma ülesanded, vastutajad ja tähtajad. Kasutage silte `opilasprojekt` ja `Sprint 3`.
+2. **10 min** · Avage valitud vahend. Proovige üht vaadet dubleerida ja lisada link järgmisele vaatele. Kui jääte hätta, paluge õpetajal seda näidata.
+3. **15 min** · Tehke paberil katsetatud kavandi järgi kaks lihtsat vaadet. Leppige kokku nuppude asukohad, kirjastiil ja tähised. Kasutage väljamõeldud andmeid.
+4. **5 min** · Näidake kaaslasele üht toimivat üleminekut. Jagage ülejäänud töö nii, et igaüks teeks prototüübis midagi ise.
 
-Leppige rühmaga kokku prototüübi ühine kujundus ja tööjaotus nii, et kõik saaksid selle loomisel osaleda. Kasutage väljamõeldud andmeid. Kasutage ainult materjale, mille kasutamiseks teil on õigus, ning märkige kasutatud piltide, tekstide ja muude materjalide allikad.
+## 16. tund. Kas kogu teekonna saab läbi klõpsata?
 
-## 9. tund
+**Tulemus:** Esimene terviklik digiprototüüp: 3–5 seotud vaadet.
 
-**Prototüübi kontrollimine.** Proovige ise prototüübi abil kavandatud tegevus algusest lõpuni läbi teha. Kontrollige, kas lingid töötavad, kasutuslugude vastuvõtukriteeriumid on täidetud ning prototüüp vastab tegevusskeemile, sealhulgas olukorrale, kus midagi on puudu või ei õnnestu. Vajaduse korral parandage prototüüpi. Säilitage enne kasutajakatsetusi prototüübi esimene versioon ja lisage selle link [prototüübi lehele](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp).
+1. **5 min** · Võtke ette skeem ja kolm kasutuslugu. Millised vaated ja lingid on veel puudu?
+2. **25 min** · Looge puuduvad vaated ja siduge need. Kasutaja peab saama ühe tegevuse lõpuni teha, vajaduse korral tagasi liikuda ja eksimusest taastuda. Toimivat andmebaasi ega rakendust programmeerima ei pea.
+3. **10 min** · Tehke rühmas proovi. Kontrollige kordamööda lugude täitumist, ka siis, kui midagi on puudu. Parandage katkised lingid.
+4. **5 min** · Lisage link [prototüübi lehele](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp). Kasutage ainult lubatud materjale ning märkige kasutatud tekstide ja piltide allikad.
 
-**Katsetamise kava.** Koostage [katsetamise juhendi](testimine.md) põhjal kava. Kasutage [kasutajakatse malli](../mallid/kasutajakatse.md).
+## 17. tund. Kuidas katsetada ilma vastust ette ütlemata?
 
-**Katse proovimine.** Proovige koostatud katsetamise kava teise rühmaga läbi ning vajaduse korral täiendage seda enne sihtrühma esindajatega katsetamist.
+**Tulemus:** Läbi proovitud katseplaan ja talletatud versioon v1.
 
-## 10. tund
+1. **12 min** · Valige [katsetamise juhendi](testimine.md) ja [malli](../mallid/kasutajakatse.md) abil üks lühike kasutusteekond. Sõnastage ülesanded eesmärgina, nuppude nimesid ette ütlemata.
+2. **10 min** · Leppige kokku, kuidas eristate iseseisvalt õnnestunud, abiga tehtud ja pooleli jäänud tegevust. Määrake läbiviija ja märkmete tegija.
+3. **13 min** · Proovige kava teise rühma liikmega. Kas sõnastus on üheselt mõistetav? Kas katse mahub kümne minuti sisse? Proovikatset põhitulemustesse ei loeta.
+4. **10 min** · Parandage kava, kontrollige jagamisõigusi ning säilitage muutumatu esimene versioon v1. Lisage v1 link [prototüübi lehele](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp) ja katseplaan [kasutajakatsetuste lehele](https://github.com/astridmp-mp/ryhmarada/wiki/kasutajakatsetused). Kinnitage kolm kokkulepitud aega.
 
-**Kasutajakatsetused.** Katsetage prototüübi sama versiooni vähemalt kolme sihtrühma esindajaga. Lähtuge koostatud kavast ja [katsetamise juhendist](testimine.md). Pange katsetuste tulemused kirja samasse dokumenti, milles koostasite kasutajakatsete kava.
+## 18. tund. Kuidas kolm kasutajat meie lahendust kasutavad?
 
-**Parandusotsus.** Võrrelge kasutajakatsetuste tähelepanekuid ja mõelge, millised muudatused aitaksid kasutajal soovitud tegevust paremini teha. Valige vähemalt üks parandus ning põhjendage valikut katsetulemuste põhjal. Lisage parandusotsus koos põhjendusega samasse dokumenti ning veenduge, et kasutajakatsete dokumentatsioon on [projekti Wikis](https://github.com/astridmp-mp/ryhmarada/wiki/kasutajakatsetused) kättesaadav. Parandused ja korduskatse teete neljandas sprindis.
+**Tulemus:** Kolme osaleja võrreldavad tähelepanekud.
 
-## Iseseisev töö sprindi lõpus
+1. **5 min** · Avage v1 ja oma katseplaan. Kasutage osalejate nimesid asendavaid koode. Selgitage, et katsetate lahendust ja osalemine on vabatahtlik.
+2. **30 min** · Tehke vähemalt kolme sihtrühma esindajaga eraldi katsed, igaühele kuni kümme minutit. Kasutage sama versiooni, samu ülesandeid ja samu tingimusi. Vahetage rühmas rolle. Ärge katsete vahel prototüüpi muutke.
+3. **10 min** · Kontrollige koos märkmeid. Pange iga ülesande kohta kirja tulemus ja konkreetne vaatlus. Lisage nimedeta protokoll [kasutajakatsetuste lehele](https://github.com/astridmp-mp/ryhmarada/wiki/kasutajakatsetused). Hoidke tähelepanek ja selle võimalik põhjus eraldi.
+
+## 19. tund. Millist muudatust tasub esimesena proovida?
+
+**Tulemus:** Vaatlusel põhinev parandusotsus ja korduskatse tunnus.
+
+1. **12 min** · Võrrelge tulemusi. Kus mitu kasutajat kõhklesid? Kas mõni üksik raskus takistas tegevuse lõpetamist?
+2. **13 min** · Valige üks parandamist vajav koht. Kui kõik said hakkama, otsige vaatlustest võimalus teha mõni samm selgemaks. Ärge mõelge raskust välja.
+3. **15 min** · Kirjutage [kasutajakatsetuste lehele](https://github.com/astridmp-mp/ryhmarada/wiki/kasutajakatsetused): „Märkasime … . Muudame … . Saame aru, et sellest oli abi, kui … .“ Viidake konkreetsele katsemärkmele.
+4. **5 min** · Kontrollige, et v1 ja katseprotokolli saab avada. Uuendage kaarte ja leppige kokku korduskatse 21. tunniks.
+
+## Iseseisev töö · kuni 30 minutit õpilase kohta
 
 Täitke individuaalselt partnerhindamine, lähtudes [hindamisjuhendist](hindamine.md). Partnerhindamise vastuseid näeb ainult õpetaja.
 
@@ -48,3 +72,5 @@ Enne järgmise sprindi algust kontrollige, kas:
 - [ ] Vähemalt üks parandusotsus on tehtud ja katsetulemuste põhjal põhjendatud.
 - [ ] Kanban-tahvlil on kajastatud rühma ülesanded, vastutajad ja töö edenemine ning lisatud lingid tehtud töödele.
 - [ ] Iga rühmaliige on täitnud partnerhindamise.
+
+[Edasi: sprint 4](sprint-4.md)

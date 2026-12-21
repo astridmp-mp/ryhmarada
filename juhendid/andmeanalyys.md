@@ -2,6 +2,8 @@
 
 Küsitluse vastused aitavad teil mõista sihtrühma kogemusi ja vajadusi. Andmeid korrastades, arvutades ja diagramme koostades saate teha põhjendatud järeldusi ning otsustada, millist lahendust kavandada.
 
+> Juhendis on rühmatöö näidisandmed. Kasutage oma projektis enda kogutud vastuseid, ka siis, kui teema on hoopis huviring või üritus. Sõnastage järeldused uuritud inimeste kohta.
+
 ## Andmete korrastamine
 
 Laadige vastused tabelarvutusprogrammi ja säilitage algandmed muutmata. Korrastage andmed eraldi töölehel. Iga rida tähistab üht vastajat ja iga veerg üht küsimust.

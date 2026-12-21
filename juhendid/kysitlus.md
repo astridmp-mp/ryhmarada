@@ -2,6 +2,8 @@
 
 Küsitluse abil saate teada, millised on teie sihtrühma kogemused, arvamused ja vajadused. Kogutud vastused aitavad teil kontrollida oma esialgseid oletusi, valitud probleemi paremini mõista ning otsustada, millist lahendust kavandada.
 
+> Allpool on näited rühmatöö kohta. Valige enda teemaga sobivad küsimused. Näiteks huviringi puhul võib mõõta, mitu minutit kulus osalejal viimati algusaja leidmiseks. Sõnastage oma küsimused ise.
+
 ## Mitu ja milliseid küsimusi?
 
 Enne küsimuste koostamist mõelge, mida te juba oma sihtrühma kohta arvate ja mida soovite küsitlusega välja selgitada.
