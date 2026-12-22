@@ -9,13 +9,17 @@ Valige üks tuttav olukord koolist, huviringist, trennist või ürituse korralda
 
 **[Ajakava](https://github.com/astridmp-mp/ryhmarada/blob/main/juhendid/ajakava-sprindid.md):** 24 × 45 minutit. Sissejuhatus (1–2), kasutaja ja küsitlus (3–7), analüüs ja kavand (8–14), prototüüp ja katsetamine (15–19), täiustamine ja kaitsmiseks valmistumine (20–24). Iseseisev töö kuni 30 minutit sprindi kohta. Kaitsmine toimub eraldi päeval.
 
+**Tunnid 12–14 toimuvad ilma arvutita.** Kavandage teekond, kujundage vaated ning valmistage papist ja tekstiilist mudel. [Prinditavad töölehed](https://github.com/astridmp-mp/ryhmarada/blob/main/mallid/Paberprototyyp.pdf). Lisage 15. tunnis fotod ja selgitus [prototüübi lehele](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp).
+
 **Mida igaüks õpib ja näitab?**
 
 - **Informaatika:** kavandate, loote ja katsetate lahendust; selgitate üht parandust.
 - **Matemaatika:** arvutate, kontrollite tulemusi ja põhjendate üht otsust küsitlusandmetega.
 - **Eesti keel:** sõnastate küsimusi, toimetate juhendit ning kaitsete oma valikuid suuliselt.
+- **Kunst – visuaalne disain:** kavandate sama vaate kahel viisil. Uurite, kuidas paigutus, kirja suurus ja kontrast mõjutavad seda, mida kasutaja märkab. Põhjendate oma valikut kaaslase tähelepaneku abil.
+- **Käsitöö ja kodundus:** valite materjalid ja valmistate papist ning tekstiilist mudeli, mille vaateid saab vahetada. Proovite kinnitust, parandate seda vajaduse korral ja selgitate, miks valitud lahendus töötab.
 
-Nendes kolmes aines saate individuaalse hinde. Kahe kujundusvariandi võrdluse kohta saate kunstis sõnalist tagasisidet. [Õpitulemused ja lõiming](https://github.com/astridmp-mp/ryhmarada/blob/main/opetajale/opitulemused-ja-loiming.md) · [Näidispersoona: Mia](https://github.com/astridmp-mp/ryhmarada/blob/main/mallid/persoona.md) · [Näidisstsenaarium: kooliüritus](https://github.com/astridmp-mp/ryhmarada/blob/main/mallid/stsenaarium.md)
+**Igaüks saab viis eraldi hinnet:** informaatikas, matemaatikas, eesti keeles, kunstis ning käsitöös ja kodunduses. Igas aines näitate, mida te ise oskate ja milliseid otsuseid tegite. [Viie aine õpitulemused ja lõiming](https://github.com/astridmp-mp/ryhmarada/blob/main/opetajale/opitulemused-ja-loiming.md) · [Hindamine ja kaitsmine](https://github.com/astridmp-mp/ryhmarada/blob/main/juhendid/hindamine.md) · [Näidispersoona: Mia](https://github.com/astridmp-mp/ryhmarada/blob/main/mallid/persoona.md) · [Näidisstsenaarium: kooliüritus](https://github.com/astridmp-mp/ryhmarada/blob/main/mallid/stsenaarium.md)
 
 ## Projekti lühikirjeldus
 

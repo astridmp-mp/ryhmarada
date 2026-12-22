@@ -2,9 +2,13 @@
 
 ## Hindamise alused
 
+[Prindi tühi hindamisleht ühe õpilase kohta](Hindamisleht.pdf) · [Viie aine lõimingutabel](opitulemused-ja-loiming.md)
+
+Võtke iga õpilase jaoks üks leht. Märkige töö käigus lühidalt, millist oskust ja mille põhjal nägite. Kui oskus on veel näitamata, jätke lahter esialgu tühjaks ja andke õpilasele võimalus oskust näidata. Täidetud lehte hoidke kooli privaatses keskkonnas. GitHubi jääb ainult tühi vorm.
+
 Digiloovtöö hindamisel lähtutakse Tallinna Ülikooli e-õpikus „Digiloovtöö“ kirjeldatud hindamisraamistikust, projekti õpitulemustest ning õpilastele eelnevalt teada antud hindamiskriteeriumidest.
 
-Projektis hinnatakse **informaatika, matemaatika ja eesti keele** õpitulemuste saavutamist. Igas õppeaines on neli hindamiskriteeriumi ning iga õpilane saab projekti lõpus **kolm individuaalset ainehinnet**.
+Iga õpilane saab **viis individuaalset ainehinnet**: informaatikas, matemaatikas, eesti keeles, kunstis ning käsitöös ja kodunduses. Iga aine õpetaja hindab oma aine õpitulemusi nelja kriteeriumi järgi. Ühe kriteeriumi eest saab 0–3 punkti, seega ühes aines kuni 12 punkti. Eri ainete punkte ei liideta.
 
 Hindamine toimub kogu projekti vältel, mitte üksnes valminud digilahenduse ja kaitsmise põhjal. Hindamisel arvestatakse nii rühma ühiseid töötulemusi kui ka iga õpilase individuaalselt omandatud teadmisi ja oskusi.
 
@@ -21,7 +25,7 @@ TLÜ e-õpiku peatükis [„Digiloovtöö hindamise raamistik“](https://web.ht
 
 | Raamistiku mõõdik | Rakendamine projektis | Hindamine ja tagasiside |
 | :--- | :--- | :--- |
-| **Ainekavast tulenevad õpitulemused** | Informaatika, matemaatika ja eesti keele projekti õpitulemused (I1–I3, M1–M3 ja E1–E3). | Igas aines neli kriteeriumi, 0–3 punkti kriteeriumi kohta. Kolm individuaalset ainehinnet. |
+| **Ainekavast tulenevad õpitulemused** | Informaatika I1–I3, matemaatika M1–M3, eesti keel E1–E3, kunst K1–K3 ning käsitöö ja kodundus KT1–KT3. | Igal ainel on oma neli kriteeriumi. Iga kriteeriumi eest antakse 0–3 punkti. |
 | **Üldpädevused** | Projekti käigus arendatavad üldpädevused, mis on kirjeldatud dokumendis [„Õpitulemused ja lõiming“](opitulemused-ja-loiming.md). | Õpetaja kirjeldav tagasiside, mida toetavad enesehindamine ja partnerhindamine. Ainehinde punktisummat ei mõjuta. |
 | **Informaatikateadmised ja -oskused** | Kasutajakeskne kavandamine, prototüüpimine, katsetamine ja dokumenteerimine. | Informaatika nelja hindamiskriteeriumi alusel kogutud individuaalne hindamisinfo ning informaatika hinne. |
 | **Konkreetse loovtöö õpitulemused** | Rühma projekti alguses sõnastatud eesmärk ning iga õpilase 1–2 isiklikku õpieesmärki. | Rühma lahendust hinnatakse asjakohaste ainealaste kriteeriumide alusel. Isiklike õpieesmärkide saavutamist käsitletakse enesehindamisel ja kirjeldavas tagasisides. |
@@ -57,6 +61,24 @@ Allolevates tabelites on hindamiskriteeriumid seotud projekti õpitulemuste, hin
 | **3.** Oma sõnadega kirjutatud kokkuvõte küsitluse tulemustest, otsuste põhjendused ja viited kasutatud allikatele. | E2 | Oma sõnadega kirjutatud kokkuvõte küsitluse tulemustest, kirjalikud otsuste põhjendused ja allikaviited. | Sprint 2, läbivalt |
 | **4.** Selge ja arusaadav eneseväljendus liftikõnes ning oskus vastata küsimustele ja oma otsuseid põhjendada. | E3 | Õpilase individuaalne osa liftikõnes ning vastused kaitsmisel esitatud küsimustele. | Kaitsmine |
 
+### Kunst
+
+| Hindamiskriteerium õpilase sõnastuses | Projekti õpitulemus | Tõend | Hindamise aeg |
+| --- | :---: | --- | --- |
+| **1.** Teen samast vaatest kaks eri kujundusega visandit. Sisu jätan samaks. | K1 | Visandid A ja B. Selgitan, mis pidi kasutajale esimesena silma jääma. | 13. tund |
+| **2.** Suunan valitud paigutuse, suuruse või kontrastiga tähelepanu olulisele teabele. | K2 | Näitan, milline kujundusvõte aitab kasutajal olulist muust eristada. | 13. tund |
+| **3.** Kasutan eri vaadetes loetavaid, ühtseid ja arusaadavaid tähiseid. | K2 | Rühma vaatekaardid. Näitan, kuidas saab edasi ja tagasi liikuda ka värvi eristamata. | 13.–14. tund |
+| **4.** Põhjendan, mida kaaslase tähelepaneku põhjal muutsin või alles jätsin. | K3 | Tööleht 2 ning paberil ja ekraanil tehtud lahenduste võrdlus. | 13.–16. tund ja kaitsmine |
+
+### Käsitöö ja kodundus
+
+| Hindamiskriteerium õpilase sõnastuses | Projekti õpitulemus | Tõend | Hindamise aeg |
+| --- | :---: | --- | --- |
+| **1.** Võrdlen materjale või kinnitusviise ja kavandan tööjärjekorra. | KT1 | Selgitan, mille poolest sobib minu valik kaardi hoidmiseks ja vahetamiseks. | 14. tund |
+| **2.** Mõõdan ja lõikan materjali säästlikult ning kasutan töövahendeid ohutult. | KT2 | Õpetaja jälgib minu töövõtteid. Näitan enda tehtud detaili. | 14. tund |
+| **3.** Ühendan tekstiili ja papi ning viimistlen kinnituse nii, et kaart püsib, on loetav ja vahetatav. | KT2 | Minu kinnitusproov ning rühma valmis mudel. Näitan, kuidas detail toimib. | 14. tund |
+| **4.** Kontrollin kinnitust, selgitan katse tulemust ning proovin lahendust uuesti. | KT3 | Kolm kaardivahetust, tähelepanek ja kordusproov. Põhjendan parandust või kinnituse säilitamist. | 14.–15. tund |
+
 ## Hindamiskriteeriumide punktiskaala
 
 Iga hindamiskriteeriumi eest antakse **0–3 punkti**, lähtudes töö vastavusest hindamiskriteeriumile ning õpilase oskusest oma tööd selgitada ja põhjendada.
@@ -71,11 +93,18 @@ Iga hindamiskriteeriumi eest antakse **0–3 punkti**, lähtudes töö vastavuse
 > Õpetajaga kokku lepitud abivahendite või õpitoe kasutamine ei vähenda õpilase punktisummat.  
 > Kui mõni töö on puudu või õpilane ei ole saanud oma teadmisi ja oskusi projekti käigus piisavalt näidata, antakse talle enne lõpphinde kujunemist täiendav võimalus töö tegemiseks või vastavate teadmiste ja oskuste näitamiseks.
 
-## Toetav lõiming kunstiga
+## Kuidas eristada viie aine oskusi ühe töö põhjal?
 
-13.–14. tunnis vaadake koos õpilasega sama ekraanivaate kaht visandit. Paluge näidata, kuidas paigutus, kirja suurus või kontrast suunab vaataja pilku ja mida õpilane vaatluse järel muutis. Küsige 20.–21. tunnis, kuidas muudatuse mõju kontrolliti. [K1](opitulemused-ja-loiming.md) kohta andke sõnalist tagasisidet. Ärge lisage selle eest ainehinnetesse punkte.
+- **Matemaatika:** kuidas saadi küsitluse vastustest diagrammil näidatud osakaal? Paluge õpilasel üht arvutust kontrollida ja selgitada, mida vastustest järeldada ei saa.
+- **Eesti keel:** paluge õpilasel näidata oma küsimuse või juhendilõigu algset ja parandatud sõnastust ning öelda, kuidas see lugejat aitab.
 
-Näiteks: „Teises variandis on uus kellaaeg paremini märgatav. Kuidas saaksid kontrollida, kas kasutaja eristab seda vanast ajast ka siis, kui ta värvierinevust ei näe?“
+- **Kunst:** mida kasutaja esimesena märkas ja kuidas mõjutas seda kujundus? Vaadake kummagi kavandi kompositsiooni ja õpilase põhjendust. Ärge hinnake joonistamisannet.
+- **Käsitöö ja kodundus:** kas õpilase tehtud kinnitus talub kaardivahetust ja jätab teksti nähtavale? Jälgige ohutut tegemist kohapeal. Foto ei näita üksi töövõtet.
+- **Informaatika:** kas õpilane suudab näidata, kuidas valiku järel avaneb õige vaade ja kuidas saab vea korral tagasi?
+
+**Näide tagasisidest:** „Uus kellaaeg paistab hästi välja, kuid kangariba varjab kuupäeva. Kuidas saaksid kinnituse asukohta muuta?“ Kujunduse ja kinnituse eest tehakse eraldi tähelepanekud. Digilahenduse toimimist kontrollitakse ekraanil.
+
+[Prinditavad töölehed](../mallid/Paberprototyyp.pdf). Iga õpilase kohta säilitage vähemalt üks tema enda visandipaar ja tähelepanek tema töövõtte kohta. Kui rühm valib teise liikme idee, hinnake ka kõrvale jäänud kavandit või kinnitusproovi selle autori töö põhjal.
 
 ## Individuaalne hindamine rühmatöös
 
@@ -90,7 +119,7 @@ Individuaalse hindamisinfo kogumiseks saab õpetaja kasutada:
 
 Ülesannete arv ja muudatuste ajalugu aitavad õpilase panust tuvastada, kuid ei ole iseseisvad hindamiskriteeriumid.
 
-Õpetaja jälgib, et ülesannete ja rollide jagamine rühmas ei piiraks ühegi õpilase võimalust omandada ja näidata kõigis kolmes õppeaines hinnatavaid teadmisi ja oskusi.
+Õpetaja jälgib, et ülesannete ja rollide jagamine rühmas ei piiraks ühegi õpilase võimalust omandada ja näidata kõigis viies õppeaines hinnatavaid teadmisi ja oskusi.
 
 Näiteks küsige igalt õpilaselt 9.–10. tunnis ühe valemi ja järelduse selgitust, 16.–21. tunnis ühe kasutajasammu ja paranduse põhjendust ning 22. tunnis näidet tema enda toimetatud lausest. Kuulake kaitsmisel igaühe kõneosa. Kasutage neid tõendeid olemasolevate kriteeriumide hindamisel, lisapunkte juurde ei teki.
 
@@ -125,9 +154,14 @@ Esimese kolme sprindi järel antud tagasisidet kasutavad õpilased järgmise spr
 
 Digiloovtöö kaitsmine on projekti jooksul toimunud hindamise viimane etapp. Kaitsmisel kogutud hindamisinfo täiendab sprintide jooksul kogutud infot õpilaste teadmiste ja oskuste kohta.
 
-Kaitsmisel hinnatakse eelkõige:
+Kaitsmisel kasutage olemasolevat kaht minutit prototüübi näitamiseks. Paluge näidata sama sammu mudelil ja digivaates. Jälgige eelkõige järgmist:
+
 * **Informaatikas:** õpilase oskust selgitada prototüübi toimimist ja põhjendada lahenduse kavandamisel ning täiustamisel tehtud valikuid.
 * **Eesti keeles:** õpilase suulise eneseväljenduse selgust ja arusaadavust ning oskust vastata küsimustele ja põhjendada tehtud otsuseid.
+
+* **Kunstis:** õpilase põhjendust, kuidas kujundus aitas inimesel valiku teha.
+
+Käsitöö ja kodunduse peamised tõendid kogutakse mudeli valmistamisel. Kui vaja, täpsustage kaitsmisel üht valikut. Valige küsimused selle järgi, millise õpilase kohta on veel tõendeid vaja.
 
 Matemaatika hindamiskriteeriumidega seotud teadmisi ja oskusi hinnatakse sprintide jooksul. Kaitsmisel ei korraldata eraldi arvutusülesandeid.
 
@@ -139,9 +173,7 @@ Kaitsmise korraldus ja liftikõne nõuded on kirjeldatud õpilaste materjalides:
 
 ## Lõpphinnete kujunemine
 
-Iga õpilane saab digiloovtöö eest **kolm eraldi ainehinnet**: informaatikas, matemaatikas ja eesti keeles.
-
-Igas õppeaines hinnatakse nelja hindamiskriteeriumi täitmist skaalal **0–3 punkti**. Maksimaalne punktisumma ühes õppeaines on **12 punkti**. Ainehinne kujuneb nelja hindamiskriteeriumi eest saadud punktide summa põhjal.
+Iga õpilane saab viis eraldi hinnet. Liitke ühe aine neli tulemust (igaüks 0–3 punkti) ja leidke tabelist hinne. Maksimum on **12 punkti aine kohta**. Sama rühma õpilaste hinded võivad erineda.
 
 | Punktid | Hinne |
 | :---: | :---: |

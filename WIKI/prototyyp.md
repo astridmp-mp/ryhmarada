@@ -1,16 +1,26 @@
 # Prototüüp
 
-## Tegevusskeem
+**12.–14. tund:** töötage [paberil](https://github.com/astridmp-mp/ryhmarada/blob/main/mallid/Paberprototyyp.pdf). **15. tund:** lisage siia rühma töö või link. Pildistage ainult tööd. Igaühe isiklik tööleht läheb õpetajale eraldi.
 
-Lisage oma rühma koostatud tegevusskeem või link sellele.
+## 12. tund. Kuidas kasutaja edasi liigub?
 
-## Sama vaate kaks kavandit
+Lisage tegevusskeem. Kust saab kasutaja tagasi või kuidas ta saab vea parandada? [Kasutuslood](https://github.com/astridmp-mp/ryhmarada/wiki/kasutuslood) ja [mõistete kaart](https://github.com/astridmp-mp/ryhmarada/wiki/moistete-kaart) lähevad oma lehtedele.
 
-Lisage visandid A ja B. Mille poolest paigutus, kirja suurus või kontrast erineb? Mida tahtsite esile tõsta ja mida kaaslane esimesena märkas? Millise variandi valisite või kuidas neid ühendasite? Põhjendage.
+## 13. tund. Visuaalne disain
 
-## Paberprototüüp
+Lisage üks visandipaar A ja B. Mis pidi kõigepealt silma jääma? Mida kaaslane märkas? Millist kujundusvõtet kasutasite ja miks?
 
-Lisage pildid 3–5 vaatest või link neile. Millise ülesande andsite? Kuidas teine inimene tegutses? Näidake üht tähelepanekut ja selle põhjal tehtud muudatust.
+## 14. tund. Käsitöö ja katsetamine
+
+Lisage pilt 3–5 vaatekaardist, papist alusest ja tekstiilist kinnitusest. Milliseid materjale või kinnitusviise võrdlesite? Millise kasuks otsustasite ja miks?
+
+- Kinnitus: mis juhtus kolme kaardivahetuse ajal?
+- Kasutaja: mis oli tema ülesanne ja mida ta päriselt tegi?
+- Parandus: mida muutsite ja mida näitas kordusproov?
+
+## 15. tund. Mudelist ekraanile
+
+Milline kasutaja valik vahetas kaarti? Mis juhtub nüüd samale kohale klõpsates? Milline disainiotsus jäi alles?
 
 ## Klikitava prototüübi esimene versioon
 

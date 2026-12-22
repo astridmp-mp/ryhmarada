@@ -8,14 +8,14 @@ Iga sprindi lõpus saate hindamisjuhendi abil kontrollida, kas vajalikud tööd 
 
 Projekti käigus hinnatakse teie teadmisi ja oskusi ning antakse tagasisidet teie õppimise ja koostöö kohta.
 
-- **Hindeline hindamine.** Igaüks teist saab kolm eraldi hinnet – informaatikas, matemaatikas ja eesti keeles. Hinnete kujunemisel arvestatakse nii rühma ühiseid töid kui ka igaühe teadmisi ja oskusi, mida näitate oma tehtud tööde ja selgitustega. Täpsemad hindamiskriteeriumid on välja toodud allpool.
+- **Igaüks saab viis eraldi hinnet:** informaatikas, matemaatikas, eesti keeles, kunstis ning käsitöös ja kodunduses. Igas aines näitate, mida te ise oskate ja milliseid otsuseid tegite.
 - **Kirjeldav tagasiside.** Saate tagasisidet oma koostööoskuse, töö planeerimise, suhtlemisoskuse, digivahendite kasutamise ja isiklike õpieesmärkide saavutamise kohta.
 
 ## Ainealane hindamine
 
 Kuigi töötate rühmas ühise eesmärgi nimel, võivad teie hinded olla erinevad. Hindamisel on oluline teie tehtud töö sisu ja kvaliteet ning oskus oma valikuid põhjendada, mitte tehtud ülesannete arv või kirjutatud teksti pikkus.
 
-Igas aines hinnatakse teie teadmisi ja oskusi nelja kriteeriumi alusel. Iga kriteeriumi eest on võimalik saada 0–3 punkti.
+Allolevas tabelis on iga aine kohta neli kriteeriumi. Rühmatöö põhjal näitab igaüks oma oskusi eraldi. Näiteks kui rühm valib lõpuks ühe liikme kujunduse, lähevad hindamisel arvesse ka teiste liikmete visandid ja valikute põhjendused.
 
 Allolevast tabelist näete, mida igas aines hinnatakse ning milliste tööde ja tegevuste kaudu saate oma teadmisi ja oskusi näidata.
 
@@ -33,10 +33,14 @@ Allolevast tabelist näete, mida igas aines hinnatakse ning milliste tööde ja 
 | | Õigekeelne, loogilise ülesehitusega ja kasutajale arusaadav kasutusjuhend, mis vastab teie loodud prototüübile. Olete juhendit tagasiside põhjal parandanud ning oskate selgitada, mida ja miks muutsite. | Kasutusjuhendi esimene ja parandatud versioon ning igaühe enda kirjutatud tekstilõigud. |
 | | Oma sõnadega kirjutatud kokkuvõte küsitluse tulemustest, otsuste põhjendused ja viited kasutatud allikatele. | Kokkuvõte, otsuste põhjendused ja allikaviited. |
 | | Selge ja arusaadav eneseväljendus liftikõnes ning oskus vastata küsimustele ja oma otsuseid põhjendada. | Teie osa liftikõnes ja vastused kaitsmisel esitatud küsimustele. |
-
-### Mille kohta saame kunstis tagasisidet?
-
-Näidake ühe vaate kahte kavandit. Selgitage, mida lootsite, et kasutaja esimesena märkab, mida ta märkas ja mida selle põhjal muutsite. Õpetaja annab sõnalist tagasisidet. See ei muuda kolme aine punktisummasid ega lisa neljandat hinnet.
+| **Kunst** | Teen samast vaatest kaks eri kujundusega visandit. Sisu jätan samaks. | Visandid A ja B. Selgitan, mis pidi kasutajale esimesena silma jääma. |
+|  | Suunan valitud paigutuse, suuruse või kontrastiga tähelepanu olulisele teabele. | Näitan, milline kujundusvõte aitab kasutajal olulist muust eristada. |
+|  | Kasutan eri vaadetes loetavaid, ühtseid ja arusaadavaid tähiseid. | Rühma vaatekaardid. Näitan, kuidas saab edasi ja tagasi liikuda ka värvi eristamata. |
+|  | Põhjendan, mida kaaslase tähelepaneku põhjal muutsin või alles jätsin. | Tööleht 2 ning paberil ja ekraanil tehtud lahenduste võrdlus. |
+| **Käsitöö ja kodundus** | Võrdlen materjale või kinnitusviise ja kavandan tööjärjekorra. | Selgitan, mille poolest sobib minu valik kaardi hoidmiseks ja vahetamiseks. |
+|  | Mõõdan ja lõikan materjali säästlikult ning kasutan töövahendeid ohutult. | Õpetaja jälgib minu töövõtteid. Näitan enda tehtud detaili. |
+|  | Ühendan tekstiili ja papi ning viimistlen kinnituse nii, et kaart püsib, on loetav ja vahetatav. | Minu kinnitusproov ning rühma valmis mudel. Näitan, kuidas detail toimib. |
+|  | Kontrollin kinnitust, selgitan katse tulemust ning proovin lahendust uuesti. | Kolm kaardivahetust, tähelepanek ja kordusproov. Põhjendan parandust või kinnituse säilitamist. |
 
 ## Kuidas kujuneb hinne?
 
@@ -48,7 +52,7 @@ Iga hindamiskriteeriumi eest saate 0–3 punkti:
 
 Kui kasutate õpetajaga kokku lepitud abivahendeid või õpituge, ei vähenda see teie punktisummat.
 
-Igas aines on võimalik saada kokku kuni 12 punkti. Hinne kujuneb saadud punktide summa põhjal.
+Liitke ühe aine neli tulemust. Ühes aines saate kuni **12 punkti**. Sama tabelit kasutatakse iga aine puhul eraldi. Näiteks 10 punkti matemaatikas annab hinde 4 ja 11 punkti kunstis hinde 5.
 
 | Punktid | Hinne |
 | :---: | :---: |
@@ -62,11 +66,13 @@ Kui mõni töö on puudu, saate selle enne lõpphinde saamist õpetajaga kokkule
 
 ## Kuidas näidata oma teadmisi ja oskusi?
 
-Kuigi töötate rühmas, peab igaüks teist saama projekti käigus harjutada ja näidata oma teadmisi ja oskusi kõigis kolmes õppeaines. Tehke oma panus rühmatöös nähtavaks ning olge valmis selgitama, mida, kuidas ja miks tegite.
+Kuigi töötate rühmas, peab igaüks teist saama projekti käigus harjutada ja näidata oma teadmisi ja oskusi kõigis viies õppeaines. Tehke oma panus rühmatöös nähtavaks ning olge valmis selgitama, mida, kuidas ja miks tegite.
 
 Õpetajad jälgivad teie õppimist kogu projekti vältel ning võivad paluda teil oma teadmisi ja oskusi näidata. Näiteks:
 - **Informaatikas:** näidata prototüübi toimimist ja põhjendada selle kavandamisel tehtud valikuid.
 - **Matemaatikas:** teha iseseisvalt arvutusi, kontrollida nende õigsust ja selgitada, mida saadud tulemused tähendavad.
+- **Kunstis:** võrrelda kahte visandit ning põhjendada üks kujundusvalik kasutaja tegevuse põhjal.
+- **Käsitöös ja kodunduses:** näidata oma töövõtet ning selgitada, kuidas kinnitust kontrollisite.
 - **Eesti keeles:** näidata enda kirjutatud või parandatud teksti ning põhjendada oma sõnastusvalikuid.
 
 Kui mõni teadmine või oskus on jäänud projekti käigus näitamata, lepite õpetajaga kokku täiendava võimaluse selle näitamiseks.
@@ -125,7 +131,7 @@ Projekti lõpus tutvustate oma valminud lahendust digiloovtöö kaitsmisel. Kait
 
 Kaitsmine koosneb kolmest osast:
 - **Liftikõne (kuni 3 minutit)** – lühike ja veenev ülevaade teie lahendatud probleemist ja loodud lahendusest.
-- **Prototüübi näitamine (kuni 2 minutit)** – näitate, kuidas kasutaja saab teie lahenduse abil soovitud tegevuse läbi teha.
+- **Prototüübi näitamine (kuni 2 minutit)** – näitate üht sammu paberil ja ekraanil. Selgitage, mida muutsid kasutaja tähelepanekud, ja näidake toimivat teekonda.
 - **Komisjoni küsimustele vastamine (3 minutit)** – selgitate ja põhjendate projekti käigus tehtud valikuid.
 
 Liftikõne ettevalmistamisel mõelge järgmistele küsimustele:

@@ -6,14 +6,14 @@ Selles sprindis loote oma paberprototüübi põhjal klikitava prototüübi, kats
 
 Alates teisest sprindist valib ja [lisab kaardid](planeeritavad-issued.md) teie rühm ise. Hoidke kaardid ajakohased ning lisage neile valminud tööde lingid.
 
-## 15. tund. Kuidas paberilt ekraanile jõuda?
+## 15. tund. Kuidas saab kaardi vahetamisest klõps?
 
-**Tulemus:** Ühine kujundus ja esimene toimiv üleminek.
+**Tulemus:** Paberil tehtud tööde lingid, uus tööjaotus ja esimene toimiv üleminek ekraanil.
 
-1. **15 min** · Võtke [eelmise sprindi töö](../mallid/vahekokkuvote.md) ja õpetaja tagasiside põhjal kokku: mida jätkate ja mida muudate? Salvestage [vahekokkuvõte](https://github.com/astridmp-mp/ryhmarada/wiki/vahekokkuvotted). Vahetage rolle. Lisage [Kanban-tahvlil](https://github.com/users/astridmp-mp/projects/1/views/6) oma ülesanded, vastutajad ja tähtajad. Kasutage silte `opilasprojekt` ja `Sprint 3`.
-2. **10 min** · Avage valitud vahend. Proovige üht vaadet dubleerida ja lisada link järgmisele vaatele. Kui jääte hätta, paluge õpetajal seda näidata.
-3. **15 min** · Tehke paberil katsetatud kavandi järgi kaks lihtsat vaadet. Leppige kokku nuppude asukohad, kirjastiil ja tähised. Kasutage väljamõeldud andmeid.
-4. **5 min** · Näidake kaaslasele üht toimivat üleminekut. Jagage ülejäänud töö nii, et igaüks teeks prototüübis midagi ise.
+1. **10 min** · Jagage töö: üks lisab fotod või lingid [kasutuslugude](https://github.com/astridmp-mp/ryhmarada/wiki/kasutuslood), [mõistete kaardi](https://github.com/astridmp-mp/ryhmarada/wiki/moistete-kaart) ja [prototüübi](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp) lehele. Teine koostab [vahekokkuvõtte](../mallid/vahekokkuvote.md). Kontrollige tulemust koos. Õpetajale mõeldud isiklikud töölehed jäävad privaatseks.
+2. **8 min** · Vahetage rolle ja lisage [tahvlile](https://github.com/users/astridmp-mp/projects/1/views/6) uue sprindi kaardid, vastutajad ja tähtajad. Kasutage silte `opilasprojekt` ja `Sprint 3`. Salvestage [vahekokkuvõte](https://github.com/astridmp-mp/ryhmarada/wiki/vahekokkuvotted).
+3. **22 min** · Avage varem valitud esitlusprogramm, Figma või muu sobiv vahend. Valige paberil katsetatud kaks vaadet. Tehke neist kaks slaidi või kuva ja siduge need ühe klõpsuga. Rakendage paberil leitud parandust.
+4. **5 min** · Laske kaaslasel näidata sama sammu esmalt mudelil ja siis ekraanil. Mis asendab paela või taskut ja kaardi vahetamist? Leppige kokku järgmise tunni tööjaotus.
 
 ## 16. tund. Kas kogu teekonna saab läbi klõpsata?
 

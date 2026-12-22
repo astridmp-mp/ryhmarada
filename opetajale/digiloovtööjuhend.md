@@ -2,20 +2,25 @@
 
 ## Projekti ülevaade ja eesmärk
 
-Projekt on mõeldud **8. klassi õpilastele** ning lõimib **informaatikat, matemaatikat ja eesti keelt**. Õpilased töötavad rühmades, uurivad sihtrühma vajadusi, kavandavad ja katsetavad digitaalset lahendust ning põhjendavad oma otsuseid kogutud andmete ja tagasiside põhjal. Rühmatöö on töövorm. Uurida saab ka huviringi, trenni või ürituse korraldamisega seotud tegevust. Valige koos õpilastega jõukohane teema, mille kasutajateni nad jõuavad. Kunstiõpetus toetab kujunduse kavandamist ja selle mõju uurimist.
+8. klassi õpilased uurivad ühte päriselu probleemi ja katsetavad lahendust enne paberil, siis ekraanil. Rühmatöö on töövorm. Teema võib pärineda koolist, huviringist, trennist või ürituse korraldamisest. Valige tegevus, mille kasutajateni õpilased jõuavad.
+
+Iga õpilane saab **viis individuaalset ainehinnet**: informaatikas, matemaatikas, eesti keeles, kunstis ning käsitöös ja kodunduses. Iga aine õpetaja hindab oma aine õpitulemusi nelja kriteeriumi järgi. Ühe kriteeriumi eest saab 0–3 punkti, seega ühes aines kuni 12 punkti. Eri ainete punkte ei liideta.
 
 ## Metoodilised ja korralduslikud alused
 
-Projekt järgib TLÜ e-õpikut [„Digiloovtöö“](https://web.htk.tlu.ee/informaatika/digiloovtoo/front-matter/introduction/) *(autorid M. Lust, B. Lorenz, M. Valdmets, T. Palts, R. Saadjärv)*. Õpetajaraamatust lähtuvad sprintide ülesehitus, kasutajakeskne kavandamine, persoonade ja stsenaariumide kasutamine ning hindamise üldpõhimõtted. Käesolevas projektis on neid kohandatud kolme õppeaine lõimimiseks.
+Projekt järgib TLÜ e-õpikut [„Digiloovtöö“](https://web.htk.tlu.ee/informaatika/digiloovtoo/front-matter/introduction/) *(autorid M. Lust, B. Lorenz, M. Valdmets, T. Palts, R. Saadjärv)*. Õpetajaraamatust lähtuvad sprintide ülesehitus, kasutajakeskne kavandamine, persoonade ja stsenaariumide kasutamine ning hindamise üldpõhimõtted. Käesolevas projektis on neid kohandatud viie õppeaine lõimimiseks.
 
 > **NB!** Enne digiloovtöö läbiviimist tuleb tutvuda koolis kehtiva loovtöö juhendiga ning vajadusel kohandada seda digiloovtöö eripäradest lähtudes. Erilist tähelepanu tuleks pöörata rühmatöö korraldusele, digitaalse tööprotsessi dokumenteerimisele, individuaalsele hindamisele ja töö kaitsmisele. Kui koolis on olemas eraldi digiloovtöö juhend, tuleb lähtuda sellest.
 
 ## Õppeainete lõiming ja õpetajate koostöö
 
+[Viie aine õpitulemused, tegevused ja hindamistõendid](opitulemused-ja-loiming.md) · [Hindamise alused](hindamisjuhend.md) · [Prinditav hindamisleht](Hindamisleht.pdf)
+
 * **Informaatikaõpetaja** toetab digivahendite kasutamist, lahenduse kavandamist, prototüüpimist, katsetamist ja töö dokumenteerimist.
 * **Matemaatikaõpetaja** toetab küsitlusandmete korrastamist, statistilisi arvutusi, diagrammide valikut ja tulemuste tõlgendamist.
 * **Eesti keele õpetaja** toetab küsimuste sõnastamist, intervjuud, tekstide koostamist, argumenteerimist ja suulist esitlust.
-* **Kunstiõpetaja või projekti juhendaja** aitab 13.–14. tunnis võrrelda sama vaate kaht kavandit ning annab sõnalist tagasisidet selle kohta, kas kujundus juhib tähelepanu vajalikule teabele.
+* **Kunstiõpetaja** juhendab visuaalset disaini. Palub õpilasel näidata kaht kavandit, selgitada pilgu liikumist ja põhjendada paigutuse, kontrasti või kirja suuruse valikut.
+* **Käsitöö ja kodunduse õpetaja** juhendab materjali valikut ja ohutuid töövõtteid. Vaatleb iga õpilase kinnitusproovi, töövõtteid, mudeli toimimist ja viimistlust.
 
 Täpsemad õpitulemused: [opetajale/opitulemused-ja-loiming.md](opitulemused-ja-loiming.md)
 
@@ -53,9 +58,11 @@ Keerukam tehniline lahendus ei ole omaette eesmärk. Töö mahtu ja tuge kohanda
 
 Enne projekti alustamist lepivad aineõpetajad kokku omavahelise vastutuse jaotuse. Alljärgnev ülesannete jaotus on soovituslik ning seda võib kohandada vastavalt õpetajate pädevustele ja kooli töökorraldusele.
 
+**Hindamise ettevalmistus.** Printige iga õpilase jaoks üks [tühi hindamisleht](Hindamisleht.pdf). Õpetaja jälgib töövõtteid juba tundides. Kui rühm valib ühe liikme kavandi, hinnatakse iga teise õpilase visandeid ja proovitud detaile tema enda töö põhjal. Kaitsmisel saab õpilane oma otsuseid täpsustada.
+
 ### Õpetajate ühised tegevused
 
-- [ ] Varuvad 13.–14. tunniks paberi, pliiatsid ja võimaluse visandeid jäädvustada. Lepivad kokku, kes annab kujundusele tagasisidet.
+- [ ] Lepivad kokku 12.–14. tunni ruumi, materjalid ja õpetajate tööjaotuse. Isiklike katsetuste ja oskuste kohta tehakse märkmeid juba tunnis.
 - [ ] Lepivad kokku projekti ajakava, vastutuse jaotuse ja hindamise korralduse.
 - [ ] Lepivad kokku küsitluste ja kasutajakatsetuste andmekaitse põhimõtted ning osalejate kaasamise korralduse.
 - [ ] Kavandavad 2–4-liikmeliste rühmade moodustamise, iseseisva töö võimalused ja kaitsmispäeva.
@@ -72,6 +79,15 @@ Enne projekti alustamist lepivad aineõpetajad kokku omavahelise vastutuse jaotu
 ### Eesti keele õpetaja
 - [ ] Kavandab õpilaste toetamise küsitluse koostamisel, intervjuu läbiviimisel, tekstide koostamisel ja suulise esitluse ettevalmistamisel.
 - [ ] Valmistab vajadusel ette täiendavad õppematerjalid.
+
+### Kunst ning käsitöö ja kodundus: kolm tundi ilma arvutita
+
+- [ ] **Enne 12. tundi** valige digivahend 15. tunniks ja kontrollige ligipääsu. Printige [töölehtede komplekt](../mallid/Paberprototyyp.pdf) ühepoolselt. Rühmale lehed 1 ja 3, igale õpilasele leht 2. Lehel 4 on neli väljalõigatavat kaarti; viienda vaate jaoks kasutage sama mõõduga paberijääki. Vajadusel printige ka [kasutusloo näide](../mallid/kasutuslood.md).
+- [ ] **Rühmale:** umbes A5 suurune taaskasutuspapp, joonlaud, pliiatsid, käärid, tekstiilijäägid (näiteks vilt ja pael), sobiv kahepoolne teip, niit või muu kinnituseks sobiv vahend. Eelistage juba tuttavaid võtteid. Kui kasutate nõela, näidake ohutut käsitsemist. Jätke valik õpilastele.
+- [ ] **12. tund:** õpilased kavandavad ühe teekonna. Hoidke lahendus kolme kuni viie vaate piires. Töölehed ja kaartide töökäsk asendavad neis tundides ekraanil oleva juhendi.
+- [ ] **13. tund:** näidake sama teadet kahes paigutuses. Küsige: „Kust pilk alustab? Mis kujundusvõte seda mõjutab?“ Igaüks teeb kaks visandit. Rühm valib sobivad võtted ja valmistab kaardid. Kujunduse hindamisel on tähtis selgus ja valiku põhjendus, mitte joonistamisosavus.
+- [ ] **14. tund:** demonstreerige ainult üht ühendusvõtet materjalijäägil. Igaüks teeb vähemalt ühe kinnitusproovi. Näiteks hoiavad kaarti papile kinnitatud paelast nurgad. Kontrollige eraldi, kas kaart püsib, ja kas inimene leiab õige koha. Kui aeg on piiratud, kasutage kolme vaadet ning ette lõigatud papist alust. Mõõtmise, kinnituse ja testimise teevad õpilased ise.
+- [ ] **15. tund:** rühm lisab tööde fotod või lingid Wikisse. Õpetaja näitab vajaduse korral kahel tühjal slaidil, kuidas kaardi vahetus asendada lingiga. Paberil proovimine ei asenda 18. tunni kolme digikatset ega 21. tunni korduskatset.
 
 ## Digivahendid ja töökeskkond
 
@@ -101,7 +117,7 @@ Iga sprindi lõpus kontrollib kokkulepitud vastutav õpetaja sprindijuhendis nim
 
 ## Hindamise korraldus
 
-Digiloovtöö käigus hinnatakse õpilaste teadmisi ja oskusi kõigis kolmes õppeaines. **Iga õpilane saab eraldi hinde informaatikas, matemaatikas ja eesti keeles.** Hindamisel arvestatakse nii rühma töö tulemusi kui ka iga õpilase individuaalset panust. Seetõttu võivad sama rühma liikmete hinded erineda.
+Hindamine on individuaalne. Viie aine tulemusi hinnatakse eraldi. Kunstis näitab õpilane kujunduse põhjendust, käsitöös oma töövõtet ja informaatikas seost kasutaja valiku ning digitaalse ülemineku vahel. Arvestage nii töö käigus kogutud tõendeid kui ka kaitsmisel antud selgitusi.
 
 Õpetajad koguvad hindamiseks vajalikku infot kogu projekti jooksul, mitte ainult kaitsmisel.
 

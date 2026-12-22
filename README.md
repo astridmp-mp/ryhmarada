@@ -12,25 +12,34 @@ Kui küsitlus näitab, et teie valitud probleem ei ole sihtrühmale oluline, aga
 
 Teie lahendus on prototüüp ehk mudel, mille abil saab idee läbi proovida. Selle välimuse, tekstid ja toimimise mõtlete välja ise. Programmeerima ei pea.
 
+## Enne digiversiooni proovige paberil
+
+Näiteks tahab esineja leida koolipeo uut prooviaega. Kas ta märkab kõigepealt uut kellaaega või jääb pilk vanale teatele? Üks teist mängib arvutit: kasutaja osutab paberil nupule ja teie vahetate papist alusel kaardi. Kui kasutaja satub valesse kohta, uurige, mis teda sinna suunas.
+
+**12.–14. tunnis töötate ilma arvutita.** Valige ise kujundus ja viis, kuidas vaated alusel püsivad. 15. tunnis teete katsetatud mudelist esimese digiversiooni.
+
+[Prinditavad töölehed](mallid/Paberprototyyp.pdf) · [Teise sprindi tööjuhend](juhendid/sprint-2.md) · [Näita tööd Wikis](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp)
+
 ## Mis lõpuks valmib?
 
 Töötate **2–4-liikmelistes rühmades**. Projekti lõpuks on teil valmis järgmised peamised tööd:
 
 - küsitlus, selle andmetabel ja diagrammid;
-- ühe olulise vaate kaks kujundusvarianti ja läbi proovitud paberprototüüp;
+- igaühe kaks kujundusvisandit ning rühma ühine, kasutajaga katsetatud paberprototüüp, millel on papist alus, tekstiilist kinnitus ja 3–5 vahetatavat vaadet;
 - klikitav prototüüp, milles on 3–5 omavahel seotud ekraanivaadet;
 - vähemalt kolme sihtrühma esindajaga (inimesega, kellele teie lahendus on mõeldud) tehtud kasutajakatsete tulemused, vähemalt üks tulemuste põhjal tehtud parandus ning korduskatse tulemused;
 - lühike kasutusjuhend;
 - liftikõne ehk lühike lahendust tutvustav esitlus.
 
-Iga rühmaliige saab eraldi hinde informaatikas, matemaatikas ja eesti keeles. Hindamisel arvestatakse nii rühma ühist tööd kui ka igaühe teadmisi, oskusi ja panust. Täpsemalt lugege [hindamisjuhendist](juhendid/hindamine.md).
+**Igaüks saab viis eraldi hinnet:** informaatikas, matemaatikas, eesti keeles, kunstis ning käsitöös ja kodunduses. Igas aines näitate, mida te ise oskate ja milliseid otsuseid tegite. [Hindamise alused ja kaitsmine](juhendid/hindamine.md).
 
 ## Mida te õpite?
 
 - **Informaatika:** õpite, kuidas leida kasutaja probleem, kavandada sellele lahendus samm-sammult, teha ja katsetada prototüüpi ning katse põhjal seda parandada.
 - **Matemaatika:** õpite, kuidas koguda ja korrastada küsitluse andmeid, leida sagedused, suhtelised sagedused, aritmeetiline keskmine, mediaan, mood, miinimum, maksimum ja ulatus, esitada tulemusi tabelite ja diagrammidena ning teha andmete põhjal järeldusi.
 - **Eesti keel:** õpite, kuidas sõnastada selgeid küsimusi, kirjutada arusaadav juhend, oma teksti toimetada ja lahendust liftikõnes veenvalt põhjendada.
-- **Kunst (toetav lõiming):** katsetate, kuidas paigutus, kirja suurus ja kontrast juhivad pilku. Võrdlete kaht visandit ning põhjendate kasutaja reaktsiooni põhjal, mida muudate. Selle kohta saate sõnalist tagasisidet.
+- **Kunst – visuaalne disain:** kavandate sama vaate kahel viisil. Uurite, kuidas paigutus, kirja suurus ja kontrast mõjutavad seda, mida kasutaja märkab. Põhjendate oma valikut kaaslase tähelepaneku abil.
+- **Käsitöö ja kodundus:** valite materjalid ja valmistate papist ning tekstiilist mudeli, mille vaateid saab vahetada. Proovite kinnitust, parandate seda vajaduse korral ja selgitate, miks valitud lahendus töötab.
 
 Lisaks harjutate rühmas koostööd: jagate rolle, lepite kokku ja annate üksteisele tagasisidet. Õpite oma tööd planeerima ja ennast hindama, kasutajaga suhtlema ning digivahendeid turvaliselt kasutama.
 
@@ -40,7 +49,7 @@ Lisaks harjutate rühmas koostööd: jagate rolle, lepite kokku ja annate ükste
 
 Töös kasutate neid vahendeid:
 
-- **Paber ja pliiatsid:** sama vaate kahe lahenduse visandamiseks ja katsetamiseks.
+- **Paber, pliiatsid, papp, kangajäägid või pael, käärid ja sobivad kinnitusvahendid:** käega kasutatava mudeli valmistamiseks.
 - **GitHub:** siit leiate juhendid ja oma rühma ülesannete tahvli ehk Kanban-tahvli ning siia salvestate oma töö.
 - **Veebipõhine küsitlusvahend:** küsitluse koostamiseks ja vastuste kogumiseks.
 - **Figma, esitlusprogramm või muu koolis lubatud programm:** prototüübi tegemiseks.
@@ -75,7 +84,7 @@ Lisaks leiate abi siit:
 ### Töömallid
 
 - **1. sprint:** [persoona ja näide](mallid/persoona.md) · [stsenaarium ja näide](mallid/stsenaarium.md)
-- **2. sprint:** [kasutuslood](mallid/kasutuslood.md)
+- **2. sprint:** [kasutuslood](mallid/kasutuslood.md) · [disain ja paberprototüüp](mallid/Paberprototyyp.pdf)
 - **3. ja 4. sprint:** [kasutajakatse ja korduskatse](mallid/kasutajakatse.md)
 - **Kokkuvõtted:** [rühma vahekokkuvõte](mallid/vahekokkuvote.md) · [isiklik enesehindamine](mallid/enesehindamine.md)
 
@@ -98,4 +107,5 @@ Projekt järgib TLÜ e-õpikut [„Digiloovtöö“](https://web.htk.tlu.ee/info
 ### Õpetaja materjalid (`opetajale/`)
 - [Digiloovtöö juhend õpetajale](opetajale/digiloovtööjuhend.md)
 - [Õpetaja hindamisjuhend](opetajale/hindamisjuhend.md)
-- [Õpitulemused ja lõiming](opetajale/opitulemused-ja-loiming.md)
+- [Viie aine õpitulemused, tegevused ja hindamistõendid](opetajale/opitulemused-ja-loiming.md)
+- [Individuaalne hindamisleht õpetajale (tühi PDF)](opetajale/Hindamisleht.pdf)

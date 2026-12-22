@@ -1,5 +1,7 @@
 # Enesehindamine
 
+Õpetajad hindavad viie aine oskusi eraldi. Siin kirjeldad oma arengut. Enesehindamist ei teisendata ainehinde punktideks.
+
 **Nimi:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    **Rühm:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Kasuta sama enesehindamise faili kogu projekti jooksul. Hinda oma teadmisi ja oskusi, mitte rühma ühist tulemust. Kirjuta pärast teist sprinti esimesse hindamisveergu sobiv tase ning jäta veel käsitlemata kriteeriumide lahtrid tühjaks. Enne kaitsmist täida teine hindamisveerg kõigi kriteeriumide kohta ja võrdle oma arengut varasema hinnanguga. Ära muuda varasemaid vastuseid.
@@ -43,7 +45,27 @@ Kasuta sama enesehindamise faili kogu projekti jooksul. Hinda oma teadmisi ja os
 | Oskan oma sõnadega kokku võtta küsitluse tulemused, põhjendada otsuseid ning viidata kasutatud allikatele. |  |  |
 | Oskan liftikõnes oma mõtteid selgelt ja arusaadavalt väljendada, küsimustele vastata ning oma otsuseid põhjendada. |  |  |
 
+## Kunst
+
+| **Hindamiskriteerium** | **Pärast 2. sprinti** | **Enne kaitsmist** |
+| --- | --- | --- |
+| Teen samast vaatest kaks eri kujundusega visandit. Sisu jätan samaks. |  |  |
+| Suunan valitud paigutuse, suuruse või kontrastiga tähelepanu olulisele teabele. |  |  |
+| Kasutan eri vaadetes loetavaid, ühtseid ja arusaadavaid tähiseid. |  |  |
+| Põhjendan, mida kaaslase tähelepaneku põhjal muutsin või alles jätsin. |  |  |
+
+## Käsitöö ja kodundus
+
+| **Hindamiskriteerium** | **Pärast 2. sprinti** | **Enne kaitsmist** |
+| --- | --- | --- |
+| Võrdlen materjale või kinnitusviise ja kavandan tööjärjekorra. |  |  |
+| Mõõdan ja lõikan materjali säästlikult ning kasutan töövahendeid ohutult. |  |  |
+| Ühendan tekstiili ja papi ning viimistlen kinnituse nii, et kaart püsib, on loetav ja vahetatav. |  |  |
+| Kontrollin kinnitust, selgitan katse tulemust ning proovin lahendust uuesti. |  |  |
+
 ## Refleksioon
+
+Toetu ka oma visanditele ja käsitsi valmistatud detailile. Mis muutus kasutaja jaoks pärast sinu tehtud valikut?
 
 Vaata üle projekti alguses seatud isiklikud õpieesmärgid ja vasta küsimustele mõlemal enesehindamise korral. Enne kaitsmist võrdle oma vastuseid varasematega. See on ühtlasi sinu lõpurefleksioon.
 

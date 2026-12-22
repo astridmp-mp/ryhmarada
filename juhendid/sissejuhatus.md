@@ -4,6 +4,8 @@
 
 Teete digiloovtöö rühmas. Uuritav olukord võib olla ka ühe inimese mure. Näiteks kuidas saab uus huviringis osaleja teada, mida esimesse tundi kaasa võtta? Valige enda jaoks tuttav olukord ja uurige, kas sama raskus on ka teistel.
 
+**Üks projekt, viis hinnet.** Igaüks uurib kasutaja vajadust, kontrollib arvutust, kirjutab ja parandab teksti, visandab kaks kujundust ning valmistab mudelile ühe kinnituse. Ka prototüübi katsetamises ja kaitsmises osaleb igaüks. [Vaadake, mida igas aines hinnatakse.](hindamine.md)
+
 ## 1. tund. Mida on kellelgi raske teha?
 
 **Tulemus:** Üks konkreetne olukord, sihtrühm ja esialgne oletus.
@@ -29,7 +31,9 @@ Teete digiloovtöö rühmas. Uuritav olukord võib olla ka ühe inimese mure. N�
 - **Disainer** aitab kavandada lahenduse välimust ja toimimist.
 - **Testija** aitab korraldada lahenduse katsetamist ning märgata parandamist vajavaid kohti.
 
-Kui teie rühmas on vähem kui neli liiget, jagage rollid omavahel nii, et kõik vajalikud ülesanded oleksid kaetud. Ühel rühmaliikmel võib olla mitu rolli. Vahetage rolle alates teisest sprindist iga sprindi alguses. Roll tähendab vastutust, mitte seda, et teised selles osas kaasa ei tee. Igaüks peab saama harjutada ja näidata oma teadmisi ja oskusi kõigis kolmes aines.
+Kui teie rühmas on vähem kui neli liiget, jagage rollid omavahel nii, et kõik vajalikud ülesanded oleksid kaetud. Ühel rühmaliikmel võib olla mitu rolli. Vahetage rolle alates teisest sprindist iga sprindi alguses. Roll tähendab vastutust, mitte seda, et teised selles osas kaasa ei tee. Igaüks peab saama harjutada ja näidata oma teadmisi ja oskusi kõigis viies aines.
+
+**Kõik proovivad mõlemat.** Igaüks visandab ise kaks vaadet samale sisule ning valmistab ja katsetab oma kätega vähemalt ühe kinnituse. Tööjaotus ei jäta kujundamist ainult disaineri ega valmistamist ainult ühe osava rühmaliikme hooleks.
 
 ## Enne 3. tundi · kuni 10 minutit
 

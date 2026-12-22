@@ -42,32 +42,40 @@ Alates teisest sprindist valib ja [lisab kaardid](planeeritavad-issued.md) teie 
 3. **12 min** · Igaüks pakub välja oma idee. Valige üks idee või ühendage mitu. Milline küsitluse või intervjuu tähelepanek teie valikut toetab?
 4. **7 min** · Täiendage [stsenaariumi](https://github.com/astridmp-mp/ryhmarada/wiki/stsenaarium): kuidas inimene teie lahendust kasutab ja millise tulemuseni jõuab? Lisage valiku põhjendus.
 
-## 12. tund. Kuidas tunneme ära, et lahendus töötab?
+## Kolm tundi ilma arvutita
 
-**Tulemus:** Vähemalt kolm kontrollitavat kasutuslugu ja mõistete kaart.
+Enne 12. tundi valige õpetajaga, millist digivahendit kasutate 15. tunnis. Pange kirja järgmiste tundide ülesanded. Õpetaja prindib [töölehed](../mallid/Paberprototyyp.pdf). Lehed 1 ja 3 on rühmale, leht 2 igale õpilasele. Kasutage vaatekaartideks tühja paberit või lehte 4. Hoidke töölehed 15. tunnini alles.
 
-1. **5 min** · Jagage valitud tegevus väiksemateks sammudeks. Hoidke fookuses üht kasutajat ja tema eesmärki.
-2. **20 min** · Kirjutage [malli](../mallid/kasutuslood.md) järgi vähemalt kolm [kasutuslugu](https://github.com/astridmp-mp/ryhmarada/wiki/kasutuslood). Iga loo juurde lisage vastuvõtukriteerium: mida peab saama näha või teha, et ülesanne oleks täidetud?
-3. **15 min** · Koostage [mõistete kaart](https://github.com/astridmp-mp/ryhmarada/wiki/moistete-kaart). Valige 4–6 olulist mõistet ning siduge need tegusõnadega. Näiteks „osaleja valib töötoa“. Joonistada võib paberil.
-4. **5 min** · Lugege ühe teise rühma lugu. Kas saate selle kriteeriumi järgi otsustada, kas tegevus õnnestus? Vajaduse korral täpsustage oma lugu.
+## 12. tund. Millist teekonda peab kasutaja saama läbida?
 
-## 13. tund. Mis peab ekraanil esimesena silma jääma?
+**Tulemus:** Kolm kasutuslugu koos kontrollitavate tunnustega, mõistete kaart ja tegevusskeem paberil.
 
-**Tulemus:** Tegevusskeem ja ühe olulise vaate kaks erinevat kavandit.
+1. **5 min** · Valige üks tegevus, mida teie kasutaja tahab algusest lõpuni teha. Võtke ette 11. tunni otsus. Kasutage töölehte 1.
+2. **15 min** · Kirjutage vähemalt kolm lühikest kasutuslugu. Lisage igaühele tunnus, mille põhjal näete, kas see õnnestus. Näiteks „Leian õige aja“ asemel täpsustage, mille järgi saab kasutaja vana ja uut aega eristada.
+3. **10 min** · Joonistage 4–6 olulise mõiste kaart. Siduge mõisted tegusõnadega. See näitab, mis on omavahel seotud.
+4. **15 min** · Joonistage tegevusskeem. See näitab, mis järjekorras kasutaja tegutseb. Lisage vähemalt üks valik, õnnestumine ja võimalus vea korral tagasi minna. Märkige 3–5 vajalikku vaadet.
 
-1. **15 min** · Joonistage skeem või kirjutage lihtsate sammudena pseudokood. Näidake vähemalt üht valikut, õnnestumist ning seda, kuidas kasutaja saab jätkata, kui midagi on puudu.
-2. **15 min** · Valige üks oluline vaade. Tehke sellest paberil kaks visandit, A ja B. Kasutage sama sisu, kuid muutke näiteks paigutust, kirja suurust või kontrasti. Mõelge, mida kasutaja kummaski variandis esimesena märkab.
-3. **10 min** · Näidake visandeid kaaslasele ilma selgituseta. Küsige: „Mida sa siin esimesena märkasid? Kust sa edasi läheksid?“ Võrrelge vastuseid oma kavatsusega.
-4. **5 min** · Lisage skeem, visandid ja üks valikut põhjendav lause [prototüübi lehele](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp). Millise kujundusvõtte mõju soovite veel kontrollida?
+## 13. tund. Kunst. Kuhu läheb pilk kõigepealt?
 
-## 14. tund. Kas teine inimene saab paberil hakkama?
+**Tulemus:** Igaühe kaks visandit, põhjendatud kujundusvalik ja rühma 3–5 vaatekaarti.
 
-**Tulemus:** Katsetatud ja parandatud paberprototüüp.
+1. **5 min** · Valige üks oluline vaade ja sõnastage, mida kasutaja peaks esimesena märkama. Igaüks võtab töölehe 2.
+2. **10 min** · Joonistage igaüks samast vaatest kaks kiiret kavandit A ja B. Jätke sõnad ja sisu samaks. Muutke paigutust, kirja suurust, tühja ruumi või heleda ja tumeda kontrasti.
+3. **8 min** · Vahetage lehti paarilisega. Küsige enne oma idee selgitamist: „Mida sa esimesena märkasid? Kust sa edasi läheksid?“ Igaüks märgib oma lehele ühe tähelepaneku ja põhjendatud valiku.
+4. **17 min** · Ühendage sobivad ideed. Tehke koos 3–5 samas mõõdus vaatekaarti. Jagage töö nii, et igaüks panustaks. Jätke kinnituse jaoks servad vabaks. Näidake olulist infot ka teksti või kujundi abil, mitte ainult värviga.
+5. **5 min** · Laduge kaardid tegevusskeemi järgi ritta. Laske kaaslasel näidata, kuidas ta valiku teeb ja eksimuse korral tagasi saab. Täpsustage segaseks jäänud tähist.
 
-1. **20 min** · Joonistage valitud kavandi põhjal 3–5 lihtsat vaadet eraldi paberilehtedele. Jagage lehed rühmaliikmete vahel. Kasutage väljamõeldud andmeid ja vaadake, et sammud vastaksid tegevusskeemile.
-2. **12 min** · Paluge teise rühma liikmel või sihtrühma esindajal üks tegevus läbi teha. Tema osutab, teie vahetate paberlehti. Ärge näidake õiget kohta ette. Märkige üles üks nähtud tegevus või kõhklus.
-3. **8 min** · Tehke tähelepaneku põhjal üks muudatus. Lisage fotod ja selgitus „Märkasime …, seetõttu muutsime …“ [prototüübi lehele](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp).
-4. **5 min** · Valige järgmiseks tunniks Figma, esitlusprogramm või muu koolis lubatud vahend. Kontrollige ligipääsu ja uuendage oma kaarte.
+## 14. tund. Käsitöö. Kuidas saab papist ekraanil vaateid vahetada?
+
+**Tulemus:** Käega kasutatav, katsetatud ja parandatud paberprototüüp ning igaühe kinnitusproov.
+
+1. **5 min** · Võtke tööleht 3. Valige alus ja tekstiilijäägid. Kavandage kinnitus, mis hoiab kaarti, jätab olulise teksti nähtavale ja võimaldab kaarti vahetada. Pange kirja tööjärjekord.
+2. **10 min** · Igaüks mõõdab, lõikab, kinnitab ja proovib ühe näidisdetaili. Võrrelge rühmas kaht materjali või kinnitusviisi, näiteks paelast nurka ja vildist aasa. Kasutage töövahendeid õpetaja juhiste järgi ja säästke materjali.
+3. **12 min** · Valmistage koos papist alus ja kinnitage valitud ribad, nurgad või tasku. Proovige kaarti kolm korda vahetada: kas see püsib, tuleb tervelt välja ja läheb tagasi? Viimistlege servad.
+4. **10 min** · Andke teise rühma liikmele üks eesmärk. Tema osutab, üks teist vahetab kaarte ja teine vaatleb. Ärge juhatage. Pange eraldi kirja, mida kasutaja märkas ja kuidas kinnitus töötas.
+5. **8 min** · Tehke üks vaatlusel põhinev muudatus ja proovige sama sammu uuesti. Märkige, mis muutus. Igaüks kirjeldab oma detaili töölehel 2. Pange tööd järgmise tunnini alles ja korrastage laud.
+
+**Abiks:** [kasutusloo mall](../mallid/kasutuslood.md) · [kasutuslood Wikis](https://github.com/astridmp-mp/ryhmarada/wiki/kasutuslood) · [mõistete kaart](https://github.com/astridmp-mp/ryhmarada/wiki/moistete-kaart) · [prototüüp](https://github.com/astridmp-mp/ryhmarada/wiki/prototyyp). Fotod või lingid lisate 15. tunnis. Pildistage ainult tööd. Isiklikud töölehed esitage õpetajale eraldi.
 
 ## Iseseisev töö · kuni 30 minutit õpilase kohta
 
@@ -99,10 +107,10 @@ Enne järgmise sprindi algust kontrollige, kas:
 - [ ] Iga rühmaliige on pakkunud lahendusidee ning ühine valik on põhjendatud.
 - [ ] Stsenaariumi on täiendatud kavandatava lahendusega.
 - [ ] Koostatud on vähemalt kolm kasutuslugu koos vastuvõtukriteeriumidega ja mõistete kaart.
-- [ ] Tegevusskeem, kaks visandit ja 3–5 vaatest koosnev paberprototüüp on olemas. Oskame põhjendada kujundusvalikut.
-- [ ] Paberprototüüpi on katsetatud ja tagasiside põhjal täiendatud.
+- [ ] Igaüks tegi kaks kujundusvisandit ja ühe kinnitusproovi ning oskab selgitada oma valikuid.
+- [ ] Tegevusskeemiga sobival paberprototüübil on 3–5 vahetatavat vaadet. Kontrollisime kinnitust, proovisime mudelit kasutajaga ja katsetasime oma parandust.
 - [ ] Prototüüpimise vahend on valitud.
-- [ ] Kanban-tahvlil on kajastatud rühma ülesanded, vastutajad ja töö edenemine ning lisatud lingid tehtud töödele.
+- [ ] 8.–11. tunni lingid on kaartidel. 12.–14. tunni tööd on paberil valmis ja jõuavad Wikisse 15. tunnis.
 - [ ] Iga rühmaliige on täitnud enesehindamise koos individuaalse refleksiooniga.
 - [ ] Iga rühmaliige on täitnud partnerhindamise.
 

@@ -38,16 +38,16 @@ Alates teisest sprindist valib ja [lisab kaardid](planeeritavad-issued.md) teie 
 
 1. **18 min** · Täitke [lõppkokkuvõte](https://github.com/astridmp-mp/ryhmarada/wiki/loppkokkuvote). Kirjeldage muutusi, õppetunde, igaühe panust ja tehisaru kasutamist või mittekasutamist neljandas sprindis.
 2. **12 min** · Avage kaaslase kontolt oma tööde lingid. Kontrollige allikaviiteid ja [hindamiskriteeriume](hindamine.md). Uuendage kaarte ning põhjendage, kui mõni ülesanne jäi lõpetamata.
-3. **15 min** · Jagage liftikõne osad nii, et kõik saaksid sõna. Valige küsitlusest üks oluline arv, sellega seotud otsus ja katsetest üks näide. Leppige kokku, millist teekonda prototüübis näitate.
+3. **15 min** · Jagage liftikõne osad nii, et kõik saaksid sõna. Valige küsitlusest üks oluline arv, sellega seotud otsus ja katsetest üks näide. Valige üks foto papist mudelist ja sellele vastav digivaade. Selgitage, millise kujundusvaliku võtsite üle ja mida proovi põhjal muutsite.
 
 ## 24. tund. Kuidas oma valikuid kaitsta?
 
 **Tulemus:** Läbi harjutatud esitlus ja igaühe valmisolek küsimustele vastata.
 
-1. **8 min** · Pange valmis kuni kolmeminutiline liftikõne ja kuni kaheminutiline prototüübi esitlus. Avage v2 ja vajalikud tõendid.
+1. **8 min** · Pange valmis kuni kolmeminutiline liftikõne ja kuni kaheminutiline prototüübi esitlus. Pange kõrvuti paberprototüüp või selle foto ja digivaade v2. Näidake sama tegevust mõlemal. See mahub kaheminutilise tutvustuse sisse.
 2. **20 min** · Tehke teise rühmaga proovikaitsmine. Mõlemale rühmale on kümme minutit: 3 minutit kõneks, 2 näitamiseks, 3 küsimusteks ja 2 tagasisideks.
 3. **12 min** · Valige saadud tagasisidest üks kasulik parandus. Korrake keerulisemat kohta ja kontrollige aega.
-4. **5 min** · Igaüks ütleb, millist arvutust, teksti ja prototüübi valikut ta ise selgitada oskab. Vaadake üle kaitsmiseelne kontrollnimekiri.
+4. **5 min** · Igaüks ütleb, millist otsust ta ise põhjendab. Katke rühma peale arvutus, sõnastus, kujundus, kinnitus ja digilahendus. Vaadake üle kaitsmiseelne kontrollnimekiri.
 
 ## Iseseisev töö enne kaitsmist (kuni 30 min)
 
@@ -66,6 +66,10 @@ Pärast kaitsmist saate rühmana tagasisidet oma digiloovtöö ja esitluse kohta
 Iga rühmaliige osaleb prototüübi täiustamisel ja korduskatsetamisel, kasutusjuhendi koostamisel ja toimetamisel ning digiloovtöö kaitsmisel.
 
 Tehke oma panus nähtavaks Kanban-tahvlil ja projekti kokkuvõttes. Olge valmis selgitama, mida tegite ja miks.
+
+### Enne kaitsmist
+
+Vaadake igaüks oma tööd läbi [viie aine hindamiskriteeriumide](hindamine.md) järgi. Leidke oma arvutus, enda kirjutatud teksti muudatus, kaks visandit, kinnitusproov ja üks digiprototüübis tehtud otsus. Kui midagi jäi õpetajale näitamata, tehke seda enne kaitsmist. Rühm valib lühikeseks esitluseks kõige selgema näite.
 
 ## Sprindi kontrollnimekiri
 

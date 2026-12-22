@@ -14,6 +14,10 @@
 
 > Jätke 4. ja 5. tunni vahele küsitlusele vastamiseks 2–3 koolipäeva. Vastuste ootamine pole eraldi õppetund. Leppige õpetajaga kokku intervjuu (6. tund), kasutajakatsete (18. tund) ja korduskatse (21. tund) ajad. Valige sihtrühm, kelle juurde pääsete.
 
+**Tunnid 12–14 toimuvad ilma arvutita.** 12. tunnis kavandate tegevuse, 13. tunnis tegelete visuaalse disainiga ja 14. tunnis ehitate ning katsetate toimivat mudelit. Valminud tööde lingid lisate Wikisse 15. tunnis. [Prinditavad töölehed](../mallid/Paberprototyyp.pdf).
+
+**[Viis ainehinnet](hindamine.md).** Õpetajad hindavad igaühe tööd juba projekti käigus. Kunstis hoidke alles mõlemad visandid ja käsitöös enda tehtud kinnitusproov. Arvutused, parandatud tekst ja prototüübi eri versioonid on samuti hindamisel vajalikud.
+
 ## Tundide kaupa
 
 Valige etapi nimi, et näha tunnis tehtavaid samme. Märkige tegelikud kuupäevad ja vastutajad [Kanban-tahvlil](https://github.com/users/astridmp-mp/projects/1/views/6).
@@ -43,15 +47,15 @@ Valige etapi nimi, et näha tunnis tehtavaid samme. Märkige tegelikud kuupäeva
 | 9 | Valemitega arvutused ja igaühe selgitus ühe tulemuse kohta. |
 | 10 | Kaks diagrammi, kaks põhjendatud järeldust ja üks piirang. |
 | 11 | Kahe lahenduse võrdlus ja andmetega põhjendatud valik. |
-| 12 | Vähemalt kolm kontrollitavat kasutuslugu ja mõistete kaart. |
-| 13 | Tegevusskeem ja ühe olulise vaate kaks erinevat kavandit. |
-| 14 | Katsetatud ja parandatud paberprototüüp. |
+| 12 | Kolm kasutuslugu koos kontrollitavate tunnustega, mõistete kaart ja tegevusskeem paberil. |
+| 13 | Igaühe kaks visandit, põhjendatud kujundusvalik ja rühma 3–5 vaatekaarti. |
+| 14 | Käega kasutatav, katsetatud ja parandatud paberprototüüp ning igaühe kinnitusproov. |
 
 ### [Sprint 3. Klikitav prototüüp ja kasutajakatsetused](sprint-3.md)
 
 | Tund | Tunni lõpuks on teil olemas |
 | :---: | --- |
-| 15 | Ühine kujundus ja esimene toimiv üleminek. |
+| 15 | Paberil tehtud tööde lingid, uus tööjaotus ja esimene toimiv üleminek ekraanil. |
 | 16 | Esimene terviklik digiprototüüp: 3–5 seotud vaadet. |
 | 17 | Läbi proovitud katseplaan ja talletatud versioon v1. |
 | 18 | Kolme osaleja võrreldavad tähelepanekud. |
